@@ -1,0 +1,16 @@
+{
+  "test_type": "integration_smoke_test",
+  "branch": "optimize-hybrid",
+  "base_commit": "05b288bc8550dc3b25e88467e0fbdccd515801ae",
+  "training_variants": 5,
+  "training_tasks": 400,
+  "evaluation_methods": 11,
+  "evaluation_decisions": 4400,
+  "severe_load_decisions": 400,
+  "total_decisions": 5200,
+  "tests_passed": 32,
+  "tests_failed": 0,
+  "checkpoint_type": "short_smoke_test_training",
+  "research_checkpoint_restored": false,
+  "elapsed_seconds": 24.749719858169556
+}
