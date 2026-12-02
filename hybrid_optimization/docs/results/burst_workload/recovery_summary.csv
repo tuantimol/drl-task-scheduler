@@ -1,0 +1,12 @@
+Method,Recovered_episodes,Mean_recovery_steps
+Best Cost-only,10,136.6
+SLA Heuristic,10,124.1
+V0 Original DQN,10,130.8
+V1 Corrected DQN,10,127.2
+V1-H MLP + Heuristic,10,204.6
+V2 Temporal Hybrid,10,161.9
+V3 Hybrid + Heuristic,10,134.4
+V4 Balanced,10,140.8
+V4 Cost-only Control,10,207.9
+V4 Energy,10,156.3
+V4 Main,10,174.8
