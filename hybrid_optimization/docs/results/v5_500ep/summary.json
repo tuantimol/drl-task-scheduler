@@ -1,0 +1,21 @@
+{
+  "protocol": "30 x 4080 tasks, seeds 5000-5029, drain 1.0",
+  "training": "500 episodes x 500 tasks, 25 parallel envs, seeds [0, 1, 2]",
+  "intrinsic_floor_pct": 4.291666666666667,
+  "mean": {
+    "SLA_Violation_pct": 4.313725490196078,
+    "Latency_ms": 37.85848287203668,
+    "Energy_J": 0.20689327333691665,
+    "Completion_pct": 95.68627450980392,
+    "Gold_Violation_pct": 13.009045118791201,
+    "P95_Latency_ms": 71.85283630828589
+  },
+  "training_seed_sd": {
+    "SLA_Violation_pct": 0.005718954248365993,
+    "Latency_ms": 0.3745070006094458,
+    "Energy_J": 0.0009852736313374357,
+    "Completion_pct": 0.005718954248365549,
+    "Gold_Violation_pct": 0.01597180769263697,
+    "P95_Latency_ms": 0.5698656785881581
+  }
+}

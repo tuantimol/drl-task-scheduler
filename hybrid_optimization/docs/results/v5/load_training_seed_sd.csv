@@ -1,0 +1,33 @@
+Scenario,Method,SLA_Violation_pct,Latency_ms,Energy_J,Gold_Violation_pct,Reward_per_task,Avoidable_Violation_pct,No_Feasible_pct,P95_Latency_ms,Average_Queue
+Light,SLA Heuristic,,,,,,,,,
+Light,Best Cost-only,,,,,,,,,
+Light,V1 Corrected DQN,,,,,,,,,
+Light,V3 Hybrid + Heuristic,,,,,,,,,
+Light,V4 Balanced,,,,,,,,,
+Light,"Reservation Heuristic (ablation, no learning)",,,,,,,,,
+Light,V5 w/o Reservation (ablation),,,,,,,,,
+Light,V5 Reserved Afterstate DRL,0.0,0.18218452502506316,0.0009473635786770275,0.0,0.002130350669478969,0.0,0.0,0.9228697923190833,0.010288834266451188
+Normal,SLA Heuristic,,,,,,,,,
+Normal,Best Cost-only,,,,,,,,,
+Normal,V1 Corrected DQN,,,,,,,,,
+Normal,V3 Hybrid + Heuristic,,,,,,,,,
+Normal,V4 Balanced,,,,,,,,,
+Normal,"Reservation Heuristic (ablation, no learning)",,,,,,,,,
+Normal,V5 w/o Reservation (ablation),,,,,,,,,
+Normal,V5 Reserved Afterstate DRL,0.005773502691896263,0.05162083992267178,0.000273786690028594,0.017985989694381508,0.0006675917449568181,0.0,0.005773502691896263,1.0345209623471394,0.009430386384448982
+Heavy,SLA Heuristic,,,,,,,,,
+Heavy,Best Cost-only,,,,,,,,,
+Heavy,V1 Corrected DQN,,,,,,,,,
+Heavy,V3 Hybrid + Heuristic,,,,,,,,,
+Heavy,V4 Balanced,,,,,,,,,
+Heavy,"Reservation Heuristic (ablation, no learning)",,,,,,,,,
+Heavy,V5 w/o Reservation (ablation),,,,,,,,,
+Heavy,V5 Reserved Afterstate DRL,0.026457513110646095,0.2320649937449359,0.00018065061294726372,0.07843471127254517,0.0023216949049183373,0.0,0.026457513110646095,0.27788079395433435,0.07207967394534859
+Severe,SLA Heuristic,,,,,,,,,
+Severe,Best Cost-only,,,,,,,,,
+Severe,V1 Corrected DQN,,,,,,,,,
+Severe,V3 Hybrid + Heuristic,,,,,,,,,
+Severe,V4 Balanced,,,,,,,,,
+Severe,"Reservation Heuristic (ablation, no learning)",,,,,,,,,
+Severe,V5 w/o Reservation (ablation),,,,,,,,,
+Severe,V5 Reserved Afterstate DRL,0.034641016151377706,2.1309208002727913,8.888294523297877e-05,0.03222122011003108,0.005172190663066749,0.0,0.034641016151377706,4.890617733719605,0.7578790309112823

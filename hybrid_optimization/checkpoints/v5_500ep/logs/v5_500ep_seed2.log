@@ -1,0 +1,13 @@
+Reserved nodes: [3]
+{'iteration': 0, 'loss': 0.048140835016965866, 'mean_value': -0.14386382699012756, 'epsilon': 0.3, 'elapsed_s': 0.04}
+{'iteration': 1000, 'loss': 0.0011507765157148242, 'mean_value': 2.4086291790008545, 'epsilon': 0.2, 'elapsed_s': 2.9}
+{'iteration': 2000, 'loss': 0.002835765713825822, 'mean_value': 4.065136909484863, 'epsilon': 0.1, 'elapsed_s': 5.76}
+{'iteration': 3000, 'loss': 0.004190424922853708, 'mean_value': 5.090514659881592, 'epsilon': 0.0, 'elapsed_s': 8.63}
+{'iteration': 4000, 'loss': 0.0025721851270645857, 'mean_value': 5.749527454376221, 'epsilon': 0.0, 'elapsed_s': 11.47}
+{'iteration': 5000, 'loss': 0.0024846221785992384, 'mean_value': 6.144601821899414, 'epsilon': 0.0, 'elapsed_s': 14.23}
+{'iteration': 6000, 'loss': 0.0007161166286095977, 'mean_value': 6.42061710357666, 'epsilon': 0.0, 'elapsed_s': 17.08}
+{'iteration': 7000, 'loss': 0.0005108535988256335, 'mean_value': 6.552460193634033, 'epsilon': 0.0, 'elapsed_s': 19.94}
+{'iteration': 8000, 'loss': 0.0008653834229335189, 'mean_value': 6.624370098114014, 'epsilon': 0.0, 'elapsed_s': 22.73}
+{'iteration': 9000, 'loss': 0.0002893471100833267, 'mean_value': 6.645245552062988, 'epsilon': 0.0, 'elapsed_s': 25.45}
+{'iteration': 9999, 'loss': 0.0002669273526407778, 'mean_value': 7.049969673156738, 'epsilon': 0.0, 'elapsed_s': 28.24}
+Saved to hybrid_optimization\checkpoints\v5_500ep\seed_2  (31.1 s)

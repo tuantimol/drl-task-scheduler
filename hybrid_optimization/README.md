@@ -23,6 +23,7 @@ of the original paper's actor-critic framework.
 | V4 Main | Energy-aware decision fusion |
 | V4 Energy | Stronger energy-oriented fusion |
 | V4 Balanced | Balanced decision fusion |
+| V5 | Scarcity-Reserved Afterstate DRL (see [results](docs/RESEARCH_RESULTS_V5.md)) |
 
 V4 variants reuse the trained V3 network.
 No additional network training is required.
@@ -111,8 +112,20 @@ Total evaluation decisions: 2,216,400.
 
 - [Architecture](docs/ARCHITECTURE.md)
 - [Research results](docs/RESEARCH_RESULTS.md)
+- [V5 results (afterstate DRL)](docs/RESEARCH_RESULTS_V5.md)
 - [CLI test report](docs/cli_test_report.json)
 - [CLI test results](docs/cli_test_results.csv)
+
+## V5: Scarcity-Reserved Afterstate DRL
+
+Final Test: SLA 4.313% (intrinsic floor 4.292%), latency 37.7 ms,
+energy 0.207 J. Lower SLA violation than every previous variant and
+the heuristic baselines in final, load, burst and multi-seed tests.
+
+```bash
+python -m hybrid_optimization.train_v5 --seed 0 --output hybrid_optimization/runs/v5_seed0
+python -m hybrid_optimization.benchmark_v5 --output hybrid_optimization/runs/v5_benchmark
+```
 
 ## Research limitations
 

@@ -1,0 +1,9 @@
+Method,SLA_Violation_pct,Latency_ms,Energy_J,Reward_per_task,Average_Queue,Peak_Queue,Avoidable_Violation_pct
+SLA Heuristic,,,,,,,
+Best Cost-only,,,,,,,
+V1 Corrected DQN,,,,,,,
+V3 Hybrid + Heuristic,,,,,,,
+V4 Balanced,,,,,,,
+"Reservation Heuristic (ablation, no learning)",,,,,,,
+V5 w/o Reservation (ablation),,,,,,,
+V5 Reserved Afterstate DRL,0.1955334583474996,0.2470303494524723,0.0003140905527993442,0.010412174947890183,0.10384796253778772,0.22220378424620515,0.0

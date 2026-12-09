@@ -1,0 +1,38 @@
+{
+  "block1000": {
+    "outperform_SLA": [
+      "FIFO",
+      "Round Robin",
+      "Least Queue",
+      "EAG",
+      "SLA Heuristic",
+      "Reservation only (ablation)",
+      "Best Cost-only",
+      "Proposed SLA-DRL (notebook)",
+      "DRL-NSLA",
+      "V5 w/o Reservation (ablation)",
+      "V4 Balanced"
+    ],
+    "not_outperform_SLA": [
+      "V3 Hybrid + Heuristic"
+    ]
+  },
+  "all_blocks": {
+    "outperform_SLA": [
+      "FIFO",
+      "Round Robin",
+      "Least Queue",
+      "EAG",
+      "SLA Heuristic",
+      "Reservation only (ablation)",
+      "Best Cost-only",
+      "Proposed SLA-DRL (notebook)",
+      "DRL-NSLA",
+      "V5 w/o Reservation (ablation)",
+      "V4 Balanced"
+    ],
+    "not_outperform_SLA": [
+      "V3 Hybrid + Heuristic"
+    ]
+  }
+}
