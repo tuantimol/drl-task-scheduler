@@ -1,0 +1,52 @@
+{
+  "profile": {
+    "unique_feasible_prob": [
+      0.0,
+      0.0,
+      0.0,
+      0.01435,
+      0.01703
+    ],
+    "feasible_prob": [
+      0.817925,
+      0.87698,
+      0.915715,
+      0.939555,
+      0.716755
+    ],
+    "intrinsic_infeasible_prob": 0.043415
+  },
+  "candidates": [
+    3,
+    4
+  ],
+  "trials": [
+    {
+      "reserved": [],
+      "val_sla": 4.741666666666666,
+      "val_latency": 38.17480631408755
+    },
+    {
+      "reserved": [
+        3
+      ],
+      "val_sla": 4.5249999999999995,
+      "val_latency": 39.71465976120134
+    },
+    {
+      "reserved": [
+        4
+      ],
+      "val_sla": 7.458333333333333,
+      "val_latency": 47.97995659346238
+    },
+    {
+      "reserved": [
+        3,
+        4
+      ],
+      "val_sla": 4.825,
+      "val_latency": 59.995164984805605
+    }
+  ]
+}

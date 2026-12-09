@@ -1,0 +1,7 @@
+Method,SLA_Violation_pct,Latency_ms,Energy_J,Completion_pct,Source
+FIFO,31.5,117.3,0.48,68.2,Paper Table 6
+Round Robin,27.8,105.6,0.44,72.1,Paper Table 6
+EAG,22.4,92.7,0.36,78.4,Paper Table 6
+DRL-NSLA,14.6,81.2,0.31,85.3,Paper Table 6
+SLA-DRL (paper),6.3,63.9,0.27,94.1,Paper Table 6
+V5 Reserved Afterstate DRL (500 episodes),4.313725490196078,37.85848287203668,0.20689327333691665,95.68627450980392,"This repo, Final Test, mean of 3 training seeds"

@@ -1,0 +1,111 @@
+Method,Seed,Recovered,Recovery_steps
+SLA Heuristic,7000,True,119
+SLA Heuristic,7001,True,127
+SLA Heuristic,7002,True,126
+SLA Heuristic,7003,True,116
+SLA Heuristic,7004,True,120
+SLA Heuristic,7005,True,115
+SLA Heuristic,7006,True,123
+SLA Heuristic,7007,True,128
+SLA Heuristic,7008,True,137
+SLA Heuristic,7009,True,130
+V0 Original DQN,7000,True,122
+V0 Original DQN,7001,True,114
+V0 Original DQN,7002,True,146
+V0 Original DQN,7003,True,151
+V0 Original DQN,7004,True,122
+V0 Original DQN,7005,True,124
+V0 Original DQN,7006,True,125
+V0 Original DQN,7007,True,139
+V0 Original DQN,7008,True,132
+V0 Original DQN,7009,True,133
+V1 Corrected DQN,7000,True,127
+V1 Corrected DQN,7001,True,113
+V1 Corrected DQN,7002,True,113
+V1 Corrected DQN,7003,True,140
+V1 Corrected DQN,7004,True,122
+V1 Corrected DQN,7005,True,124
+V1 Corrected DQN,7006,True,138
+V1 Corrected DQN,7007,True,142
+V1 Corrected DQN,7008,True,131
+V1 Corrected DQN,7009,True,122
+V2 Temporal Hybrid,7000,True,148
+V2 Temporal Hybrid,7001,True,134
+V2 Temporal Hybrid,7002,True,159
+V2 Temporal Hybrid,7003,True,238
+V2 Temporal Hybrid,7004,True,184
+V2 Temporal Hybrid,7005,True,139
+V2 Temporal Hybrid,7006,True,137
+V2 Temporal Hybrid,7007,True,198
+V2 Temporal Hybrid,7008,True,124
+V2 Temporal Hybrid,7009,True,158
+V1-H MLP + Heuristic,7000,True,325
+V1-H MLP + Heuristic,7001,True,180
+V1-H MLP + Heuristic,7002,True,208
+V1-H MLP + Heuristic,7003,True,157
+V1-H MLP + Heuristic,7004,True,116
+V1-H MLP + Heuristic,7005,True,142
+V1-H MLP + Heuristic,7006,True,254
+V1-H MLP + Heuristic,7007,True,209
+V1-H MLP + Heuristic,7008,True,271
+V1-H MLP + Heuristic,7009,True,184
+V3 Hybrid + Heuristic,7000,True,191
+V3 Hybrid + Heuristic,7001,True,101
+V3 Hybrid + Heuristic,7002,True,142
+V3 Hybrid + Heuristic,7003,True,136
+V3 Hybrid + Heuristic,7004,True,115
+V3 Hybrid + Heuristic,7005,True,103
+V3 Hybrid + Heuristic,7006,True,157
+V3 Hybrid + Heuristic,7007,True,151
+V3 Hybrid + Heuristic,7008,True,112
+V3 Hybrid + Heuristic,7009,True,136
+V4 Main,7000,True,160
+V4 Main,7001,True,123
+V4 Main,7002,True,156
+V4 Main,7003,True,176
+V4 Main,7004,True,176
+V4 Main,7005,True,146
+V4 Main,7006,True,327
+V4 Main,7007,True,196
+V4 Main,7008,True,159
+V4 Main,7009,True,129
+V4 Energy,7000,True,131
+V4 Energy,7001,True,110
+V4 Energy,7002,True,128
+V4 Energy,7003,True,177
+V4 Energy,7004,True,132
+V4 Energy,7005,True,150
+V4 Energy,7006,True,185
+V4 Energy,7007,True,172
+V4 Energy,7008,True,189
+V4 Energy,7009,True,189
+V4 Balanced,7000,True,141
+V4 Balanced,7001,True,134
+V4 Balanced,7002,True,116
+V4 Balanced,7003,True,141
+V4 Balanced,7004,True,146
+V4 Balanced,7005,True,134
+V4 Balanced,7006,True,141
+V4 Balanced,7007,True,161
+V4 Balanced,7008,True,140
+V4 Balanced,7009,True,154
+V4 Cost-only Control,7000,True,178
+V4 Cost-only Control,7001,True,248
+V4 Cost-only Control,7002,True,231
+V4 Cost-only Control,7003,True,158
+V4 Cost-only Control,7004,True,202
+V4 Cost-only Control,7005,True,203
+V4 Cost-only Control,7006,True,241
+V4 Cost-only Control,7007,True,204
+V4 Cost-only Control,7008,True,213
+V4 Cost-only Control,7009,True,201
+Best Cost-only,7000,True,141
+Best Cost-only,7001,True,142
+Best Cost-only,7002,True,138
+Best Cost-only,7003,True,116
+Best Cost-only,7004,True,146
+Best Cost-only,7005,True,146
+Best Cost-only,7006,True,131
+Best Cost-only,7007,True,136
+Best Cost-only,7008,True,138
+Best Cost-only,7009,True,132
