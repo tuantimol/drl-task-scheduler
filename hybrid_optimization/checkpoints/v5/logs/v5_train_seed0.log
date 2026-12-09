@@ -1,0 +1,23 @@
+Selecting reserved nodes on validation workloads...
+  reserved=[]  val SLA=4.742%  latency=38.17 ms
+  reserved=[3]  val SLA=4.525%  latency=39.71 ms
+  reserved=[4]  val SLA=7.458%  latency=47.98 ms
+  reserved=[3, 4]  val SLA=4.825%  latency=60.00 ms
+Reserved nodes: [3]
+{'iteration': 0, 'loss': 0.04993226006627083, 'mean_value': 0.10159898549318314, 'epsilon': 0.3, 'elapsed_s': 0.03}
+{'iteration': 1000, 'loss': 0.00047303797327913344, 'mean_value': 2.841925621032715, 'epsilon': 0.23333333333333334, 'elapsed_s': 17.01}
+{'iteration': 2000, 'loss': 0.0004815681604668498, 'mean_value': 4.479068756103516, 'epsilon': 0.16666666666666666, 'elapsed_s': 33.73}
+{'iteration': 3000, 'loss': 0.00047387953964062035, 'mean_value': 5.553706169128418, 'epsilon': 0.1, 'elapsed_s': 50.24}
+{'iteration': 4000, 'loss': 0.0004619747633114457, 'mean_value': 6.186914443969727, 'epsilon': 0.03333333333333335, 'elapsed_s': 66.61}
+{'iteration': 5000, 'loss': 0.0004849456890951842, 'mean_value': 6.534111022949219, 'epsilon': 0.0, 'elapsed_s': 82.77}
+{'iteration': 6000, 'loss': 0.00041351717663928866, 'mean_value': 6.679923057556152, 'epsilon': 0.0, 'elapsed_s': 98.77}
+{'iteration': 7000, 'loss': 0.000474813103210181, 'mean_value': 6.8120269775390625, 'epsilon': 0.0, 'elapsed_s': 114.77}
+{'iteration': 8000, 'loss': 0.0005671761464327574, 'mean_value': 7.071375370025635, 'epsilon': 0.0, 'elapsed_s': 130.86}
+{'iteration': 9000, 'loss': 0.00042729120468720794, 'mean_value': 7.069998741149902, 'epsilon': 0.0, 'elapsed_s': 146.97}
+{'iteration': 10000, 'loss': 0.0004007570678368211, 'mean_value': 7.1947479248046875, 'epsilon': 0.0, 'elapsed_s': 163.17}
+{'iteration': 11000, 'loss': 0.0004104578692931682, 'mean_value': 7.184667110443115, 'epsilon': 0.0, 'elapsed_s': 179.17}
+{'iteration': 12000, 'loss': 0.0004710635112132877, 'mean_value': 7.185511589050293, 'epsilon': 0.0, 'elapsed_s': 195.13}
+{'iteration': 13000, 'loss': 0.0004422953352332115, 'mean_value': 7.155946731567383, 'epsilon': 0.0, 'elapsed_s': 211.04}
+{'iteration': 14000, 'loss': 0.00042174567352049053, 'mean_value': 7.116661071777344, 'epsilon': 0.0, 'elapsed_s': 227.08}
+{'iteration': 14999, 'loss': 0.0004505421966314316, 'mean_value': 7.14317512512207, 'epsilon': 0.0, 'elapsed_s': 243.08}
+Saved to hybrid_optimization\checkpoints\v5\seed_0  (244.9 s)

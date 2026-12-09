@@ -1,0 +1,5 @@
+# Preserve exact research artifact bytes
+docs/results/**/*.csv -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+checkpoints/**/*.csv -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+checkpoints/**/*.pt -text
+docs/figures/*.png -text

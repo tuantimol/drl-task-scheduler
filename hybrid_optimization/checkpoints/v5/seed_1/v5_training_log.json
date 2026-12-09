@@ -1,0 +1,114 @@
+[
+  {
+    "iteration": 0,
+    "loss": 0.053569063544273376,
+    "mean_value": 0.019288986921310425,
+    "epsilon": 0.3,
+    "elapsed_s": 0.03
+  },
+  {
+    "iteration": 1000,
+    "loss": 0.00048746634274721146,
+    "mean_value": 2.880034923553467,
+    "epsilon": 0.23333333333333334,
+    "elapsed_s": 17.14
+  },
+  {
+    "iteration": 2000,
+    "loss": 0.0005134776001796126,
+    "mean_value": 4.5289764404296875,
+    "epsilon": 0.16666666666666666,
+    "elapsed_s": 34.06
+  },
+  {
+    "iteration": 3000,
+    "loss": 0.0005577433039434254,
+    "mean_value": 5.628313064575195,
+    "epsilon": 0.1,
+    "elapsed_s": 50.72
+  },
+  {
+    "iteration": 4000,
+    "loss": 0.0004073467571288347,
+    "mean_value": 6.320217132568359,
+    "epsilon": 0.03333333333333335,
+    "elapsed_s": 66.86
+  },
+  {
+    "iteration": 5000,
+    "loss": 0.00046663900138810277,
+    "mean_value": 6.547279357910156,
+    "epsilon": 0.0,
+    "elapsed_s": 83.02
+  },
+  {
+    "iteration": 6000,
+    "loss": 0.0004884668160229921,
+    "mean_value": 6.883054256439209,
+    "epsilon": 0.0,
+    "elapsed_s": 98.93
+  },
+  {
+    "iteration": 7000,
+    "loss": 0.00040934604476206005,
+    "mean_value": 7.079127311706543,
+    "epsilon": 0.0,
+    "elapsed_s": 114.96
+  },
+  {
+    "iteration": 8000,
+    "loss": 0.0004422892816364765,
+    "mean_value": 7.202248573303223,
+    "epsilon": 0.0,
+    "elapsed_s": 130.97
+  },
+  {
+    "iteration": 9000,
+    "loss": 0.0004288317577447742,
+    "mean_value": 7.1349406242370605,
+    "epsilon": 0.0,
+    "elapsed_s": 147.04
+  },
+  {
+    "iteration": 10000,
+    "loss": 0.0004792899708263576,
+    "mean_value": 7.249128341674805,
+    "epsilon": 0.0,
+    "elapsed_s": 163.26
+  },
+  {
+    "iteration": 11000,
+    "loss": 0.0005321841454133391,
+    "mean_value": 7.217397212982178,
+    "epsilon": 0.0,
+    "elapsed_s": 179.26
+  },
+  {
+    "iteration": 12000,
+    "loss": 0.00048094027442857623,
+    "mean_value": 7.112035751342773,
+    "epsilon": 0.0,
+    "elapsed_s": 195.24
+  },
+  {
+    "iteration": 13000,
+    "loss": 0.0004993414040654898,
+    "mean_value": 7.277281284332275,
+    "epsilon": 0.0,
+    "elapsed_s": 211.15
+  },
+  {
+    "iteration": 14000,
+    "loss": 0.0005132740479893982,
+    "mean_value": 7.349651336669922,
+    "epsilon": 0.0,
+    "elapsed_s": 227.27
+  },
+  {
+    "iteration": 14999,
+    "loss": 0.0004608357266988605,
+    "mean_value": 7.229073524475098,
+    "epsilon": 0.0,
+    "elapsed_s": 243.32
+  }
+]

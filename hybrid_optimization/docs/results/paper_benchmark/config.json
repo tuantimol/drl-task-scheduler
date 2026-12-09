@@ -1,0 +1,65 @@
+{
+  "protocol": "DRL_SLA_Task_Scheduler_Notebook_fixed (2).ipynb evaluate(): random/np seed = block + episode, tasks generated inline",
+  "blocks": [
+    1000,
+    1100,
+    1200,
+    1300
+  ],
+  "episodes": 30,
+  "steps": 4080,
+  "load": {
+    "Light": 1.25,
+    "Normal": 1.0,
+    "Heavy": 0.85,
+    "Severe": 0.75
+  },
+  "burst": [
+    201,
+    400,
+    0.55
+  ],
+  "load_episodes": 10,
+  "load_steps": 1000,
+  "training_seeds": {
+    "proposed": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "nsla": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "v5": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "v5_nores": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "v5_tuning_seeds": "9000-9005 (disjoint from all blocks)"
+}

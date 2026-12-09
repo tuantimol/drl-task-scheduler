@@ -1,0 +1,4083 @@
+{
+  "iterations": [
+    {
+      "iteration": 0,
+      "loss": 0.048140835016965866,
+      "mean_value": -0.14386382699012756,
+      "epsilon": 0.3,
+      "elapsed_s": 0.04
+    },
+    {
+      "iteration": 1000,
+      "loss": 0.0011507765157148242,
+      "mean_value": 2.4086291790008545,
+      "epsilon": 0.2,
+      "elapsed_s": 2.9
+    },
+    {
+      "iteration": 2000,
+      "loss": 0.002835765713825822,
+      "mean_value": 4.065136909484863,
+      "epsilon": 0.1,
+      "elapsed_s": 5.76
+    },
+    {
+      "iteration": 3000,
+      "loss": 0.004190424922853708,
+      "mean_value": 5.090514659881592,
+      "epsilon": 0.0,
+      "elapsed_s": 8.63
+    },
+    {
+      "iteration": 4000,
+      "loss": 0.0025721851270645857,
+      "mean_value": 5.749527454376221,
+      "epsilon": 0.0,
+      "elapsed_s": 11.47
+    },
+    {
+      "iteration": 5000,
+      "loss": 0.0024846221785992384,
+      "mean_value": 6.144601821899414,
+      "epsilon": 0.0,
+      "elapsed_s": 14.23
+    },
+    {
+      "iteration": 6000,
+      "loss": 0.0007161166286095977,
+      "mean_value": 6.42061710357666,
+      "epsilon": 0.0,
+      "elapsed_s": 17.08
+    },
+    {
+      "iteration": 7000,
+      "loss": 0.0005108535988256335,
+      "mean_value": 6.552460193634033,
+      "epsilon": 0.0,
+      "elapsed_s": 19.94
+    },
+    {
+      "iteration": 8000,
+      "loss": 0.0008653834229335189,
+      "mean_value": 6.624370098114014,
+      "epsilon": 0.0,
+      "elapsed_s": 22.73
+    },
+    {
+      "iteration": 9000,
+      "loss": 0.0002893471100833267,
+      "mean_value": 6.645245552062988,
+      "epsilon": 0.0,
+      "elapsed_s": 25.45
+    },
+    {
+      "iteration": 9999,
+      "loss": 0.0002669273526407778,
+      "mean_value": 7.049969673156738,
+      "epsilon": 0.0,
+      "elapsed_s": 28.24
+    }
+  ],
+  "episodes": [
+    {
+      "episode": 1,
+      "drain_factor": 0.8200478872620557,
+      "epsilon": 0.2501,
+      "SLA_Violation_pct": 4.2,
+      "Latency_ms": 40.668959620329986,
+      "Energy_J": 0.2123106688009327
+    },
+    {
+      "episode": 2,
+      "drain_factor": 0.8440192432191802,
+      "epsilon": 0.2501,
+      "SLA_Violation_pct": 4.2,
+      "Latency_ms": 40.7362062263007,
+      "Energy_J": 0.2131179968710404
+    },
+    {
+      "episode": 3,
+      "drain_factor": 1.1792467313862822,
+      "epsilon": 0.2501,
+      "SLA_Violation_pct": 4.2,
+      "Latency_ms": 39.683621154806005,
+      "Energy_J": 0.19747662051845044
+    },
+    {
+      "episode": 4,
+      "drain_factor": 0.709745362387813,
+      "epsilon": 0.2501,
+      "SLA_Violation_pct": 6.4,
+      "Latency_ms": 48.39716600583044,
+      "Energy_J": 0.21160828552287841
+    },
+    {
+      "episode": 5,
+      "drain_factor": 1.040065341877675,
+      "epsilon": 0.2501,
+      "SLA_Violation_pct": 3.4,
+      "Latency_ms": 40.179499072977904,
+      "Energy_J": 0.2031332538726476
+    },
+    {
+      "episode": 6,
+      "drain_factor": 1.1235643424276667,
+      "epsilon": 0.2501,
+      "SLA_Violation_pct": 5.4,
+      "Latency_ms": 39.33340969106109,
+      "Energy_J": 0.2014828314323637
+    },
+    {
+      "episode": 7,
+      "drain_factor": 0.7721356976882923,
+      "epsilon": 0.2501,
+      "SLA_Violation_pct": 6.4,
+      "Latency_ms": 41.87196177401076,
+      "Energy_J": 0.21258139359322503
+    },
+    {
+      "episode": 8,
+      "drain_factor": 0.6858453077664943,
+      "epsilon": 0.2501,
+      "SLA_Violation_pct": 6.0,
+      "Latency_ms": 50.696595557872314,
+      "Energy_J": 0.21174426322396211
+    },
+    {
+      "episode": 9,
+      "drain_factor": 0.8287300891389248,
+      "epsilon": 0.2501,
+      "SLA_Violation_pct": 3.6,
+      "Latency_ms": 41.54531364660136,
+      "Energy_J": 0.21112276839005442
+    },
+    {
+      "episode": 10,
+      "drain_factor": 1.0773314596691352,
+      "epsilon": 0.2501,
+      "SLA_Violation_pct": 3.8,
+      "Latency_ms": 39.72453667866721,
+      "Energy_J": 0.20195949067024846
+    },
+    {
+      "episode": 11,
+      "drain_factor": 1.0154726808072783,
+      "epsilon": 0.2501,
+      "SLA_Violation_pct": 4.0,
+      "Latency_ms": 39.457120553923886,
+      "Energy_J": 0.2058027390583771
+    },
+    {
+      "episode": 12,
+      "drain_factor": 0.7475404711484686,
+      "epsilon": 0.2501,
+      "SLA_Violation_pct": 4.8,
+      "Latency_ms": 45.3408386626208,
+      "Energy_J": 0.21715185409438548
+    },
+    {
+      "episode": 13,
+      "drain_factor": 0.9312100140231117,
+      "epsilon": 0.2501,
+      "SLA_Violation_pct": 3.2,
+      "Latency_ms": 38.332606477221475,
+      "Energy_J": 0.20471372125005718
+    },
+    {
+      "episode": 14,
+      "drain_factor": 1.085043244073438,
+      "epsilon": 0.2501,
+      "SLA_Violation_pct": 3.6,
+      "Latency_ms": 38.5862688313962,
+      "Energy_J": 0.20041276717889453
+    },
+    {
+      "episode": 15,
+      "drain_factor": 0.9248100376255831,
+      "epsilon": 0.2501,
+      "SLA_Violation_pct": 5.6,
+      "Latency_ms": 40.82732621848837,
+      "Energy_J": 0.21244423846346336
+    },
+    {
+      "episode": 16,
+      "drain_factor": 1.0615698595281757,
+      "epsilon": 0.2501,
+      "SLA_Violation_pct": 3.6,
+      "Latency_ms": 39.02841255775965,
+      "Energy_J": 0.20220486469298618
+    },
+    {
+      "episode": 17,
+      "drain_factor": 1.27883336912089,
+      "epsilon": 0.2501,
+      "SLA_Violation_pct": 4.0,
+      "Latency_ms": 40.82030541650879,
+      "Energy_J": 0.1979017799609582
+    },
+    {
+      "episode": 18,
+      "drain_factor": 1.0939921345012564,
+      "epsilon": 0.2501,
+      "SLA_Violation_pct": 3.2,
+      "Latency_ms": 39.91242509043243,
+      "Energy_J": 0.2048707181734833
+    },
+    {
+      "episode": 19,
+      "drain_factor": 0.904556141502017,
+      "epsilon": 0.2501,
+      "SLA_Violation_pct": 2.6,
+      "Latency_ms": 38.63263024203386,
+      "Energy_J": 0.20599125541553728
+    },
+    {
+      "episode": 20,
+      "drain_factor": 0.7717141703180638,
+      "epsilon": 0.2501,
+      "SLA_Violation_pct": 5.2,
+      "Latency_ms": 43.57617690437874,
+      "Energy_J": 0.2107396988559904
+    },
+    {
+      "episode": 21,
+      "drain_factor": 0.8748744326216266,
+      "epsilon": 0.2501,
+      "SLA_Violation_pct": 5.4,
+      "Latency_ms": 38.5145817840008,
+      "Energy_J": 0.20841621707611946
+    },
+    {
+      "episode": 22,
+      "drain_factor": 0.9821928828202251,
+      "epsilon": 0.2501,
+      "SLA_Violation_pct": 4.4,
+      "Latency_ms": 40.41732178142898,
+      "Energy_J": 0.20769729880280083
+    },
+    {
+      "episode": 23,
+      "drain_factor": 1.2292861161753765,
+      "epsilon": 0.2501,
+      "SLA_Violation_pct": 2.8,
+      "Latency_ms": 40.36448016047121,
+      "Energy_J": 0.20110607860856264
+    },
+    {
+      "episode": 24,
+      "drain_factor": 1.154116562607248,
+      "epsilon": 0.2501,
+      "SLA_Violation_pct": 3.2,
+      "Latency_ms": 40.0776143847014,
+      "Energy_J": 0.19872065015145987
+    },
+    {
+      "episode": 25,
+      "drain_factor": 0.8567952903999934,
+      "epsilon": 0.2501,
+      "SLA_Violation_pct": 3.0,
+      "Latency_ms": 39.745496927850404,
+      "Energy_J": 0.20880391589982822
+    },
+    {
+      "episode": 26,
+      "drain_factor": 1.140692991537577,
+      "epsilon": 0.2001,
+      "SLA_Violation_pct": 5.2,
+      "Latency_ms": 40.707033363699445,
+      "Energy_J": 0.19733536190884604
+    },
+    {
+      "episode": 27,
+      "drain_factor": 0.908489471470963,
+      "epsilon": 0.2001,
+      "SLA_Violation_pct": 3.8,
+      "Latency_ms": 39.75003670758511,
+      "Energy_J": 0.2071790336056039
+    },
+    {
+      "episode": 28,
+      "drain_factor": 0.688038207249624,
+      "epsilon": 0.2001,
+      "SLA_Violation_pct": 8.2,
+      "Latency_ms": 50.5095154969786,
+      "Energy_J": 0.21161869995227323
+    },
+    {
+      "episode": 29,
+      "drain_factor": 1.0610072415332659,
+      "epsilon": 0.2001,
+      "SLA_Violation_pct": 4.4,
+      "Latency_ms": 38.244728002529754,
+      "Energy_J": 0.1964404672001542
+    },
+    {
+      "episode": 30,
+      "drain_factor": 0.8916127553732524,
+      "epsilon": 0.2001,
+      "SLA_Violation_pct": 5.8,
+      "Latency_ms": 39.268434282489075,
+      "Energy_J": 0.20741625752313075
+    },
+    {
+      "episode": 31,
+      "drain_factor": 0.8651685966954873,
+      "epsilon": 0.2001,
+      "SLA_Violation_pct": 3.6,
+      "Latency_ms": 38.68301211626711,
+      "Energy_J": 0.2044680907875127
+    },
+    {
+      "episode": 32,
+      "drain_factor": 1.0275166338784731,
+      "epsilon": 0.2001,
+      "SLA_Violation_pct": 5.2,
+      "Latency_ms": 39.69577661285018,
+      "Energy_J": 0.1988293161765332
+    },
+    {
+      "episode": 33,
+      "drain_factor": 0.7140986286096523,
+      "epsilon": 0.2001,
+      "SLA_Violation_pct": 5.0,
+      "Latency_ms": 45.58338893405533,
+      "Energy_J": 0.20761238423348732
+    },
+    {
+      "episode": 34,
+      "drain_factor": 1.0210223214242942,
+      "epsilon": 0.2001,
+      "SLA_Violation_pct": 4.8,
+      "Latency_ms": 39.76654634478582,
+      "Energy_J": 0.19817561170360576
+    },
+    {
+      "episode": 35,
+      "drain_factor": 1.1503581420770996,
+      "epsilon": 0.2001,
+      "SLA_Violation_pct": 3.6,
+      "Latency_ms": 39.69859685889902,
+      "Energy_J": 0.19417317210686608
+    },
+    {
+      "episode": 36,
+      "drain_factor": 0.9301395768273153,
+      "epsilon": 0.2001,
+      "SLA_Violation_pct": 5.2,
+      "Latency_ms": 39.7121821205985,
+      "Energy_J": 0.20676092639164495
+    },
+    {
+      "episode": 37,
+      "drain_factor": 0.9230736626541307,
+      "epsilon": 0.2001,
+      "SLA_Violation_pct": 3.8,
+      "Latency_ms": 38.712052325545535,
+      "Energy_J": 0.19828109778344527
+    },
+    {
+      "episode": 38,
+      "drain_factor": 0.6630965292911769,
+      "epsilon": 0.2001,
+      "SLA_Violation_pct": 8.4,
+      "Latency_ms": 53.3072130659287,
+      "Energy_J": 0.2128074477369677
+    },
+    {
+      "episode": 39,
+      "drain_factor": 0.8909136138756513,
+      "epsilon": 0.2001,
+      "SLA_Violation_pct": 3.8,
+      "Latency_ms": 38.77192453471588,
+      "Energy_J": 0.2028428176096123
+    },
+    {
+      "episode": 40,
+      "drain_factor": 1.1631648675377408,
+      "epsilon": 0.2001,
+      "SLA_Violation_pct": 3.0,
+      "Latency_ms": 40.31440604338223,
+      "Energy_J": 0.2015347865115925
+    },
+    {
+      "episode": 41,
+      "drain_factor": 0.8101126245093474,
+      "epsilon": 0.2001,
+      "SLA_Violation_pct": 3.8,
+      "Latency_ms": 41.972270804134844,
+      "Energy_J": 0.21675835225036405
+    },
+    {
+      "episode": 42,
+      "drain_factor": 0.9478490023463201,
+      "epsilon": 0.2001,
+      "SLA_Violation_pct": 4.2,
+      "Latency_ms": 38.524649815009184,
+      "Energy_J": 0.20047423911872322
+    },
+    {
+      "episode": 43,
+      "drain_factor": 0.9346767829949303,
+      "epsilon": 0.2001,
+      "SLA_Violation_pct": 5.4,
+      "Latency_ms": 39.4039163235668,
+      "Energy_J": 0.2045989027036296
+    },
+    {
+      "episode": 44,
+      "drain_factor": 0.9597761048717028,
+      "epsilon": 0.2001,
+      "SLA_Violation_pct": 6.0,
+      "Latency_ms": 40.259366267162825,
+      "Energy_J": 0.20773077744421217
+    },
+    {
+      "episode": 45,
+      "drain_factor": 1.1000309287918544,
+      "epsilon": 0.2001,
+      "SLA_Violation_pct": 4.8,
+      "Latency_ms": 39.166433317795196,
+      "Energy_J": 0.19330990529302103
+    },
+    {
+      "episode": 46,
+      "drain_factor": 0.9990332335088115,
+      "epsilon": 0.2001,
+      "SLA_Violation_pct": 4.2,
+      "Latency_ms": 39.61388594009534,
+      "Energy_J": 0.2007053475280098
+    },
+    {
+      "episode": 47,
+      "drain_factor": 1.1808024074369692,
+      "epsilon": 0.2001,
+      "SLA_Violation_pct": 4.8,
+      "Latency_ms": 39.054384194104145,
+      "Energy_J": 0.18979812195712617
+    },
+    {
+      "episode": 48,
+      "drain_factor": 1.0809794629393428,
+      "epsilon": 0.2001,
+      "SLA_Violation_pct": 5.6,
+      "Latency_ms": 39.094255719221124,
+      "Energy_J": 0.19696665959986034
+    },
+    {
+      "episode": 49,
+      "drain_factor": 0.7150713966005608,
+      "epsilon": 0.2001,
+      "SLA_Violation_pct": 5.4,
+      "Latency_ms": 47.314970114937665,
+      "Energy_J": 0.2151099317660242
+    },
+    {
+      "episode": 50,
+      "drain_factor": 1.1806907842908345,
+      "epsilon": 0.2001,
+      "SLA_Violation_pct": 3.4,
+      "Latency_ms": 39.91110594814455,
+      "Energy_J": 0.19185717409507677
+    },
+    {
+      "episode": 51,
+      "drain_factor": 1.0813574561752133,
+      "epsilon": 0.15009999999999998,
+      "SLA_Violation_pct": 4.8,
+      "Latency_ms": 39.79906716029175,
+      "Energy_J": 0.2031315645955917
+    },
+    {
+      "episode": 52,
+      "drain_factor": 0.7751206747152823,
+      "epsilon": 0.15009999999999998,
+      "SLA_Violation_pct": 5.4,
+      "Latency_ms": 44.412182191115555,
+      "Energy_J": 0.21113329873470624
+    },
+    {
+      "episode": 53,
+      "drain_factor": 0.9317526034547783,
+      "epsilon": 0.15009999999999998,
+      "SLA_Violation_pct": 5.0,
+      "Latency_ms": 38.74232428530135,
+      "Energy_J": 0.20095282900966258
+    },
+    {
+      "episode": 54,
+      "drain_factor": 0.7288801436945342,
+      "epsilon": 0.15009999999999998,
+      "SLA_Violation_pct": 6.6,
+      "Latency_ms": 45.91974376459693,
+      "Energy_J": 0.20913905534127816
+    },
+    {
+      "episode": 55,
+      "drain_factor": 1.213599999201298,
+      "epsilon": 0.15009999999999998,
+      "SLA_Violation_pct": 4.2,
+      "Latency_ms": 38.30583470295645,
+      "Energy_J": 0.19664507510471024
+    },
+    {
+      "episode": 56,
+      "drain_factor": 0.6843031419367459,
+      "epsilon": 0.15009999999999998,
+      "SLA_Violation_pct": 6.0,
+      "Latency_ms": 49.81249363302093,
+      "Energy_J": 0.21421712461592504
+    },
+    {
+      "episode": 57,
+      "drain_factor": 0.9182080429064465,
+      "epsilon": 0.15009999999999998,
+      "SLA_Violation_pct": 3.4,
+      "Latency_ms": 40.170839260308945,
+      "Energy_J": 0.20305796815420588
+    },
+    {
+      "episode": 58,
+      "drain_factor": 1.047628240289607,
+      "epsilon": 0.15009999999999998,
+      "SLA_Violation_pct": 4.4,
+      "Latency_ms": 39.09853963260452,
+      "Energy_J": 0.2035606386658602
+    },
+    {
+      "episode": 59,
+      "drain_factor": 0.8387936017073138,
+      "epsilon": 0.15009999999999998,
+      "SLA_Violation_pct": 4.6,
+      "Latency_ms": 39.9584878729716,
+      "Energy_J": 0.2083710807155724
+    },
+    {
+      "episode": 60,
+      "drain_factor": 0.7394256455202872,
+      "epsilon": 0.15009999999999998,
+      "SLA_Violation_pct": 6.2,
+      "Latency_ms": 46.94755997148641,
+      "Energy_J": 0.21591028289781658
+    },
+    {
+      "episode": 61,
+      "drain_factor": 1.23189620773312,
+      "epsilon": 0.15009999999999998,
+      "SLA_Violation_pct": 2.8,
+      "Latency_ms": 38.843094135724414,
+      "Energy_J": 0.1940632292229118
+    },
+    {
+      "episode": 62,
+      "drain_factor": 1.2823927781964932,
+      "epsilon": 0.15009999999999998,
+      "SLA_Violation_pct": 5.6,
+      "Latency_ms": 39.096670539987656,
+      "Energy_J": 0.19608616648417201
+    },
+    {
+      "episode": 63,
+      "drain_factor": 1.0624382800999013,
+      "epsilon": 0.15009999999999998,
+      "SLA_Violation_pct": 4.2,
+      "Latency_ms": 38.58024357170346,
+      "Energy_J": 0.20119748107807334
+    },
+    {
+      "episode": 64,
+      "drain_factor": 1.1990120917387057,
+      "epsilon": 0.15009999999999998,
+      "SLA_Violation_pct": 4.2,
+      "Latency_ms": 39.624039560027796,
+      "Energy_J": 0.20278008643662238
+    },
+    {
+      "episode": 65,
+      "drain_factor": 1.0519304294939817,
+      "epsilon": 0.15009999999999998,
+      "SLA_Violation_pct": 5.4,
+      "Latency_ms": 38.50196430528607,
+      "Energy_J": 0.1988866040761445
+    },
+    {
+      "episode": 66,
+      "drain_factor": 1.0764609178614468,
+      "epsilon": 0.15009999999999998,
+      "SLA_Violation_pct": 3.8,
+      "Latency_ms": 39.679916621853614,
+      "Energy_J": 0.20223888555467084
+    },
+    {
+      "episode": 67,
+      "drain_factor": 1.2316328491532658,
+      "epsilon": 0.15009999999999998,
+      "SLA_Violation_pct": 3.0,
+      "Latency_ms": 37.983642386406295,
+      "Energy_J": 0.19375932762542034
+    },
+    {
+      "episode": 68,
+      "drain_factor": 0.8642178014158151,
+      "epsilon": 0.15009999999999998,
+      "SLA_Violation_pct": 3.2,
+      "Latency_ms": 42.58628124294709,
+      "Energy_J": 0.21519671240201257
+    },
+    {
+      "episode": 69,
+      "drain_factor": 0.761149744254914,
+      "epsilon": 0.15009999999999998,
+      "SLA_Violation_pct": 2.8,
+      "Latency_ms": 44.49444657168602,
+      "Energy_J": 0.20685927132330742
+    },
+    {
+      "episode": 70,
+      "drain_factor": 1.0330197693610006,
+      "epsilon": 0.15009999999999998,
+      "SLA_Violation_pct": 4.8,
+      "Latency_ms": 39.79738807057656,
+      "Energy_J": 0.20249274421518929
+    },
+    {
+      "episode": 71,
+      "drain_factor": 0.6525227047873244,
+      "epsilon": 0.15009999999999998,
+      "SLA_Violation_pct": 8.2,
+      "Latency_ms": 54.55311509692789,
+      "Energy_J": 0.20957418287830368
+    },
+    {
+      "episode": 72,
+      "drain_factor": 0.6539246607112423,
+      "epsilon": 0.15009999999999998,
+      "SLA_Violation_pct": 9.2,
+      "Latency_ms": 56.395662395661574,
+      "Energy_J": 0.2167734229247234
+    },
+    {
+      "episode": 73,
+      "drain_factor": 0.7837917822253002,
+      "epsilon": 0.15009999999999998,
+      "SLA_Violation_pct": 4.2,
+      "Latency_ms": 42.9415254505024,
+      "Energy_J": 0.21197213127991707
+    },
+    {
+      "episode": 74,
+      "drain_factor": 0.9227019399279703,
+      "epsilon": 0.15009999999999998,
+      "SLA_Violation_pct": 3.6,
+      "Latency_ms": 40.028943708439904,
+      "Energy_J": 0.2083349431764714
+    },
+    {
+      "episode": 75,
+      "drain_factor": 0.8996446416921491,
+      "epsilon": 0.15009999999999998,
+      "SLA_Violation_pct": 3.0,
+      "Latency_ms": 39.66197342887166,
+      "Energy_J": 0.20644826983048054
+    },
+    {
+      "episode": 76,
+      "drain_factor": 1.0743824585009754,
+      "epsilon": 0.1001,
+      "SLA_Violation_pct": 3.8,
+      "Latency_ms": 38.15214525726912,
+      "Energy_J": 0.2046456696400626
+    },
+    {
+      "episode": 77,
+      "drain_factor": 0.7044061050971162,
+      "epsilon": 0.1001,
+      "SLA_Violation_pct": 6.6,
+      "Latency_ms": 49.85279045147281,
+      "Energy_J": 0.20991739451710992
+    },
+    {
+      "episode": 78,
+      "drain_factor": 0.9062100859626532,
+      "epsilon": 0.1001,
+      "SLA_Violation_pct": 2.2,
+      "Latency_ms": 40.14086436525171,
+      "Energy_J": 0.20522736370369113
+    },
+    {
+      "episode": 79,
+      "drain_factor": 1.2105974532298471,
+      "epsilon": 0.1001,
+      "SLA_Violation_pct": 5.0,
+      "Latency_ms": 39.80873369751443,
+      "Energy_J": 0.19965919011700395
+    },
+    {
+      "episode": 80,
+      "drain_factor": 1.172454276449494,
+      "epsilon": 0.1001,
+      "SLA_Violation_pct": 4.8,
+      "Latency_ms": 38.66590301431827,
+      "Energy_J": 0.20162749556454404
+    },
+    {
+      "episode": 81,
+      "drain_factor": 1.234960081406473,
+      "epsilon": 0.1001,
+      "SLA_Violation_pct": 5.2,
+      "Latency_ms": 39.30198989431381,
+      "Energy_J": 0.19909570516610003
+    },
+    {
+      "episode": 82,
+      "drain_factor": 0.8934333509523555,
+      "epsilon": 0.1001,
+      "SLA_Violation_pct": 4.6,
+      "Latency_ms": 40.207205139237814,
+      "Energy_J": 0.20621289989825115
+    },
+    {
+      "episode": 83,
+      "drain_factor": 1.1016194534559918,
+      "epsilon": 0.1001,
+      "SLA_Violation_pct": 4.4,
+      "Latency_ms": 37.99518561689735,
+      "Energy_J": 0.20247918963120987
+    },
+    {
+      "episode": 84,
+      "drain_factor": 0.8189077518502649,
+      "epsilon": 0.1001,
+      "SLA_Violation_pct": 3.6,
+      "Latency_ms": 41.57509794725537,
+      "Energy_J": 0.21094867752198573
+    },
+    {
+      "episode": 85,
+      "drain_factor": 0.6722441816794668,
+      "epsilon": 0.1001,
+      "SLA_Violation_pct": 7.4,
+      "Latency_ms": 53.9629963697526,
+      "Energy_J": 0.21087311861356306
+    },
+    {
+      "episode": 86,
+      "drain_factor": 1.1494019070944275,
+      "epsilon": 0.1001,
+      "SLA_Violation_pct": 2.8,
+      "Latency_ms": 38.5514134879939,
+      "Energy_J": 0.20144127616856666
+    },
+    {
+      "episode": 87,
+      "drain_factor": 0.7655945336682635,
+      "epsilon": 0.1001,
+      "SLA_Violation_pct": 2.8,
+      "Latency_ms": 43.73575403417768,
+      "Energy_J": 0.21212838259176411
+    },
+    {
+      "episode": 88,
+      "drain_factor": 0.7451539367469797,
+      "epsilon": 0.1001,
+      "SLA_Violation_pct": 6.8,
+      "Latency_ms": 47.022166472232904,
+      "Energy_J": 0.21762396460191755
+    },
+    {
+      "episode": 89,
+      "drain_factor": 1.1757133001083522,
+      "epsilon": 0.1001,
+      "SLA_Violation_pct": 5.0,
+      "Latency_ms": 38.76745084184199,
+      "Energy_J": 0.19983942711246067
+    },
+    {
+      "episode": 90,
+      "drain_factor": 0.8888189467450076,
+      "epsilon": 0.1001,
+      "SLA_Violation_pct": 2.8,
+      "Latency_ms": 41.11388888135867,
+      "Energy_J": 0.21258035524094826
+    },
+    {
+      "episode": 91,
+      "drain_factor": 1.0714362093507408,
+      "epsilon": 0.1001,
+      "SLA_Violation_pct": 7.0,
+      "Latency_ms": 37.59814959198929,
+      "Energy_J": 0.20493853042049415
+    },
+    {
+      "episode": 92,
+      "drain_factor": 1.082488552975688,
+      "epsilon": 0.1001,
+      "SLA_Violation_pct": 4.8,
+      "Latency_ms": 37.275893530931334,
+      "Energy_J": 0.20175098008169573
+    },
+    {
+      "episode": 93,
+      "drain_factor": 0.9685319885535597,
+      "epsilon": 0.1001,
+      "SLA_Violation_pct": 3.4,
+      "Latency_ms": 40.574120283259205,
+      "Energy_J": 0.20666603679205228
+    },
+    {
+      "episode": 94,
+      "drain_factor": 1.1856592734237434,
+      "epsilon": 0.1001,
+      "SLA_Violation_pct": 6.0,
+      "Latency_ms": 39.16553035480434,
+      "Energy_J": 0.20122022417614632
+    },
+    {
+      "episode": 95,
+      "drain_factor": 1.2716224334213038,
+      "epsilon": 0.1001,
+      "SLA_Violation_pct": 5.0,
+      "Latency_ms": 38.92232005496931,
+      "Energy_J": 0.19918422541729214
+    },
+    {
+      "episode": 96,
+      "drain_factor": 0.7550367865118464,
+      "epsilon": 0.1001,
+      "SLA_Violation_pct": 5.6,
+      "Latency_ms": 45.99733622026578,
+      "Energy_J": 0.21195185506158942
+    },
+    {
+      "episode": 97,
+      "drain_factor": 1.1839291611881753,
+      "epsilon": 0.1001,
+      "SLA_Violation_pct": 4.2,
+      "Latency_ms": 37.73846790491453,
+      "Energy_J": 0.1943818054026959
+    },
+    {
+      "episode": 98,
+      "drain_factor": 0.9579224251123895,
+      "epsilon": 0.1001,
+      "SLA_Violation_pct": 4.4,
+      "Latency_ms": 38.81286264925059,
+      "Energy_J": 0.2036815661992536
+    },
+    {
+      "episode": 99,
+      "drain_factor": 1.295244150431443,
+      "epsilon": 0.1001,
+      "SLA_Violation_pct": 4.2,
+      "Latency_ms": 39.00951930043333,
+      "Energy_J": 0.19610824647267525
+    },
+    {
+      "episode": 100,
+      "drain_factor": 1.076750415994744,
+      "epsilon": 0.1001,
+      "SLA_Violation_pct": 4.4,
+      "Latency_ms": 37.97827277408093,
+      "Energy_J": 0.2040226112142474
+    },
+    {
+      "episode": 101,
+      "drain_factor": 0.8500681837297086,
+      "epsilon": 0.05010000000000001,
+      "SLA_Violation_pct": 5.6,
+      "Latency_ms": 43.58619048257278,
+      "Energy_J": 0.2148502988556585
+    },
+    {
+      "episode": 102,
+      "drain_factor": 1.1904132954241526,
+      "epsilon": 0.05010000000000001,
+      "SLA_Violation_pct": 3.8,
+      "Latency_ms": 38.12171298307793,
+      "Energy_J": 0.19960999770253704
+    },
+    {
+      "episode": 103,
+      "drain_factor": 0.841315419593614,
+      "epsilon": 0.05010000000000001,
+      "SLA_Violation_pct": 5.6,
+      "Latency_ms": 42.085051229394715,
+      "Energy_J": 0.214274087156335
+    },
+    {
+      "episode": 104,
+      "drain_factor": 1.041238287183544,
+      "epsilon": 0.05010000000000001,
+      "SLA_Violation_pct": 4.2,
+      "Latency_ms": 36.536693870810936,
+      "Energy_J": 0.20179015125239674
+    },
+    {
+      "episode": 105,
+      "drain_factor": 0.6864087602800133,
+      "epsilon": 0.05010000000000001,
+      "SLA_Violation_pct": 7.2,
+      "Latency_ms": 50.86567021553906,
+      "Energy_J": 0.2120000600175196
+    },
+    {
+      "episode": 106,
+      "drain_factor": 0.9517471689236661,
+      "epsilon": 0.05010000000000001,
+      "SLA_Violation_pct": 4.4,
+      "Latency_ms": 37.93625833827923,
+      "Energy_J": 0.20970129731641482
+    },
+    {
+      "episode": 107,
+      "drain_factor": 1.1592320043771676,
+      "epsilon": 0.05010000000000001,
+      "SLA_Violation_pct": 4.0,
+      "Latency_ms": 40.08523551904021,
+      "Energy_J": 0.20380307640235765
+    },
+    {
+      "episode": 108,
+      "drain_factor": 1.250335061820473,
+      "epsilon": 0.05010000000000001,
+      "SLA_Violation_pct": 4.0,
+      "Latency_ms": 40.861129159348536,
+      "Energy_J": 0.2025596882554395
+    },
+    {
+      "episode": 109,
+      "drain_factor": 1.1103127466837504,
+      "epsilon": 0.05010000000000001,
+      "SLA_Violation_pct": 5.8,
+      "Latency_ms": 37.32645332787971,
+      "Energy_J": 0.20398413206077137
+    },
+    {
+      "episode": 110,
+      "drain_factor": 1.1809350925591642,
+      "epsilon": 0.05010000000000001,
+      "SLA_Violation_pct": 5.2,
+      "Latency_ms": 40.11205860369259,
+      "Energy_J": 0.20609343405326339
+    },
+    {
+      "episode": 111,
+      "drain_factor": 0.8269604206389098,
+      "epsilon": 0.05010000000000001,
+      "SLA_Violation_pct": 4.4,
+      "Latency_ms": 42.00629316623253,
+      "Energy_J": 0.21467073394511568
+    },
+    {
+      "episode": 112,
+      "drain_factor": 0.8565233576793656,
+      "epsilon": 0.05010000000000001,
+      "SLA_Violation_pct": 3.8,
+      "Latency_ms": 40.25216053326494,
+      "Energy_J": 0.21069771703467838
+    },
+    {
+      "episode": 113,
+      "drain_factor": 0.8766632443828677,
+      "epsilon": 0.05010000000000001,
+      "SLA_Violation_pct": 4.2,
+      "Latency_ms": 41.60867872841821,
+      "Energy_J": 0.20961727457743332
+    },
+    {
+      "episode": 114,
+      "drain_factor": 0.830794639661912,
+      "epsilon": 0.05010000000000001,
+      "SLA_Violation_pct": 4.6,
+      "Latency_ms": 41.980062222272885,
+      "Energy_J": 0.21228683769350412
+    },
+    {
+      "episode": 115,
+      "drain_factor": 0.784861937230479,
+      "epsilon": 0.05010000000000001,
+      "SLA_Violation_pct": 5.8,
+      "Latency_ms": 42.944721759799954,
+      "Energy_J": 0.21233455804346263
+    },
+    {
+      "episode": 116,
+      "drain_factor": 0.9789832928570988,
+      "epsilon": 0.05010000000000001,
+      "SLA_Violation_pct": 3.6,
+      "Latency_ms": 36.5811841553445,
+      "Energy_J": 0.20372064574315163
+    },
+    {
+      "episode": 117,
+      "drain_factor": 1.2707662023772432,
+      "epsilon": 0.05010000000000001,
+      "SLA_Violation_pct": 4.8,
+      "Latency_ms": 39.18217359332983,
+      "Energy_J": 0.19803010004127794
+    },
+    {
+      "episode": 118,
+      "drain_factor": 1.0972630975664777,
+      "epsilon": 0.05010000000000001,
+      "SLA_Violation_pct": 4.8,
+      "Latency_ms": 38.02579377257258,
+      "Energy_J": 0.20416796613564064
+    },
+    {
+      "episode": 119,
+      "drain_factor": 1.2052295865505853,
+      "epsilon": 0.05010000000000001,
+      "SLA_Violation_pct": 4.0,
+      "Latency_ms": 39.541116777847506,
+      "Energy_J": 0.20049639497454183
+    },
+    {
+      "episode": 120,
+      "drain_factor": 0.8757895264281559,
+      "epsilon": 0.05010000000000001,
+      "SLA_Violation_pct": 3.8,
+      "Latency_ms": 41.69304560164299,
+      "Energy_J": 0.21300100880517392
+    },
+    {
+      "episode": 121,
+      "drain_factor": 1.2399598455217031,
+      "epsilon": 0.05010000000000001,
+      "SLA_Violation_pct": 4.0,
+      "Latency_ms": 39.73358900469787,
+      "Energy_J": 0.20088538335461187
+    },
+    {
+      "episode": 122,
+      "drain_factor": 0.9280154625135296,
+      "epsilon": 0.05010000000000001,
+      "SLA_Violation_pct": 5.6,
+      "Latency_ms": 39.896783466110364,
+      "Energy_J": 0.20589336114061615
+    },
+    {
+      "episode": 123,
+      "drain_factor": 0.8393345019499117,
+      "epsilon": 0.05010000000000001,
+      "SLA_Violation_pct": 5.6,
+      "Latency_ms": 42.13674233131916,
+      "Energy_J": 0.2163817458009187
+    },
+    {
+      "episode": 124,
+      "drain_factor": 1.0673298508150886,
+      "epsilon": 0.05010000000000001,
+      "SLA_Violation_pct": 5.4,
+      "Latency_ms": 38.3127662487672,
+      "Energy_J": 0.20524914016484133
+    },
+    {
+      "episode": 125,
+      "drain_factor": 1.1334363139940034,
+      "epsilon": 0.05010000000000001,
+      "SLA_Violation_pct": 6.8,
+      "Latency_ms": 38.82254704107156,
+      "Energy_J": 0.20715322310617584
+    },
+    {
+      "episode": 126,
+      "drain_factor": 0.7170969506138236,
+      "epsilon": 9.999999999998899e-05,
+      "SLA_Violation_pct": 3.4,
+      "Latency_ms": 48.64130122760342,
+      "Energy_J": 0.20957165129534192
+    },
+    {
+      "episode": 127,
+      "drain_factor": 1.0859111332908218,
+      "epsilon": 9.999999999998899e-05,
+      "SLA_Violation_pct": 4.4,
+      "Latency_ms": 38.73452641496247,
+      "Energy_J": 0.2069630978804689
+    },
+    {
+      "episode": 128,
+      "drain_factor": 0.6647013698643661,
+      "epsilon": 9.999999999998899e-05,
+      "SLA_Violation_pct": 7.0,
+      "Latency_ms": 53.74934949994341,
+      "Energy_J": 0.21647094483216345
+    },
+    {
+      "episode": 129,
+      "drain_factor": 1.1781155459776158,
+      "epsilon": 9.999999999998899e-05,
+      "SLA_Violation_pct": 3.4,
+      "Latency_ms": 39.54508790639192,
+      "Energy_J": 0.2020523710428834
+    },
+    {
+      "episode": 130,
+      "drain_factor": 1.138364816427844,
+      "epsilon": 9.999999999998899e-05,
+      "SLA_Violation_pct": 4.0,
+      "Latency_ms": 37.35195640217476,
+      "Energy_J": 0.2016198466819601
+    },
+    {
+      "episode": 131,
+      "drain_factor": 0.6946584882426278,
+      "epsilon": 9.999999999998899e-05,
+      "SLA_Violation_pct": 5.6,
+      "Latency_ms": 50.27887156644363,
+      "Energy_J": 0.20850613387383476
+    },
+    {
+      "episode": 132,
+      "drain_factor": 0.7209504245968241,
+      "epsilon": 9.999999999998899e-05,
+      "SLA_Violation_pct": 4.8,
+      "Latency_ms": 48.01020780259589,
+      "Energy_J": 0.20648518450876255
+    },
+    {
+      "episode": 133,
+      "drain_factor": 0.6918300447514677,
+      "epsilon": 9.999999999998899e-05,
+      "SLA_Violation_pct": 5.0,
+      "Latency_ms": 50.551662681135824,
+      "Energy_J": 0.20541866483681345
+    },
+    {
+      "episode": 134,
+      "drain_factor": 1.0418091489407149,
+      "epsilon": 9.999999999998899e-05,
+      "SLA_Violation_pct": 7.0,
+      "Latency_ms": 38.0580827535248,
+      "Energy_J": 0.20837224336468022
+    },
+    {
+      "episode": 135,
+      "drain_factor": 0.9990969682976949,
+      "epsilon": 9.999999999998899e-05,
+      "SLA_Violation_pct": 3.4,
+      "Latency_ms": 38.3394639442148,
+      "Energy_J": 0.20729687472711936
+    },
+    {
+      "episode": 136,
+      "drain_factor": 1.0332081460356048,
+      "epsilon": 9.999999999998899e-05,
+      "SLA_Violation_pct": 5.4,
+      "Latency_ms": 37.89920896330834,
+      "Energy_J": 0.20536995080161186
+    },
+    {
+      "episode": 137,
+      "drain_factor": 0.8435630637367388,
+      "epsilon": 9.999999999998899e-05,
+      "SLA_Violation_pct": 4.6,
+      "Latency_ms": 42.30713776278026,
+      "Energy_J": 0.2129585037378534
+    },
+    {
+      "episode": 138,
+      "drain_factor": 1.2897881844007322,
+      "epsilon": 9.999999999998899e-05,
+      "SLA_Violation_pct": 3.6,
+      "Latency_ms": 39.335057428537134,
+      "Energy_J": 0.19734338042802196
+    },
+    {
+      "episode": 139,
+      "drain_factor": 1.1697212391626544,
+      "epsilon": 9.999999999998899e-05,
+      "SLA_Violation_pct": 5.0,
+      "Latency_ms": 38.92814039299633,
+      "Energy_J": 0.20170281312798582
+    },
+    {
+      "episode": 140,
+      "drain_factor": 1.0896358138805458,
+      "epsilon": 9.999999999998899e-05,
+      "SLA_Violation_pct": 5.6,
+      "Latency_ms": 38.6242285615832,
+      "Energy_J": 0.20608701213331784
+    },
+    {
+      "episode": 141,
+      "drain_factor": 1.1763865487920881,
+      "epsilon": 9.999999999998899e-05,
+      "SLA_Violation_pct": 4.0,
+      "Latency_ms": 37.095689684033424,
+      "Energy_J": 0.195211006006567
+    },
+    {
+      "episode": 142,
+      "drain_factor": 0.9130486808659659,
+      "epsilon": 9.999999999998899e-05,
+      "SLA_Violation_pct": 4.2,
+      "Latency_ms": 40.911430557391846,
+      "Energy_J": 0.2102122873324172
+    },
+    {
+      "episode": 143,
+      "drain_factor": 0.908077143290276,
+      "epsilon": 9.999999999998899e-05,
+      "SLA_Violation_pct": 5.8,
+      "Latency_ms": 43.18599649539534,
+      "Energy_J": 0.2146409705720134
+    },
+    {
+      "episode": 144,
+      "drain_factor": 1.0445321050642464,
+      "epsilon": 9.999999999998899e-05,
+      "SLA_Violation_pct": 3.2,
+      "Latency_ms": 37.2060172741119,
+      "Energy_J": 0.20120372813595777
+    },
+    {
+      "episode": 145,
+      "drain_factor": 1.099576897790762,
+      "epsilon": 9.999999999998899e-05,
+      "SLA_Violation_pct": 4.2,
+      "Latency_ms": 37.50625659616025,
+      "Energy_J": 0.20477504865061685
+    },
+    {
+      "episode": 146,
+      "drain_factor": 1.297911152688092,
+      "epsilon": 9.999999999998899e-05,
+      "SLA_Violation_pct": 6.2,
+      "Latency_ms": 39.11064505882383,
+      "Energy_J": 0.20033027558319352
+    },
+    {
+      "episode": 147,
+      "drain_factor": 0.9791933916369717,
+      "epsilon": 9.999999999998899e-05,
+      "SLA_Violation_pct": 5.0,
+      "Latency_ms": 38.810382962931996,
+      "Energy_J": 0.21050864675784303
+    },
+    {
+      "episode": 148,
+      "drain_factor": 0.7304240238866023,
+      "epsilon": 9.999999999998899e-05,
+      "SLA_Violation_pct": 5.6,
+      "Latency_ms": 47.69649029336792,
+      "Energy_J": 0.21704612902345707
+    },
+    {
+      "episode": 149,
+      "drain_factor": 0.8153538700052553,
+      "epsilon": 9.999999999998899e-05,
+      "SLA_Violation_pct": 4.2,
+      "Latency_ms": 42.71685266236163,
+      "Energy_J": 0.21640668589991358
+    },
+    {
+      "episode": 150,
+      "drain_factor": 1.1559599793569952,
+      "epsilon": 9.999999999998899e-05,
+      "SLA_Violation_pct": 5.6,
+      "Latency_ms": 39.01432437012111,
+      "Energy_J": 0.2034693692302019
+    },
+    {
+      "episode": 151,
+      "drain_factor": 0.9361730116621718,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.4,
+      "Latency_ms": 38.99417425950499,
+      "Energy_J": 0.21106618114012396
+    },
+    {
+      "episode": 152,
+      "drain_factor": 0.9289293173454722,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.2,
+      "Latency_ms": 38.88579401364115,
+      "Energy_J": 0.2067601793331027
+    },
+    {
+      "episode": 153,
+      "drain_factor": 1.2777064716376243,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.6,
+      "Latency_ms": 38.17488746210086,
+      "Energy_J": 0.1948683280835834
+    },
+    {
+      "episode": 154,
+      "drain_factor": 1.255981503173886,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.4,
+      "Latency_ms": 39.9393396635663,
+      "Energy_J": 0.20146072527820802
+    },
+    {
+      "episode": 155,
+      "drain_factor": 0.94463130325834,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.6,
+      "Latency_ms": 38.135588676844215,
+      "Energy_J": 0.20604825238838367
+    },
+    {
+      "episode": 156,
+      "drain_factor": 1.1921992744739307,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.2,
+      "Latency_ms": 38.2951236865361,
+      "Energy_J": 0.1994476740740569
+    },
+    {
+      "episode": 157,
+      "drain_factor": 0.9645095512878225,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 6.0,
+      "Latency_ms": 38.6616236007815,
+      "Energy_J": 0.21051152687312355
+    },
+    {
+      "episode": 158,
+      "drain_factor": 1.2145956845741859,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.2,
+      "Latency_ms": 37.94408392578325,
+      "Energy_J": 0.19747713175350035
+    },
+    {
+      "episode": 159,
+      "drain_factor": 0.7511898707769064,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.2,
+      "Latency_ms": 44.05224792108395,
+      "Energy_J": 0.20688426771897797
+    },
+    {
+      "episode": 160,
+      "drain_factor": 1.0692110673345896,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 2.8,
+      "Latency_ms": 37.98784942849354,
+      "Energy_J": 0.20208584373604382
+    },
+    {
+      "episode": 161,
+      "drain_factor": 1.1058228349478267,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.8,
+      "Latency_ms": 38.53046854877386,
+      "Energy_J": 0.20287080759509188
+    },
+    {
+      "episode": 162,
+      "drain_factor": 0.7544581292676414,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 8.4,
+      "Latency_ms": 43.70451717624418,
+      "Energy_J": 0.2143043612302693
+    },
+    {
+      "episode": 163,
+      "drain_factor": 0.8669059500329059,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.4,
+      "Latency_ms": 39.83466871868145,
+      "Energy_J": 0.20722983417560534
+    },
+    {
+      "episode": 164,
+      "drain_factor": 1.011559400095838,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.6,
+      "Latency_ms": 38.03001714240835,
+      "Energy_J": 0.20676605914025825
+    },
+    {
+      "episode": 165,
+      "drain_factor": 0.6926771756697241,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.2,
+      "Latency_ms": 48.827287476204795,
+      "Energy_J": 0.2110188071852276
+    },
+    {
+      "episode": 166,
+      "drain_factor": 0.8793411423857921,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.2,
+      "Latency_ms": 39.202317623544864,
+      "Energy_J": 0.20830719910315298
+    },
+    {
+      "episode": 167,
+      "drain_factor": 1.2884887630261905,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.0,
+      "Latency_ms": 39.19689132062231,
+      "Energy_J": 0.19731076932426334
+    },
+    {
+      "episode": 168,
+      "drain_factor": 1.0782831900909695,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.6,
+      "Latency_ms": 38.87142166000544,
+      "Energy_J": 0.2087559042606
+    },
+    {
+      "episode": 169,
+      "drain_factor": 0.6885579178213713,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.2,
+      "Latency_ms": 51.48909185345228,
+      "Energy_J": 0.21670734725973884
+    },
+    {
+      "episode": 170,
+      "drain_factor": 0.9949950970085071,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.2,
+      "Latency_ms": 37.49366338556981,
+      "Energy_J": 0.2072349125814175
+    },
+    {
+      "episode": 171,
+      "drain_factor": 1.118704485668721,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.8,
+      "Latency_ms": 41.16093230824285,
+      "Energy_J": 0.20859832775835235
+    },
+    {
+      "episode": 172,
+      "drain_factor": 0.8201434751078116,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.2,
+      "Latency_ms": 41.47523239949343,
+      "Energy_J": 0.21163085626475492
+    },
+    {
+      "episode": 173,
+      "drain_factor": 0.6591660345275685,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 9.6,
+      "Latency_ms": 53.467615161324005,
+      "Energy_J": 0.21134341166689843
+    },
+    {
+      "episode": 174,
+      "drain_factor": 1.1989234976879086,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.4,
+      "Latency_ms": 40.58578966767244,
+      "Energy_J": 0.20606942377872492
+    },
+    {
+      "episode": 175,
+      "drain_factor": 0.7948636374869251,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.0,
+      "Latency_ms": 42.17809442903382,
+      "Energy_J": 0.2112718839094467
+    },
+    {
+      "episode": 176,
+      "drain_factor": 0.7819908647058083,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.2,
+      "Latency_ms": 42.60685815705168,
+      "Energy_J": 0.20899813388507987
+    },
+    {
+      "episode": 177,
+      "drain_factor": 1.2919018717086568,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.0,
+      "Latency_ms": 38.25034946783334,
+      "Energy_J": 0.1945651096748514
+    },
+    {
+      "episode": 178,
+      "drain_factor": 1.0116267979567715,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.8,
+      "Latency_ms": 37.330128438433,
+      "Energy_J": 0.2027883435035549
+    },
+    {
+      "episode": 179,
+      "drain_factor": 0.8990998249832574,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.4,
+      "Latency_ms": 40.78633149019537,
+      "Energy_J": 0.21015901809104584
+    },
+    {
+      "episode": 180,
+      "drain_factor": 1.2044051081628004,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.6,
+      "Latency_ms": 38.95460243313291,
+      "Energy_J": 0.1985535403987248
+    },
+    {
+      "episode": 181,
+      "drain_factor": 1.1070176439615758,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.6,
+      "Latency_ms": 37.406204176241914,
+      "Energy_J": 0.19907983490896403
+    },
+    {
+      "episode": 182,
+      "drain_factor": 1.2881061924585817,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.0,
+      "Latency_ms": 39.30737195052552,
+      "Energy_J": 0.1975133530063643
+    },
+    {
+      "episode": 183,
+      "drain_factor": 0.6922821989417127,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.2,
+      "Latency_ms": 50.49075199008808,
+      "Energy_J": 0.2108246299250315
+    },
+    {
+      "episode": 184,
+      "drain_factor": 1.2174934031097666,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.6,
+      "Latency_ms": 40.27973086950989,
+      "Energy_J": 0.20254459213763915
+    },
+    {
+      "episode": 185,
+      "drain_factor": 0.7193686571899253,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.0,
+      "Latency_ms": 47.9353695911889,
+      "Energy_J": 0.21374773021898974
+    },
+    {
+      "episode": 186,
+      "drain_factor": 1.0458471879265896,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.4,
+      "Latency_ms": 37.057275865105865,
+      "Energy_J": 0.19987375136151111
+    },
+    {
+      "episode": 187,
+      "drain_factor": 1.2957725400819862,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 2.8,
+      "Latency_ms": 39.566510881306655,
+      "Energy_J": 0.20014762631477875
+    },
+    {
+      "episode": 188,
+      "drain_factor": 0.8433428573186684,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.6,
+      "Latency_ms": 40.985072179277566,
+      "Energy_J": 0.21176883249338596
+    },
+    {
+      "episode": 189,
+      "drain_factor": 0.7897492149283127,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.2,
+      "Latency_ms": 43.325903561479436,
+      "Energy_J": 0.2140702516533843
+    },
+    {
+      "episode": 190,
+      "drain_factor": 0.7969257289387501,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.0,
+      "Latency_ms": 43.25601185718388,
+      "Energy_J": 0.21463201244200744
+    },
+    {
+      "episode": 191,
+      "drain_factor": 0.9109094834228317,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.6,
+      "Latency_ms": 41.07632891424023,
+      "Energy_J": 0.21160214084203172
+    },
+    {
+      "episode": 192,
+      "drain_factor": 0.9784604425443566,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.8,
+      "Latency_ms": 37.561039911628704,
+      "Energy_J": 0.2050602817797196
+    },
+    {
+      "episode": 193,
+      "drain_factor": 0.6823329597771555,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 7.8,
+      "Latency_ms": 54.838363359303614,
+      "Energy_J": 0.21546385947587784
+    },
+    {
+      "episode": 194,
+      "drain_factor": 1.0766308623383885,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.8,
+      "Latency_ms": 38.105277864657275,
+      "Energy_J": 0.20603912957512255
+    },
+    {
+      "episode": 195,
+      "drain_factor": 1.2304699688378147,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.2,
+      "Latency_ms": 40.26684137093406,
+      "Energy_J": 0.20349126266042195
+    },
+    {
+      "episode": 196,
+      "drain_factor": 1.1904152664091323,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.8,
+      "Latency_ms": 38.21849470933881,
+      "Energy_J": 0.19868238423669143
+    },
+    {
+      "episode": 197,
+      "drain_factor": 0.9414358711022857,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.4,
+      "Latency_ms": 39.3845485766831,
+      "Energy_J": 0.2109017886583768
+    },
+    {
+      "episode": 198,
+      "drain_factor": 0.9577648992571572,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.8,
+      "Latency_ms": 37.35531296650846,
+      "Energy_J": 0.20486767596069827
+    },
+    {
+      "episode": 199,
+      "drain_factor": 1.1884922307152144,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.0,
+      "Latency_ms": 40.14617984933609,
+      "Energy_J": 0.20297627757774325
+    },
+    {
+      "episode": 200,
+      "drain_factor": 0.8180765222840658,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.2,
+      "Latency_ms": 43.36255580920246,
+      "Energy_J": 0.21514744849506728
+    },
+    {
+      "episode": 201,
+      "drain_factor": 1.1205352201979104,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.0,
+      "Latency_ms": 38.368803456157366,
+      "Energy_J": 0.20314192404283493
+    },
+    {
+      "episode": 202,
+      "drain_factor": 0.8208460772521503,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.8,
+      "Latency_ms": 43.38820047044372,
+      "Energy_J": 0.21322415830218142
+    },
+    {
+      "episode": 203,
+      "drain_factor": 1.2375621800464625,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.6,
+      "Latency_ms": 37.23795579757326,
+      "Energy_J": 0.19764562821104653
+    },
+    {
+      "episode": 204,
+      "drain_factor": 0.7917754554423336,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.4,
+      "Latency_ms": 44.81224828236268,
+      "Energy_J": 0.21053553061484598
+    },
+    {
+      "episode": 205,
+      "drain_factor": 1.1702951182152526,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.2,
+      "Latency_ms": 39.908109199078474,
+      "Energy_J": 0.20733783493502025
+    },
+    {
+      "episode": 206,
+      "drain_factor": 0.9120234111434479,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.0,
+      "Latency_ms": 39.359529653395114,
+      "Energy_J": 0.20721595562327233
+    },
+    {
+      "episode": 207,
+      "drain_factor": 0.6679784278336487,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 7.8,
+      "Latency_ms": 57.07911274138168,
+      "Energy_J": 0.21747826105928392
+    },
+    {
+      "episode": 208,
+      "drain_factor": 1.0129692952798615,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.0,
+      "Latency_ms": 38.37958765664455,
+      "Energy_J": 0.20843362907353594
+    },
+    {
+      "episode": 209,
+      "drain_factor": 0.7411407645222219,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.0,
+      "Latency_ms": 47.13381821512871,
+      "Energy_J": 0.20925378238790218
+    },
+    {
+      "episode": 210,
+      "drain_factor": 0.8054645589479668,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.6,
+      "Latency_ms": 43.68106745526631,
+      "Energy_J": 0.21447197001133309
+    },
+    {
+      "episode": 211,
+      "drain_factor": 1.0160725559295178,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.6,
+      "Latency_ms": 37.33696186935073,
+      "Energy_J": 0.20749126324035028
+    },
+    {
+      "episode": 212,
+      "drain_factor": 0.8329436241064461,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.8,
+      "Latency_ms": 42.273336250560334,
+      "Energy_J": 0.2112486840441633
+    },
+    {
+      "episode": 213,
+      "drain_factor": 0.8908809917335914,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.2,
+      "Latency_ms": 38.399494908423655,
+      "Energy_J": 0.21011660792499168
+    },
+    {
+      "episode": 214,
+      "drain_factor": 1.0514883395583907,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.0,
+      "Latency_ms": 37.523588859451515,
+      "Energy_J": 0.2051558407472829
+    },
+    {
+      "episode": 215,
+      "drain_factor": 0.9721019620871882,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.2,
+      "Latency_ms": 36.11676030301878,
+      "Energy_J": 0.20512902480337517
+    },
+    {
+      "episode": 216,
+      "drain_factor": 1.0191091423155687,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 2.8,
+      "Latency_ms": 37.746461670547355,
+      "Energy_J": 0.20481082341828288
+    },
+    {
+      "episode": 217,
+      "drain_factor": 1.197607534962215,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.4,
+      "Latency_ms": 39.668776707594326,
+      "Energy_J": 0.2066574800937896
+    },
+    {
+      "episode": 218,
+      "drain_factor": 0.988480196664559,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 6.0,
+      "Latency_ms": 37.25050357300591,
+      "Energy_J": 0.20811403539574808
+    },
+    {
+      "episode": 219,
+      "drain_factor": 0.7618072050187592,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.2,
+      "Latency_ms": 47.17625249758223,
+      "Energy_J": 0.21328373147346832
+    },
+    {
+      "episode": 220,
+      "drain_factor": 1.0567344859407137,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.0,
+      "Latency_ms": 37.45788828199615,
+      "Energy_J": 0.2063426887785219
+    },
+    {
+      "episode": 221,
+      "drain_factor": 0.9722424278537922,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.4,
+      "Latency_ms": 37.90075256678132,
+      "Energy_J": 0.21020544169881278
+    },
+    {
+      "episode": 222,
+      "drain_factor": 0.9560807915456138,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.8,
+      "Latency_ms": 38.27772576465226,
+      "Energy_J": 0.20737312665745014
+    },
+    {
+      "episode": 223,
+      "drain_factor": 0.6723616430359428,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 6.4,
+      "Latency_ms": 53.03843499769374,
+      "Energy_J": 0.2138842494605802
+    },
+    {
+      "episode": 224,
+      "drain_factor": 0.73213805220925,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.4,
+      "Latency_ms": 47.76661291154898,
+      "Energy_J": 0.21292934760636575
+    },
+    {
+      "episode": 225,
+      "drain_factor": 0.6571158275168064,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 8.8,
+      "Latency_ms": 56.201150890860575,
+      "Energy_J": 0.21391090286406006
+    },
+    {
+      "episode": 226,
+      "drain_factor": 1.014410088180747,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.0,
+      "Latency_ms": 38.06675864050724,
+      "Energy_J": 0.20642259157106604
+    },
+    {
+      "episode": 227,
+      "drain_factor": 0.9218649729055008,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.8,
+      "Latency_ms": 39.96907742812951,
+      "Energy_J": 0.21034893994121973
+    },
+    {
+      "episode": 228,
+      "drain_factor": 0.9794132638166757,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.4,
+      "Latency_ms": 39.04621947697839,
+      "Energy_J": 0.20868417030331107
+    },
+    {
+      "episode": 229,
+      "drain_factor": 0.7478302695269481,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.4,
+      "Latency_ms": 44.74749035466656,
+      "Energy_J": 0.20691212135885317
+    },
+    {
+      "episode": 230,
+      "drain_factor": 0.9977534051485537,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.0,
+      "Latency_ms": 39.167603561901224,
+      "Energy_J": 0.2073373594951791
+    },
+    {
+      "episode": 231,
+      "drain_factor": 0.9628675954000552,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.6,
+      "Latency_ms": 39.304478138995016,
+      "Energy_J": 0.20984735225898363
+    },
+    {
+      "episode": 232,
+      "drain_factor": 0.7607617263550295,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.4,
+      "Latency_ms": 43.222075558524715,
+      "Energy_J": 0.20885704968910293
+    },
+    {
+      "episode": 233,
+      "drain_factor": 1.144925067318419,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.2,
+      "Latency_ms": 38.64664455924923,
+      "Energy_J": 0.2029339007655857
+    },
+    {
+      "episode": 234,
+      "drain_factor": 0.7768523847584612,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.4,
+      "Latency_ms": 44.088886798537814,
+      "Energy_J": 0.21236212385005698
+    },
+    {
+      "episode": 235,
+      "drain_factor": 1.1688616970051164,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.2,
+      "Latency_ms": 38.24377652182989,
+      "Energy_J": 0.19882892822434908
+    },
+    {
+      "episode": 236,
+      "drain_factor": 0.7257472116729082,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.8,
+      "Latency_ms": 48.44060600020238,
+      "Energy_J": 0.21198916024900893
+    },
+    {
+      "episode": 237,
+      "drain_factor": 0.6639154900057596,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 8.0,
+      "Latency_ms": 56.0388138372072,
+      "Energy_J": 0.20886411358265974
+    },
+    {
+      "episode": 238,
+      "drain_factor": 1.0170395814152486,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.8,
+      "Latency_ms": 37.719575659184585,
+      "Energy_J": 0.2052603145878226
+    },
+    {
+      "episode": 239,
+      "drain_factor": 1.0247208211060401,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.0,
+      "Latency_ms": 38.373081258403005,
+      "Energy_J": 0.20654048314045576
+    },
+    {
+      "episode": 240,
+      "drain_factor": 1.1114735624549132,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.6,
+      "Latency_ms": 37.99418495335362,
+      "Energy_J": 0.20652790451323808
+    },
+    {
+      "episode": 241,
+      "drain_factor": 1.1580053286111518,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.8,
+      "Latency_ms": 37.57770595046499,
+      "Energy_J": 0.20093146045780375
+    },
+    {
+      "episode": 242,
+      "drain_factor": 0.899542422009606,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.0,
+      "Latency_ms": 39.40112757881113,
+      "Energy_J": 0.20881743083304583
+    },
+    {
+      "episode": 243,
+      "drain_factor": 1.032393639277656,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.0,
+      "Latency_ms": 37.967152462448894,
+      "Energy_J": 0.20174202840750025
+    },
+    {
+      "episode": 244,
+      "drain_factor": 1.0820211428144637,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.0,
+      "Latency_ms": 37.60953571834052,
+      "Energy_J": 0.2023733515322756
+    },
+    {
+      "episode": 245,
+      "drain_factor": 1.2708803485221933,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.4,
+      "Latency_ms": 37.723020765431414,
+      "Energy_J": 0.1956458825891098
+    },
+    {
+      "episode": 246,
+      "drain_factor": 0.7376689819439193,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.2,
+      "Latency_ms": 48.47297755137165,
+      "Energy_J": 0.21334348042088677
+    },
+    {
+      "episode": 247,
+      "drain_factor": 1.0448157646513612,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.6,
+      "Latency_ms": 37.78810750613417,
+      "Energy_J": 0.20381213912209578
+    },
+    {
+      "episode": 248,
+      "drain_factor": 0.6712788215602689,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.8,
+      "Latency_ms": 53.26101493679706,
+      "Energy_J": 0.21247092320709351
+    },
+    {
+      "episode": 249,
+      "drain_factor": 1.2323883800383146,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.0,
+      "Latency_ms": 38.61450750449009,
+      "Energy_J": 0.19663306437954492
+    },
+    {
+      "episode": 250,
+      "drain_factor": 0.9774079037795618,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.6,
+      "Latency_ms": 38.507555527548014,
+      "Energy_J": 0.20520299210947401
+    },
+    {
+      "episode": 251,
+      "drain_factor": 1.1476523710764057,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 2.8,
+      "Latency_ms": 38.320818628573235,
+      "Energy_J": 0.2016543939485445
+    },
+    {
+      "episode": 252,
+      "drain_factor": 0.7200582898056611,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.4,
+      "Latency_ms": 44.961073354157115,
+      "Energy_J": 0.20920962044662986
+    },
+    {
+      "episode": 253,
+      "drain_factor": 0.7458707815218097,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 6.0,
+      "Latency_ms": 42.73590704950211,
+      "Energy_J": 0.20806645928064918
+    },
+    {
+      "episode": 254,
+      "drain_factor": 1.1408500602023857,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.2,
+      "Latency_ms": 38.891825874007054,
+      "Energy_J": 0.20256059270036583
+    },
+    {
+      "episode": 255,
+      "drain_factor": 0.9317076332174743,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.0,
+      "Latency_ms": 38.24248602617533,
+      "Energy_J": 0.205349430403518
+    },
+    {
+      "episode": 256,
+      "drain_factor": 1.0407488402832568,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.4,
+      "Latency_ms": 38.77032762457374,
+      "Energy_J": 0.2073179852064168
+    },
+    {
+      "episode": 257,
+      "drain_factor": 1.2301950440381948,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.4,
+      "Latency_ms": 39.26751158469539,
+      "Energy_J": 0.19923095466981605
+    },
+    {
+      "episode": 258,
+      "drain_factor": 0.9610861368254269,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 6.2,
+      "Latency_ms": 37.62665255757992,
+      "Energy_J": 0.20893758881600352
+    },
+    {
+      "episode": 259,
+      "drain_factor": 0.7528650964206766,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.6,
+      "Latency_ms": 42.37161408625185,
+      "Energy_J": 0.2072811027365113
+    },
+    {
+      "episode": 260,
+      "drain_factor": 1.145830267424966,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.6,
+      "Latency_ms": 39.716674648843394,
+      "Energy_J": 0.20443581750089904
+    },
+    {
+      "episode": 261,
+      "drain_factor": 1.054025574563827,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.8,
+      "Latency_ms": 37.5322341184365,
+      "Energy_J": 0.20248699089663294
+    },
+    {
+      "episode": 262,
+      "drain_factor": 1.239739975666765,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.2,
+      "Latency_ms": 38.36060656839773,
+      "Energy_J": 0.19866359935501146
+    },
+    {
+      "episode": 263,
+      "drain_factor": 0.7259607115259862,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.4,
+      "Latency_ms": 44.80899792590137,
+      "Energy_J": 0.21422230827096891
+    },
+    {
+      "episode": 264,
+      "drain_factor": 0.7636484932000949,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.2,
+      "Latency_ms": 43.56640125454462,
+      "Energy_J": 0.21363717832713816
+    },
+    {
+      "episode": 265,
+      "drain_factor": 0.9190355295531076,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.6,
+      "Latency_ms": 37.56158504409875,
+      "Energy_J": 0.20152126051617567
+    },
+    {
+      "episode": 266,
+      "drain_factor": 1.1118763316781992,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 6.8,
+      "Latency_ms": 37.99484299232039,
+      "Energy_J": 0.20625402567142695
+    },
+    {
+      "episode": 267,
+      "drain_factor": 0.6914864281531453,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 8.2,
+      "Latency_ms": 51.439969149368544,
+      "Energy_J": 0.20852239261883052
+    },
+    {
+      "episode": 268,
+      "drain_factor": 1.1480753871946243,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.6,
+      "Latency_ms": 40.79387478485119,
+      "Energy_J": 0.21015975433167125
+    },
+    {
+      "episode": 269,
+      "drain_factor": 0.8814461370222717,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.0,
+      "Latency_ms": 42.064426313150015,
+      "Energy_J": 0.2133396735480595
+    },
+    {
+      "episode": 270,
+      "drain_factor": 1.1266569024788147,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.0,
+      "Latency_ms": 39.457255627227696,
+      "Energy_J": 0.20295600752948806
+    },
+    {
+      "episode": 271,
+      "drain_factor": 0.927185195434017,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.4,
+      "Latency_ms": 39.76101968699176,
+      "Energy_J": 0.21221635429789104
+    },
+    {
+      "episode": 272,
+      "drain_factor": 0.9964156469418606,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.2,
+      "Latency_ms": 36.739947842945845,
+      "Energy_J": 0.20441822574022617
+    },
+    {
+      "episode": 273,
+      "drain_factor": 0.6850920911632341,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 7.8,
+      "Latency_ms": 50.13017948343802,
+      "Energy_J": 0.21421851153669086
+    },
+    {
+      "episode": 274,
+      "drain_factor": 1.168960929065625,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.8,
+      "Latency_ms": 38.6152908824974,
+      "Energy_J": 0.20011375746320734
+    },
+    {
+      "episode": 275,
+      "drain_factor": 0.8232966025544295,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.6,
+      "Latency_ms": 43.23187066399205,
+      "Energy_J": 0.21089768273610787
+    },
+    {
+      "episode": 276,
+      "drain_factor": 0.8474567654367152,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.8,
+      "Latency_ms": 41.4230650687223,
+      "Energy_J": 0.2104502932141261
+    },
+    {
+      "episode": 277,
+      "drain_factor": 0.8051514660620731,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.8,
+      "Latency_ms": 44.36279845982725,
+      "Energy_J": 0.2161789746180873
+    },
+    {
+      "episode": 278,
+      "drain_factor": 1.044342731689266,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 6.0,
+      "Latency_ms": 37.02535534138995,
+      "Energy_J": 0.2089617255431402
+    },
+    {
+      "episode": 279,
+      "drain_factor": 0.9901909197182421,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.4,
+      "Latency_ms": 36.1064663835584,
+      "Energy_J": 0.20412668646995616
+    },
+    {
+      "episode": 280,
+      "drain_factor": 1.0741146918854207,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 2.4,
+      "Latency_ms": 36.824168780697896,
+      "Energy_J": 0.20610185325423525
+    },
+    {
+      "episode": 281,
+      "drain_factor": 1.2608438860576168,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.8,
+      "Latency_ms": 37.061532733586546,
+      "Energy_J": 0.1963198700186891
+    },
+    {
+      "episode": 282,
+      "drain_factor": 1.01532434664504,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.4,
+      "Latency_ms": 37.8531369897012,
+      "Energy_J": 0.2081585440194374
+    },
+    {
+      "episode": 283,
+      "drain_factor": 0.738898350338168,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.2,
+      "Latency_ms": 43.33897618743102,
+      "Energy_J": 0.2107860711138566
+    },
+    {
+      "episode": 284,
+      "drain_factor": 1.0641863143234198,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 6.2,
+      "Latency_ms": 36.944287196806854,
+      "Energy_J": 0.20642529825891512
+    },
+    {
+      "episode": 285,
+      "drain_factor": 1.032257265113952,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.2,
+      "Latency_ms": 38.035340925127386,
+      "Energy_J": 0.20826568543248508
+    },
+    {
+      "episode": 286,
+      "drain_factor": 0.730917563975854,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 6.4,
+      "Latency_ms": 46.202257886356804,
+      "Energy_J": 0.21205583631987734
+    },
+    {
+      "episode": 287,
+      "drain_factor": 0.7434065142066382,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.4,
+      "Latency_ms": 43.25404131104684,
+      "Energy_J": 0.21038072392263663
+    },
+    {
+      "episode": 288,
+      "drain_factor": 0.8079236263920345,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.4,
+      "Latency_ms": 43.382488045971094,
+      "Energy_J": 0.21223821804155354
+    },
+    {
+      "episode": 289,
+      "drain_factor": 1.063409854097734,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.6,
+      "Latency_ms": 37.78908578755456,
+      "Energy_J": 0.2068770877168575
+    },
+    {
+      "episode": 290,
+      "drain_factor": 1.114931553037237,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.2,
+      "Latency_ms": 36.79988448208262,
+      "Energy_J": 0.20197505476324087
+    },
+    {
+      "episode": 291,
+      "drain_factor": 1.2743178303254712,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.2,
+      "Latency_ms": 38.381022515981414,
+      "Energy_J": 0.20272324023559374
+    },
+    {
+      "episode": 292,
+      "drain_factor": 0.86394466501306,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.4,
+      "Latency_ms": 40.67448105185726,
+      "Energy_J": 0.2131715964492195
+    },
+    {
+      "episode": 293,
+      "drain_factor": 0.9942115791167914,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.0,
+      "Latency_ms": 37.47830167258014,
+      "Energy_J": 0.20773947293530337
+    },
+    {
+      "episode": 294,
+      "drain_factor": 1.115007373096075,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.4,
+      "Latency_ms": 36.298380308127186,
+      "Energy_J": 0.2052635682496891
+    },
+    {
+      "episode": 295,
+      "drain_factor": 1.2301363258551916,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.2,
+      "Latency_ms": 39.13597846403687,
+      "Energy_J": 0.20367200381703238
+    },
+    {
+      "episode": 296,
+      "drain_factor": 1.0143578438712921,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.4,
+      "Latency_ms": 36.90213508112252,
+      "Energy_J": 0.20637567533720183
+    },
+    {
+      "episode": 297,
+      "drain_factor": 0.7598516850537399,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.4,
+      "Latency_ms": 42.85393030578822,
+      "Energy_J": 0.208506799434061
+    },
+    {
+      "episode": 298,
+      "drain_factor": 0.9539702786082702,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.0,
+      "Latency_ms": 36.965094642162676,
+      "Energy_J": 0.20589701333820404
+    },
+    {
+      "episode": 299,
+      "drain_factor": 0.9842451338036788,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.4,
+      "Latency_ms": 37.69932147301325,
+      "Energy_J": 0.210836112245881
+    },
+    {
+      "episode": 300,
+      "drain_factor": 0.7169197711993913,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.4,
+      "Latency_ms": 47.316126442638485,
+      "Energy_J": 0.21362226571276655
+    },
+    {
+      "episode": 301,
+      "drain_factor": 1.1135673413524245,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.8,
+      "Latency_ms": 36.84123735244685,
+      "Energy_J": 0.20385736236676774
+    },
+    {
+      "episode": 302,
+      "drain_factor": 1.2604548985191255,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.4,
+      "Latency_ms": 38.292317003648,
+      "Energy_J": 0.2040218885148842
+    },
+    {
+      "episode": 303,
+      "drain_factor": 0.6666496467295009,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.4,
+      "Latency_ms": 53.54733985529611,
+      "Energy_J": 0.20669256265500635
+    },
+    {
+      "episode": 304,
+      "drain_factor": 0.6943227778535401,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 6.2,
+      "Latency_ms": 52.12100573530909,
+      "Energy_J": 0.2125060940211838
+    },
+    {
+      "episode": 305,
+      "drain_factor": 0.6613510199031802,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 6.2,
+      "Latency_ms": 55.24255580986425,
+      "Energy_J": 0.20982840432161043
+    },
+    {
+      "episode": 306,
+      "drain_factor": 1.0402219112255724,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.8,
+      "Latency_ms": 37.15408964156501,
+      "Energy_J": 0.20766649014163047
+    },
+    {
+      "episode": 307,
+      "drain_factor": 0.6812657275474809,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.2,
+      "Latency_ms": 53.457718537183595,
+      "Energy_J": 0.21043293445349048
+    },
+    {
+      "episode": 308,
+      "drain_factor": 0.8280026120153654,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.8,
+      "Latency_ms": 42.00491854764779,
+      "Energy_J": 0.20838302998213223
+    },
+    {
+      "episode": 309,
+      "drain_factor": 0.8580156579873914,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.0,
+      "Latency_ms": 38.36503456833323,
+      "Energy_J": 0.20506779158566923
+    },
+    {
+      "episode": 310,
+      "drain_factor": 0.9273873166475719,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.2,
+      "Latency_ms": 37.86617836227672,
+      "Energy_J": 0.20758914420025926
+    },
+    {
+      "episode": 311,
+      "drain_factor": 0.8754798267838723,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 2.8,
+      "Latency_ms": 39.84217118134095,
+      "Energy_J": 0.20918491653070984
+    },
+    {
+      "episode": 312,
+      "drain_factor": 1.1298411117730396,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.8,
+      "Latency_ms": 37.71501819572778,
+      "Energy_J": 0.21053568809574652
+    },
+    {
+      "episode": 313,
+      "drain_factor": 0.7971489053452965,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.8,
+      "Latency_ms": 45.531404872105554,
+      "Energy_J": 0.21829984322278304
+    },
+    {
+      "episode": 314,
+      "drain_factor": 1.006401214304162,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.8,
+      "Latency_ms": 37.348780839560256,
+      "Energy_J": 0.21308002210411844
+    },
+    {
+      "episode": 315,
+      "drain_factor": 1.1107469726657029,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.4,
+      "Latency_ms": 38.340076740554075,
+      "Energy_J": 0.2069201540033637
+    },
+    {
+      "episode": 316,
+      "drain_factor": 1.1302140552024635,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.4,
+      "Latency_ms": 37.94255324052018,
+      "Energy_J": 0.21220724282393885
+    },
+    {
+      "episode": 317,
+      "drain_factor": 1.2954699048626332,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 2.6,
+      "Latency_ms": 38.37608362217314,
+      "Energy_J": 0.2009868007608957
+    },
+    {
+      "episode": 318,
+      "drain_factor": 1.002740969019454,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.8,
+      "Latency_ms": 40.14907945616806,
+      "Energy_J": 0.2144507683987345
+    },
+    {
+      "episode": 319,
+      "drain_factor": 0.9743794279885076,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.6,
+      "Latency_ms": 38.112784743793505,
+      "Energy_J": 0.20850021728106818
+    },
+    {
+      "episode": 320,
+      "drain_factor": 1.0876837818470988,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 2.4,
+      "Latency_ms": 36.94474325279087,
+      "Energy_J": 0.20333887095712797
+    },
+    {
+      "episode": 321,
+      "drain_factor": 0.682261693693706,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 7.4,
+      "Latency_ms": 53.78771826873312,
+      "Energy_J": 0.2114156531494635
+    },
+    {
+      "episode": 322,
+      "drain_factor": 1.0666831276597326,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.8,
+      "Latency_ms": 36.80010883748167,
+      "Energy_J": 0.2063147321436624
+    },
+    {
+      "episode": 323,
+      "drain_factor": 1.0980771482325993,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.0,
+      "Latency_ms": 35.682152986631124,
+      "Energy_J": 0.19917173813185024
+    },
+    {
+      "episode": 324,
+      "drain_factor": 1.040020428286549,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.0,
+      "Latency_ms": 35.98826210317918,
+      "Energy_J": 0.20223859012964518
+    },
+    {
+      "episode": 325,
+      "drain_factor": 1.254034630254068,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.4,
+      "Latency_ms": 39.33320215467735,
+      "Energy_J": 0.2031976652009619
+    },
+    {
+      "episode": 326,
+      "drain_factor": 1.1083522839850475,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.0,
+      "Latency_ms": 38.20613384541208,
+      "Energy_J": 0.20501526592009037
+    },
+    {
+      "episode": 327,
+      "drain_factor": 0.816307944231204,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.6,
+      "Latency_ms": 42.3100327153834,
+      "Energy_J": 0.20843057640953824
+    },
+    {
+      "episode": 328,
+      "drain_factor": 1.043921005378654,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.6,
+      "Latency_ms": 38.677555540852325,
+      "Energy_J": 0.20756708875984908
+    },
+    {
+      "episode": 329,
+      "drain_factor": 0.7438594845402384,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.6,
+      "Latency_ms": 42.44833764410003,
+      "Energy_J": 0.20513159097304065
+    },
+    {
+      "episode": 330,
+      "drain_factor": 1.1923756925857991,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.0,
+      "Latency_ms": 38.56910879386314,
+      "Energy_J": 0.2003091911425348
+    },
+    {
+      "episode": 331,
+      "drain_factor": 1.003458633100256,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.8,
+      "Latency_ms": 36.666566617102106,
+      "Energy_J": 0.20191327890289645
+    },
+    {
+      "episode": 332,
+      "drain_factor": 0.9756461886022809,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.6,
+      "Latency_ms": 37.80072015627363,
+      "Energy_J": 0.20895767717966238
+    },
+    {
+      "episode": 333,
+      "drain_factor": 1.0933786110054324,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.2,
+      "Latency_ms": 36.80678202535603,
+      "Energy_J": 0.20352738149807764
+    },
+    {
+      "episode": 334,
+      "drain_factor": 1.1444370115854532,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.2,
+      "Latency_ms": 38.2803353285705,
+      "Energy_J": 0.20417561223846808
+    },
+    {
+      "episode": 335,
+      "drain_factor": 1.2572996202113156,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.0,
+      "Latency_ms": 39.3728012092613,
+      "Energy_J": 0.2021308527432458
+    },
+    {
+      "episode": 336,
+      "drain_factor": 0.6698068657793168,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.8,
+      "Latency_ms": 53.680874360022166,
+      "Energy_J": 0.21069460045600577
+    },
+    {
+      "episode": 337,
+      "drain_factor": 1.0660310449587418,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.6,
+      "Latency_ms": 36.69646126376875,
+      "Energy_J": 0.20234550896849882
+    },
+    {
+      "episode": 338,
+      "drain_factor": 0.7349838549791449,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 2.8,
+      "Latency_ms": 44.60952122339639,
+      "Energy_J": 0.21017673293618838
+    },
+    {
+      "episode": 339,
+      "drain_factor": 1.0916439562022107,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.8,
+      "Latency_ms": 37.75322406321391,
+      "Energy_J": 0.20402908116235835
+    },
+    {
+      "episode": 340,
+      "drain_factor": 1.1007062909709422,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.6,
+      "Latency_ms": 37.69592694343816,
+      "Energy_J": 0.20543124245864752
+    },
+    {
+      "episode": 341,
+      "drain_factor": 1.23601165277937,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.4,
+      "Latency_ms": 38.44228896702942,
+      "Energy_J": 0.19659585816953587
+    },
+    {
+      "episode": 342,
+      "drain_factor": 1.070059362943451,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.0,
+      "Latency_ms": 37.3339136369083,
+      "Energy_J": 0.20321361526249926
+    },
+    {
+      "episode": 343,
+      "drain_factor": 0.8551222144629673,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.6,
+      "Latency_ms": 40.72822573599436,
+      "Energy_J": 0.21130510097566427
+    },
+    {
+      "episode": 344,
+      "drain_factor": 1.1349594702472472,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.4,
+      "Latency_ms": 37.483880654718725,
+      "Energy_J": 0.20014475986752128
+    },
+    {
+      "episode": 345,
+      "drain_factor": 0.8992980557856086,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.8,
+      "Latency_ms": 41.5713792470582,
+      "Energy_J": 0.21086697591490564
+    },
+    {
+      "episode": 346,
+      "drain_factor": 0.8870185799696652,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 2.6,
+      "Latency_ms": 39.32135737074264,
+      "Energy_J": 0.20944512684302682
+    },
+    {
+      "episode": 347,
+      "drain_factor": 0.7349779779948473,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.0,
+      "Latency_ms": 46.03670932782249,
+      "Energy_J": 0.21272317597366194
+    },
+    {
+      "episode": 348,
+      "drain_factor": 1.0585999335943992,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 2.6,
+      "Latency_ms": 38.323711409299264,
+      "Energy_J": 0.20446779652825206
+    },
+    {
+      "episode": 349,
+      "drain_factor": 0.9988876177496779,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.6,
+      "Latency_ms": 38.20892293996711,
+      "Energy_J": 0.2085702447471631
+    },
+    {
+      "episode": 350,
+      "drain_factor": 0.8358450847052425,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.4,
+      "Latency_ms": 41.76025770024089,
+      "Energy_J": 0.21084790230260048
+    },
+    {
+      "episode": 351,
+      "drain_factor": 1.0331838005962504,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.2,
+      "Latency_ms": 38.00971796691131,
+      "Energy_J": 0.20859846653118083
+    },
+    {
+      "episode": 352,
+      "drain_factor": 0.7763474689493752,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.2,
+      "Latency_ms": 43.98694174259634,
+      "Energy_J": 0.2103326498390175
+    },
+    {
+      "episode": 353,
+      "drain_factor": 0.8954162661917707,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.0,
+      "Latency_ms": 36.886721219079554,
+      "Energy_J": 0.20888711710711355
+    },
+    {
+      "episode": 354,
+      "drain_factor": 1.2664087972300668,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.0,
+      "Latency_ms": 37.77351401723488,
+      "Energy_J": 0.1977250480341342
+    },
+    {
+      "episode": 355,
+      "drain_factor": 1.2599625586917602,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.4,
+      "Latency_ms": 38.869697518827955,
+      "Energy_J": 0.20028360503646
+    },
+    {
+      "episode": 356,
+      "drain_factor": 1.125139640920243,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.0,
+      "Latency_ms": 38.55888864264459,
+      "Energy_J": 0.20225918604464035
+    },
+    {
+      "episode": 357,
+      "drain_factor": 1.0339720108649744,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.6,
+      "Latency_ms": 38.47953593522257,
+      "Energy_J": 0.2058824173283384
+    },
+    {
+      "episode": 358,
+      "drain_factor": 1.193057495353742,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.8,
+      "Latency_ms": 38.696056351810924,
+      "Energy_J": 0.2004184552252505
+    },
+    {
+      "episode": 359,
+      "drain_factor": 0.7884556214550897,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.6,
+      "Latency_ms": 43.28504475979861,
+      "Energy_J": 0.20929283869337972
+    },
+    {
+      "episode": 360,
+      "drain_factor": 1.1477402089748219,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.0,
+      "Latency_ms": 38.45063485403696,
+      "Energy_J": 0.201934200040626
+    },
+    {
+      "episode": 361,
+      "drain_factor": 0.980248824971516,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.6,
+      "Latency_ms": 36.977751412059355,
+      "Energy_J": 0.20854945057142477
+    },
+    {
+      "episode": 362,
+      "drain_factor": 0.8564869885454086,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.4,
+      "Latency_ms": 42.1767012745517,
+      "Energy_J": 0.21214280707930797
+    },
+    {
+      "episode": 363,
+      "drain_factor": 1.2486798978570333,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.8,
+      "Latency_ms": 39.6817951378111,
+      "Energy_J": 0.1984356153789372
+    },
+    {
+      "episode": 364,
+      "drain_factor": 0.7255094563726502,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.6,
+      "Latency_ms": 49.485893998730575,
+      "Energy_J": 0.21255896254471765
+    },
+    {
+      "episode": 365,
+      "drain_factor": 0.9428717446415256,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.4,
+      "Latency_ms": 37.263850392502384,
+      "Energy_J": 0.20623180571228056
+    },
+    {
+      "episode": 366,
+      "drain_factor": 1.149838643392272,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.4,
+      "Latency_ms": 37.71969149896808,
+      "Energy_J": 0.19868271135841575
+    },
+    {
+      "episode": 367,
+      "drain_factor": 0.7179158068190683,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.4,
+      "Latency_ms": 49.181181766009765,
+      "Energy_J": 0.2079268954339808
+    },
+    {
+      "episode": 368,
+      "drain_factor": 0.8936730793922744,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.6,
+      "Latency_ms": 40.158486819075904,
+      "Energy_J": 0.21547043638801464
+    },
+    {
+      "episode": 369,
+      "drain_factor": 0.8227764889462392,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.0,
+      "Latency_ms": 42.9936245976252,
+      "Energy_J": 0.21284064856094173
+    },
+    {
+      "episode": 370,
+      "drain_factor": 1.0474438217073687,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.0,
+      "Latency_ms": 37.53312780823748,
+      "Energy_J": 0.20663223765667274
+    },
+    {
+      "episode": 371,
+      "drain_factor": 1.095506896214267,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.4,
+      "Latency_ms": 38.715560015469556,
+      "Energy_J": 0.2072526372743133
+    },
+    {
+      "episode": 372,
+      "drain_factor": 1.0767942025156343,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.2,
+      "Latency_ms": 36.68344753115916,
+      "Energy_J": 0.20152914253859963
+    },
+    {
+      "episode": 373,
+      "drain_factor": 1.1308822195207804,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.6,
+      "Latency_ms": 37.35340775107649,
+      "Energy_J": 0.20093551490837844
+    },
+    {
+      "episode": 374,
+      "drain_factor": 1.1962705870702735,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.6,
+      "Latency_ms": 39.43245719973543,
+      "Energy_J": 0.2035857382655594
+    },
+    {
+      "episode": 375,
+      "drain_factor": 1.0588556224225925,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 2.8,
+      "Latency_ms": 38.333734793488766,
+      "Energy_J": 0.2050459343467054
+    },
+    {
+      "episode": 376,
+      "drain_factor": 0.9328891350150921,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 6.8,
+      "Latency_ms": 38.79857314198685,
+      "Energy_J": 0.21246674579563254
+    },
+    {
+      "episode": 377,
+      "drain_factor": 1.2295838044598941,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.8,
+      "Latency_ms": 39.99613811362326,
+      "Energy_J": 0.2047637276227819
+    },
+    {
+      "episode": 378,
+      "drain_factor": 0.9367668720776267,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.4,
+      "Latency_ms": 38.27936045815615,
+      "Energy_J": 0.20997687556667083
+    },
+    {
+      "episode": 379,
+      "drain_factor": 1.199928193758618,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.2,
+      "Latency_ms": 38.7489951812803,
+      "Energy_J": 0.20178971619860564
+    },
+    {
+      "episode": 380,
+      "drain_factor": 1.0884489187073247,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.8,
+      "Latency_ms": 36.55501689995833,
+      "Energy_J": 0.20458961742252063
+    },
+    {
+      "episode": 381,
+      "drain_factor": 0.9901166448608067,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.6,
+      "Latency_ms": 38.523632904820545,
+      "Energy_J": 0.21163290243153757
+    },
+    {
+      "episode": 382,
+      "drain_factor": 0.699633031639739,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.0,
+      "Latency_ms": 49.994541618910475,
+      "Energy_J": 0.2100092715732493
+    },
+    {
+      "episode": 383,
+      "drain_factor": 0.8702812058162634,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.6,
+      "Latency_ms": 39.25935932934022,
+      "Energy_J": 0.21085801769805512
+    },
+    {
+      "episode": 384,
+      "drain_factor": 0.836696479594348,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.2,
+      "Latency_ms": 42.28901190823713,
+      "Energy_J": 0.21039781889472198
+    },
+    {
+      "episode": 385,
+      "drain_factor": 1.1804153171505323,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.6,
+      "Latency_ms": 37.3144207818259,
+      "Energy_J": 0.2008086813183527
+    },
+    {
+      "episode": 386,
+      "drain_factor": 1.1039980421975661,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.0,
+      "Latency_ms": 37.76015073654001,
+      "Energy_J": 0.2054673269801699
+    },
+    {
+      "episode": 387,
+      "drain_factor": 0.9064484230175156,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.2,
+      "Latency_ms": 39.297729059942405,
+      "Energy_J": 0.2108412479140752
+    },
+    {
+      "episode": 388,
+      "drain_factor": 0.8535707367511397,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.0,
+      "Latency_ms": 41.98166725724643,
+      "Energy_J": 0.21400072816632715
+    },
+    {
+      "episode": 389,
+      "drain_factor": 1.1929301290557959,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 2.6,
+      "Latency_ms": 38.35660837126535,
+      "Energy_J": 0.2066142010806529
+    },
+    {
+      "episode": 390,
+      "drain_factor": 0.6647249642621165,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 6.6,
+      "Latency_ms": 54.430342299873544,
+      "Energy_J": 0.21133248384231423
+    },
+    {
+      "episode": 391,
+      "drain_factor": 1.2069426506547087,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.4,
+      "Latency_ms": 38.232628435064214,
+      "Energy_J": 0.20178966721956823
+    },
+    {
+      "episode": 392,
+      "drain_factor": 1.0049413932521691,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.6,
+      "Latency_ms": 36.86164538280335,
+      "Energy_J": 0.20806824171199353
+    },
+    {
+      "episode": 393,
+      "drain_factor": 1.090382248501373,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.8,
+      "Latency_ms": 36.46192417229532,
+      "Energy_J": 0.20388328453409396
+    },
+    {
+      "episode": 394,
+      "drain_factor": 1.21144254477311,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.4,
+      "Latency_ms": 39.49801346956805,
+      "Energy_J": 0.20413657069177274
+    },
+    {
+      "episode": 395,
+      "drain_factor": 0.946257936699461,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.2,
+      "Latency_ms": 36.230756370576636,
+      "Energy_J": 0.20513134247634912
+    },
+    {
+      "episode": 396,
+      "drain_factor": 0.9120258112105392,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.0,
+      "Latency_ms": 38.458165476748086,
+      "Energy_J": 0.21054174631417485
+    },
+    {
+      "episode": 397,
+      "drain_factor": 0.8916712536009767,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.0,
+      "Latency_ms": 37.521199653196355,
+      "Energy_J": 0.20978229919861124
+    },
+    {
+      "episode": 398,
+      "drain_factor": 1.1149695862029918,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.8,
+      "Latency_ms": 35.94670162823497,
+      "Energy_J": 0.20046022809116523
+    },
+    {
+      "episode": 399,
+      "drain_factor": 1.2574920994306218,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.4,
+      "Latency_ms": 38.380790333710095,
+      "Energy_J": 0.1999741255238967
+    },
+    {
+      "episode": 400,
+      "drain_factor": 0.7799453462581785,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.4,
+      "Latency_ms": 43.263505920348884,
+      "Energy_J": 0.2065354996345297
+    },
+    {
+      "episode": 401,
+      "drain_factor": 0.870181996348199,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.6,
+      "Latency_ms": 39.661229908095464,
+      "Energy_J": 0.20916520479560544
+    },
+    {
+      "episode": 402,
+      "drain_factor": 1.162337043363614,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.6,
+      "Latency_ms": 37.627077700250524,
+      "Energy_J": 0.20342984853277374
+    },
+    {
+      "episode": 403,
+      "drain_factor": 0.8065409501672034,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.0,
+      "Latency_ms": 42.813551231776636,
+      "Energy_J": 0.21165461616898143
+    },
+    {
+      "episode": 404,
+      "drain_factor": 0.9447655205321428,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.8,
+      "Latency_ms": 37.9286105483163,
+      "Energy_J": 0.2091734066397689
+    },
+    {
+      "episode": 405,
+      "drain_factor": 1.2572834869226306,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.8,
+      "Latency_ms": 38.713185262287766,
+      "Energy_J": 0.2017793834362193
+    },
+    {
+      "episode": 406,
+      "drain_factor": 0.9837531689578187,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.8,
+      "Latency_ms": 37.18514422380034,
+      "Energy_J": 0.20421985497995027
+    },
+    {
+      "episode": 407,
+      "drain_factor": 0.7805310194160938,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.2,
+      "Latency_ms": 44.77696191505893,
+      "Energy_J": 0.21364819423312326
+    },
+    {
+      "episode": 408,
+      "drain_factor": 0.7637043920967613,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.6,
+      "Latency_ms": 46.89192276808743,
+      "Energy_J": 0.2105606864833563
+    },
+    {
+      "episode": 409,
+      "drain_factor": 1.1257194979910878,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.2,
+      "Latency_ms": 39.46200744455484,
+      "Energy_J": 0.20916367128137917
+    },
+    {
+      "episode": 410,
+      "drain_factor": 1.1975417093192255,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.8,
+      "Latency_ms": 39.26211189971654,
+      "Energy_J": 0.20567273160272892
+    },
+    {
+      "episode": 411,
+      "drain_factor": 1.2760014994789617,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.4,
+      "Latency_ms": 37.6974734961217,
+      "Energy_J": 0.19974055824885886
+    },
+    {
+      "episode": 412,
+      "drain_factor": 0.7931386281110326,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.4,
+      "Latency_ms": 44.57695570251737,
+      "Energy_J": 0.21129070762767124
+    },
+    {
+      "episode": 413,
+      "drain_factor": 0.913204232662208,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 2.8,
+      "Latency_ms": 39.24521362160889,
+      "Energy_J": 0.2091652955124987
+    },
+    {
+      "episode": 414,
+      "drain_factor": 0.8347367128830762,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.6,
+      "Latency_ms": 42.840935229840014,
+      "Energy_J": 0.21466489262902705
+    },
+    {
+      "episode": 415,
+      "drain_factor": 1.1290660123150214,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.4,
+      "Latency_ms": 35.94979559440234,
+      "Energy_J": 0.20112805176584544
+    },
+    {
+      "episode": 416,
+      "drain_factor": 0.8693188223974528,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.8,
+      "Latency_ms": 41.392403568088,
+      "Energy_J": 0.20973199083654848
+    },
+    {
+      "episode": 417,
+      "drain_factor": 1.2421344572104522,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.4,
+      "Latency_ms": 38.77844096616086,
+      "Energy_J": 0.20210324180607947
+    },
+    {
+      "episode": 418,
+      "drain_factor": 1.169734751661042,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.0,
+      "Latency_ms": 37.656565497615496,
+      "Energy_J": 0.20230834192211666
+    },
+    {
+      "episode": 419,
+      "drain_factor": 1.1033893276544997,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.0,
+      "Latency_ms": 37.9836254258203,
+      "Energy_J": 0.2056691333676221
+    },
+    {
+      "episode": 420,
+      "drain_factor": 1.2322487683809917,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.2,
+      "Latency_ms": 38.38822471021377,
+      "Energy_J": 0.19891993732055896
+    },
+    {
+      "episode": 421,
+      "drain_factor": 0.7731980319291831,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.4,
+      "Latency_ms": 42.917502505695325,
+      "Energy_J": 0.20492912734187654
+    },
+    {
+      "episode": 422,
+      "drain_factor": 1.0918537472451315,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.4,
+      "Latency_ms": 37.843897681246034,
+      "Energy_J": 0.2074080231678172
+    },
+    {
+      "episode": 423,
+      "drain_factor": 0.755130965150546,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.8,
+      "Latency_ms": 44.44753121122539,
+      "Energy_J": 0.21385243446946456
+    },
+    {
+      "episode": 424,
+      "drain_factor": 1.1428960365725707,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 6.8,
+      "Latency_ms": 37.6323627696491,
+      "Energy_J": 0.20625510763978552
+    },
+    {
+      "episode": 425,
+      "drain_factor": 0.9569596183071398,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.0,
+      "Latency_ms": 37.80463847355737,
+      "Energy_J": 0.21201169627538638
+    },
+    {
+      "episode": 426,
+      "drain_factor": 0.6718906971650342,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 7.4,
+      "Latency_ms": 54.61237909429334,
+      "Energy_J": 0.21246182620367554
+    },
+    {
+      "episode": 427,
+      "drain_factor": 1.098245150907281,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.2,
+      "Latency_ms": 36.66623340445715,
+      "Energy_J": 0.20418541684150346
+    },
+    {
+      "episode": 428,
+      "drain_factor": 0.7338844172221922,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.0,
+      "Latency_ms": 44.846358671183836,
+      "Energy_J": 0.2090507801130292
+    },
+    {
+      "episode": 429,
+      "drain_factor": 0.6785272068195839,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 6.2,
+      "Latency_ms": 52.496077545067216,
+      "Energy_J": 0.20810718964544733
+    },
+    {
+      "episode": 430,
+      "drain_factor": 1.2794857945622606,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.6,
+      "Latency_ms": 39.815270955601264,
+      "Energy_J": 0.20318169003322678
+    },
+    {
+      "episode": 431,
+      "drain_factor": 0.7551493334939055,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 7.2,
+      "Latency_ms": 44.473529073338796,
+      "Energy_J": 0.2151783774784467
+    },
+    {
+      "episode": 432,
+      "drain_factor": 0.6635211032775925,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 8.4,
+      "Latency_ms": 54.399492792308344,
+      "Energy_J": 0.20907388553830508
+    },
+    {
+      "episode": 433,
+      "drain_factor": 0.7863765764168714,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.2,
+      "Latency_ms": 42.59198461074246,
+      "Energy_J": 0.2090599561715585
+    },
+    {
+      "episode": 434,
+      "drain_factor": 1.2513640600199363,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.2,
+      "Latency_ms": 38.77354067655387,
+      "Energy_J": 0.19950555313807458
+    },
+    {
+      "episode": 435,
+      "drain_factor": 0.7460785824699527,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.2,
+      "Latency_ms": 42.973636364978965,
+      "Energy_J": 0.20993477307507405
+    },
+    {
+      "episode": 436,
+      "drain_factor": 0.8038461849816625,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.2,
+      "Latency_ms": 43.23764305498341,
+      "Energy_J": 0.21133105904915744
+    },
+    {
+      "episode": 437,
+      "drain_factor": 1.2816082111385714,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 6.6,
+      "Latency_ms": 39.55708697086081,
+      "Energy_J": 0.2010477852411895
+    },
+    {
+      "episode": 438,
+      "drain_factor": 0.8857920974812761,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.6,
+      "Latency_ms": 39.060776208796696,
+      "Energy_J": 0.20972996732972402
+    },
+    {
+      "episode": 439,
+      "drain_factor": 0.8084428914055806,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.2,
+      "Latency_ms": 43.62703660137841,
+      "Energy_J": 0.21290911409453558
+    },
+    {
+      "episode": 440,
+      "drain_factor": 1.0183384358470302,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.0,
+      "Latency_ms": 38.08505116167996,
+      "Energy_J": 0.2087799917247627
+    },
+    {
+      "episode": 441,
+      "drain_factor": 1.1137092500130268,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.4,
+      "Latency_ms": 38.022784509576795,
+      "Energy_J": 0.20385301564865277
+    },
+    {
+      "episode": 442,
+      "drain_factor": 0.7845085187307682,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.0,
+      "Latency_ms": 43.65987336803198,
+      "Energy_J": 0.21211787262955809
+    },
+    {
+      "episode": 443,
+      "drain_factor": 1.143411501311989,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.0,
+      "Latency_ms": 38.86536918105444,
+      "Energy_J": 0.20609457809678475
+    },
+    {
+      "episode": 444,
+      "drain_factor": 0.7028028117617476,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.6,
+      "Latency_ms": 51.1490914892525,
+      "Energy_J": 0.20780808905736503
+    },
+    {
+      "episode": 445,
+      "drain_factor": 1.0742226318309716,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.0,
+      "Latency_ms": 37.76759728632724,
+      "Energy_J": 0.20739307560642717
+    },
+    {
+      "episode": 446,
+      "drain_factor": 0.9019214191203743,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.2,
+      "Latency_ms": 38.344791437331935,
+      "Energy_J": 0.2089703017974119
+    },
+    {
+      "episode": 447,
+      "drain_factor": 0.9611051236986836,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.2,
+      "Latency_ms": 36.72235959289911,
+      "Energy_J": 0.2054586530606514
+    },
+    {
+      "episode": 448,
+      "drain_factor": 0.7083025360431306,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.0,
+      "Latency_ms": 46.55645856787297,
+      "Energy_J": 0.2068765859032483
+    },
+    {
+      "episode": 449,
+      "drain_factor": 1.0141835329221633,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.0,
+      "Latency_ms": 38.19569398759172,
+      "Energy_J": 0.21177710110172468
+    },
+    {
+      "episode": 450,
+      "drain_factor": 0.903586423028824,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.4,
+      "Latency_ms": 37.878176193977716,
+      "Energy_J": 0.20888674752181077
+    },
+    {
+      "episode": 451,
+      "drain_factor": 0.7968971468743692,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.2,
+      "Latency_ms": 44.083305722707095,
+      "Energy_J": 0.21123588194181608
+    },
+    {
+      "episode": 452,
+      "drain_factor": 0.9596498513392597,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.2,
+      "Latency_ms": 36.91364238160387,
+      "Energy_J": 0.20999440857429863
+    },
+    {
+      "episode": 453,
+      "drain_factor": 0.9148584872534503,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.4,
+      "Latency_ms": 39.14857009953562,
+      "Energy_J": 0.21221359872524065
+    },
+    {
+      "episode": 454,
+      "drain_factor": 0.7852959721769347,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.4,
+      "Latency_ms": 45.303821181450786,
+      "Energy_J": 0.21083445048658606
+    },
+    {
+      "episode": 455,
+      "drain_factor": 0.9935579858140511,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.0,
+      "Latency_ms": 36.62374868448487,
+      "Energy_J": 0.20326012098423102
+    },
+    {
+      "episode": 456,
+      "drain_factor": 1.0069341077426184,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 2.8,
+      "Latency_ms": 36.94560069383661,
+      "Energy_J": 0.20656451637482867
+    },
+    {
+      "episode": 457,
+      "drain_factor": 0.7866342851614159,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.4,
+      "Latency_ms": 44.33538769276666,
+      "Energy_J": 0.21035603120604968
+    },
+    {
+      "episode": 458,
+      "drain_factor": 1.296995152747492,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.4,
+      "Latency_ms": 39.23934868730815,
+      "Energy_J": 0.19716954143885881
+    },
+    {
+      "episode": 459,
+      "drain_factor": 1.2254928185800158,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.6,
+      "Latency_ms": 38.04873500243862,
+      "Energy_J": 0.19727339442256797
+    },
+    {
+      "episode": 460,
+      "drain_factor": 1.1340523192373007,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 6.6,
+      "Latency_ms": 39.42693225925888,
+      "Energy_J": 0.20777203114868523
+    },
+    {
+      "episode": 461,
+      "drain_factor": 1.1981417976234898,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.0,
+      "Latency_ms": 39.926235377938994,
+      "Energy_J": 0.20369079426783862
+    },
+    {
+      "episode": 462,
+      "drain_factor": 1.120638318347116,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.0,
+      "Latency_ms": 38.10303161326488,
+      "Energy_J": 0.20627347500276105
+    },
+    {
+      "episode": 463,
+      "drain_factor": 0.7529696632688752,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.2,
+      "Latency_ms": 45.51860627053448,
+      "Energy_J": 0.209400810060338
+    },
+    {
+      "episode": 464,
+      "drain_factor": 1.2485201875825616,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.6,
+      "Latency_ms": 39.10075806822704,
+      "Energy_J": 0.19851450858910885
+    },
+    {
+      "episode": 465,
+      "drain_factor": 0.8612823990621087,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.0,
+      "Latency_ms": 42.441385000746216,
+      "Energy_J": 0.21142467209331414
+    },
+    {
+      "episode": 466,
+      "drain_factor": 0.758227789092178,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.6,
+      "Latency_ms": 44.70350231985901,
+      "Energy_J": 0.21107894773084174
+    },
+    {
+      "episode": 467,
+      "drain_factor": 1.2005232358381583,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.0,
+      "Latency_ms": 38.44724787881279,
+      "Energy_J": 0.20029875930653332
+    },
+    {
+      "episode": 468,
+      "drain_factor": 0.7752182030742729,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.2,
+      "Latency_ms": 43.037003087934764,
+      "Energy_J": 0.205880489568828
+    },
+    {
+      "episode": 469,
+      "drain_factor": 0.9521832459983064,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.8,
+      "Latency_ms": 38.09931193639785,
+      "Energy_J": 0.20828424391763137
+    },
+    {
+      "episode": 470,
+      "drain_factor": 0.6787244635890359,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 7.4,
+      "Latency_ms": 53.125635641907884,
+      "Energy_J": 0.21288687591427213
+    },
+    {
+      "episode": 471,
+      "drain_factor": 0.9366688667234455,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.4,
+      "Latency_ms": 37.92372183189126,
+      "Energy_J": 0.20797677343900253
+    },
+    {
+      "episode": 472,
+      "drain_factor": 1.2175086196463802,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.0,
+      "Latency_ms": 39.01591582271828,
+      "Energy_J": 0.20052480115274443
+    },
+    {
+      "episode": 473,
+      "drain_factor": 1.060563451185559,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.2,
+      "Latency_ms": 36.62092733976859,
+      "Energy_J": 0.2030465725012015
+    },
+    {
+      "episode": 474,
+      "drain_factor": 1.175406049085922,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.2,
+      "Latency_ms": 38.532224378339436,
+      "Energy_J": 0.20071266330904813
+    },
+    {
+      "episode": 475,
+      "drain_factor": 1.1827545463068614,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.4,
+      "Latency_ms": 38.05615502356487,
+      "Energy_J": 0.19909243501557028
+    },
+    {
+      "episode": 476,
+      "drain_factor": 1.1530659967787944,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.6,
+      "Latency_ms": 39.31290071851346,
+      "Energy_J": 0.20741028771715603
+    },
+    {
+      "episode": 477,
+      "drain_factor": 0.6817466179567176,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 6.2,
+      "Latency_ms": 53.48058274683444,
+      "Energy_J": 0.21287703369736724
+    },
+    {
+      "episode": 478,
+      "drain_factor": 1.1245453967184904,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.4,
+      "Latency_ms": 38.094920035567156,
+      "Energy_J": 0.2048073121629498
+    },
+    {
+      "episode": 479,
+      "drain_factor": 0.9891804945133138,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.2,
+      "Latency_ms": 36.837636401804325,
+      "Energy_J": 0.20649621443392732
+    },
+    {
+      "episode": 480,
+      "drain_factor": 0.8058123549377513,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.8,
+      "Latency_ms": 44.123319177675036,
+      "Energy_J": 0.21301884138755567
+    },
+    {
+      "episode": 481,
+      "drain_factor": 0.8282317658403213,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.2,
+      "Latency_ms": 43.09993550141057,
+      "Energy_J": 0.2120048404452273
+    },
+    {
+      "episode": 482,
+      "drain_factor": 1.074963843944636,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.0,
+      "Latency_ms": 38.20885478887648,
+      "Energy_J": 0.20710027284684393
+    },
+    {
+      "episode": 483,
+      "drain_factor": 0.844568508706111,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.4,
+      "Latency_ms": 42.125238070702,
+      "Energy_J": 0.21195323852232414
+    },
+    {
+      "episode": 484,
+      "drain_factor": 0.7608545495552761,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.0,
+      "Latency_ms": 45.11648755934918,
+      "Energy_J": 0.21254975035289272
+    },
+    {
+      "episode": 485,
+      "drain_factor": 0.7985065930149962,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 6.0,
+      "Latency_ms": 44.78913301575031,
+      "Energy_J": 0.2165517123984915
+    },
+    {
+      "episode": 486,
+      "drain_factor": 1.090709798904567,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.8,
+      "Latency_ms": 36.557932967546165,
+      "Energy_J": 0.20416895223199222
+    },
+    {
+      "episode": 487,
+      "drain_factor": 0.9127705141311437,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.8,
+      "Latency_ms": 37.10443414229628,
+      "Energy_J": 0.20784557017893865
+    },
+    {
+      "episode": 488,
+      "drain_factor": 1.0546495561610363,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.2,
+      "Latency_ms": 36.773732509415254,
+      "Energy_J": 0.20762069319387003
+    },
+    {
+      "episode": 489,
+      "drain_factor": 1.085486506465971,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.8,
+      "Latency_ms": 37.52868663619954,
+      "Energy_J": 0.20343074990612314
+    },
+    {
+      "episode": 490,
+      "drain_factor": 0.9900264452410044,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.2,
+      "Latency_ms": 37.65311785459176,
+      "Energy_J": 0.2096609665147459
+    },
+    {
+      "episode": 491,
+      "drain_factor": 1.0349061183767652,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.0,
+      "Latency_ms": 38.02205595993882,
+      "Energy_J": 0.20648992517465659
+    },
+    {
+      "episode": 492,
+      "drain_factor": 0.8978255515345757,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 4.2,
+      "Latency_ms": 39.32467213013302,
+      "Energy_J": 0.20922343614952818
+    },
+    {
+      "episode": 493,
+      "drain_factor": 1.0467627067270806,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.4,
+      "Latency_ms": 36.235606935820634,
+      "Energy_J": 0.2027276926792831
+    },
+    {
+      "episode": 494,
+      "drain_factor": 1.2593089264001216,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.4,
+      "Latency_ms": 38.53977222442322,
+      "Energy_J": 0.20035547409525828
+    },
+    {
+      "episode": 495,
+      "drain_factor": 0.942740032076788,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.2,
+      "Latency_ms": 36.24864073253617,
+      "Energy_J": 0.20438335022809245
+    },
+    {
+      "episode": 496,
+      "drain_factor": 1.1579857579492434,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.6,
+      "Latency_ms": 38.532980630464195,
+      "Energy_J": 0.20291394188020562
+    },
+    {
+      "episode": 497,
+      "drain_factor": 0.6604694012139951,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 7.0,
+      "Latency_ms": 54.736931033490315,
+      "Energy_J": 0.214658663339529
+    },
+    {
+      "episode": 498,
+      "drain_factor": 1.1251409439546631,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 5.0,
+      "Latency_ms": 38.687886847890496,
+      "Energy_J": 0.20443264560950428
+    },
+    {
+      "episode": 499,
+      "drain_factor": 1.161551765376748,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 3.6,
+      "Latency_ms": 38.61907988726528,
+      "Energy_J": 0.20325398640322645
+    },
+    {
+      "episode": 500,
+      "drain_factor": 1.0446305716274087,
+      "epsilon": 0.0,
+      "SLA_Violation_pct": 2.0,
+      "Latency_ms": 36.55673473571577,
+      "Energy_J": 0.20523907657063398
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+Final Test
+  [Final] SLA Heuristic (seed -1) 9.1s
+  [Final] Best Cost-only (seed -1) 17.0s
+  [Final] V1 Corrected DQN (seed 0) 26.8s
+  [Final] V3 Hybrid + Heuristic (seed 0) 95.2s
+  [Final] V4 Balanced (seed 0) 110.9s
+  [Final] Reservation Heuristic (ablation, no learning) (seed -1) 10.5s
+  [Final] V5 w/o Reservation (ablation) (seed 0) 27.3s
+  [Final] V5 Reserved Afterstate DRL (seed 0) 27.0s
+  [Final] V5 Reserved Afterstate DRL (seed 1) 27.4s
+  [Final] V5 Reserved Afterstate DRL (seed 2) 28.4s
+                                               SLA_Violation_pct  Latency_ms  Energy_J  Gold_Violation_pct
+Method                                                                                                    
+SLA Heuristic                                              4.556      38.459     0.201              13.662
+Best Cost-only                                             4.594      40.490     0.195              13.774
+V1 Corrected DQN                                           4.602      53.831     0.208              13.624
+V3 Hybrid + Heuristic                                      5.087      51.349     0.202              14.808
+V4 Balanced                                                4.766      42.380     0.195              14.182
+Reservation Heuristic (ablation, no learning)              4.337      39.754     0.207              13.074
+V5 w/o Reservation (ablation)                              4.538      38.563     0.198              13.619
+V5 Reserved Afterstate DRL                                 4.313      37.749     0.207              13.010
+Load sensitivity
+  [Light] SLA Heuristic (seed -1) 0.8s
+  [Light] Best Cost-only (seed -1) 1.5s
+  [Light] V1 Corrected DQN (seed 0) 2.5s
+  [Light] V3 Hybrid + Heuristic (seed 0) 8.8s
+  [Light] V4 Balanced (seed 0) 9.6s
+  [Light] Reservation Heuristic (ablation, no learning) (seed -1) 0.9s
+  [Light] V5 w/o Reservation (ablation) (seed 0) 2.2s
+  [Light] V5 Reserved Afterstate DRL (seed 0) 2.2s
+  [Light] V5 Reserved Afterstate DRL (seed 1) 2.3s
+  [Light] V5 Reserved Afterstate DRL (seed 2) 2.5s
+  [Normal] SLA Heuristic (seed -1) 0.7s
+  [Normal] Best Cost-only (seed -1) 1.3s
+  [Normal] V1 Corrected DQN (seed 0) 2.2s
+  [Normal] V3 Hybrid + Heuristic (seed 0) 8.2s
+  [Normal] V4 Balanced (seed 0) 9.8s
+  [Normal] Reservation Heuristic (ablation, no learning) (seed -1) 0.8s
+  [Normal] V5 w/o Reservation (ablation) (seed 0) 2.3s
+  [Normal] V5 Reserved Afterstate DRL (seed 0) 2.3s
+  [Normal] V5 Reserved Afterstate DRL (seed 1) 2.2s
+  [Normal] V5 Reserved Afterstate DRL (seed 2) 2.3s
+  [Heavy] SLA Heuristic (seed -1) 0.7s
+  [Heavy] Best Cost-only (seed -1) 1.5s
+  [Heavy] V1 Corrected DQN (seed 0) 2.3s
+  [Heavy] V3 Hybrid + Heuristic (seed 0) 8.0s
+  [Heavy] V4 Balanced (seed 0) 10.0s
+  [Heavy] Reservation Heuristic (ablation, no learning) (seed -1) 0.9s
+  [Heavy] V5 w/o Reservation (ablation) (seed 0) 2.5s
+  [Heavy] V5 Reserved Afterstate DRL (seed 0) 2.4s
+  [Heavy] V5 Reserved Afterstate DRL (seed 1) 2.3s
+  [Heavy] V5 Reserved Afterstate DRL (seed 2) 2.3s
+  [Severe] SLA Heuristic (seed -1) 0.8s
+  [Severe] Best Cost-only (seed -1) 1.3s
+  [Severe] V1 Corrected DQN (seed 0) 2.3s
+  [Severe] V3 Hybrid + Heuristic (seed 0) 7.6s
+  [Severe] V4 Balanced (seed 0) 9.4s
+  [Severe] Reservation Heuristic (ablation, no learning) (seed -1) 0.9s
+  [Severe] V5 w/o Reservation (ablation) (seed 0) 2.4s
+  [Severe] V5 Reserved Afterstate DRL (seed 0) 2.3s
+  [Severe] V5 Reserved Afterstate DRL (seed 1) 2.4s
+  [Severe] V5 Reserved Afterstate DRL (seed 2) 2.4s
+Burst workload
+  [burst] SLA Heuristic (seed -1)
+  [burst] Best Cost-only (seed -1)
+  [burst] V1 Corrected DQN (seed 0)
+  [burst] V3 Hybrid + Heuristic (seed 0)
+  [burst] V4 Balanced (seed 0)
+  [burst] Reservation Heuristic (ablation, no learning) (seed -1)
+  [burst] V5 w/o Reservation (ablation) (seed 0)
+  [burst] V5 Reserved Afterstate DRL (seed 0)
+  [burst] V5 Reserved Afterstate DRL (seed 1)
+  [burst] V5 Reserved Afterstate DRL (seed 2)
+Multi-seed
+  [MultiSeed] SLA Heuristic (seed -1) 0.7s
+  [MultiSeed] Best Cost-only (seed -1) 1.3s
+  [MultiSeed] V5 Reserved Afterstate DRL (seed 0) 2.4s
+  [MultiSeed] V5 Reserved Afterstate DRL (seed 1) 2.3s
+  [MultiSeed] V5 Reserved Afterstate DRL (seed 2) 2.4s
+  [MultiSeed] V1 Corrected DQN (seed 0) 2.3s
+  [MultiSeed] V3 Hybrid + Heuristic (seed 0) 8.0s
+  [MultiSeed] V4 Balanced (seed 0) 9.4s
+  [MultiSeed] V1 Corrected DQN (seed 1) 2.3s
+  [MultiSeed] V3 Hybrid + Heuristic (seed 1) 8.2s
+  [MultiSeed] V4 Balanced (seed 1) 9.5s
+  [MultiSeed] V1 Corrected DQN (seed 2) 2.2s
+  [MultiSeed] V3 Hybrid + Heuristic (seed 2) 7.4s
+  [MultiSeed] V4 Balanced (seed 2) 8.9s
+Intrinsic infeasibility floor (%): {'final': 4.291666666666667, 'load_Light': 4.35, 'load_Normal': 4.35, 'load_Heavy': 4.35, 'load_Severe': 4.35, 'burst': 3.9899999999999998, 'multiseed': 4.12}
