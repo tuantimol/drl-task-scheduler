@@ -1,0 +1,724 @@
+% =====================================================================
+%  Báo cáo V5 theo định dạng bài báo Scientific Reports
+%  Biên dịch được bằng pdfLaTeX (mặc định của Overleaf), XeLaTeX hoặc LuaLaTeX.
+%  Chạy ngoài Overleaf: chạy 2 lần để cập nhật tham chiếu.
+% =====================================================================
+\documentclass[10pt,a4paper]{article}
+
+% ---------- font và tiếng Việt: tự nhận pdfLaTeX hoặc XeLaTeX/LuaLaTeX ----------
+\usepackage{amsmath}            % phải nạp trước unicode-math
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[utf8]{inputenc}
+  \usepackage[T5]{fontenc}      % bảng mã tiếng Việt
+  \usepackage{textcomp}
+  \usepackage{tgheros}
+  \usepackage{tgcursor}
+  \renewcommand{\familydefault}{\sfdefault}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,
+    ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold]
+  \usepackage{unicode-math}
+  \setmathfont{texgyrepagella-math.otf}
+\fi
+
+% ---------- bố cục ----------
+\usepackage[a4paper,margin=2cm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{graphicx}
+\graphicspath{{figures/}}
+\usepackage{booktabs,tabularx,array,multirow}
+\usepackage{float}
+\usepackage[table]{xcolor}
+\usepackage{enumitem}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{caption}
+\usepackage[super,sort&compress,comma]{natbib}
+\usepackage[hidelinks,unicode]{hyperref}
+
+\definecolor{accent}{HTML}{1F4E79}
+\definecolor{headgray}{HTML}{E8EEF5}
+
+% Tiêu đề mục không đánh số, giống Scientific Reports
+\setcounter{secnumdepth}{0}
+\titleformat{\section}{\large\bfseries\color{accent}}{}{0pt}{}
+\titleformat{\subsection}{\normalsize\bfseries}{}{0pt}{}
+\titlespacing*{\section}{0pt}{14pt}{6pt}
+\titlespacing*{\subsection}{0pt}{10pt}{4pt}
+
+% Chú thích "Fig. 1." và "Table 1." như bài báo gốc
+\captionsetup{font=small,labelfont=bf,labelsep=period,justification=raggedright,singlelinecheck=false}
+\renewcommand{\figurename}{Fig.}
+\renewcommand{\tablename}{Table}
+\floatname{algorithm}{Algorithm}
+\algrenewcommand\algorithmicrequire{\textbf{Input:}}
+\algrenewcommand\algorithmicensure{\textbf{Output:}}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[R]{\scriptsize\color{gray}Báo cáo dự án · Nhóm 6 · SLA-aware DRL cho lập lịch EdgeCloud: tái lập và tối ưu V5}
+\fancyfoot[R]{\small\thepage}
+\renewcommand{\headrulewidth}{0pt}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\renewcommand{\arraystretch}{1.15}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\newcolumntype{C}{>{\centering\arraybackslash}X}
+\newcommand{\pp}{\,điểm\,\%}          % "điểm phần trăm"
+\newcommand{\ind}{\mathbf{1}}
+
+\begin{document}
+
+% =====================================================================
+% Phần đầu
+% =====================================================================
+{\footnotesize\bfseries\color{gray}BÁO CÁO DỰ ÁN · CÁC CHUYÊN ĐỀ MẠNG MÁY TÍNH VÀ TRUYỀN THÔNG\par}
+\vspace{8pt}
+{\LARGE\bfseries Giữ chỗ tài nguyên khan hiếm và học giá trị afterstate cho lập lịch tác vụ Edge–Cloud nhận biết SLA: tái lập và cải tiến SLA-DRL\par}
+\vspace{10pt}
+{\bfseries Trương Quang Minh\textsuperscript{1}, Nguyễn Anh Tuấn\textsuperscript{1}, Hoàng Công Thắng\textsuperscript{1}, Hoàng Nguyên Vũ\textsuperscript{1} \& Nguyễn Đình Tú Tài\textsuperscript{1}\par}
+\vspace{2pt}
+{\small\color{darkgray}\textsuperscript{1}Nhóm 6 · Giảng viên hướng dẫn: TS. Dương Lê Minh\par}
+{\small\color{darkgray}Mã nguồn và dữ liệu: \href{https://github.com/tuantimol/drl-task-scheduler/tree/develop/hybrid_optimization}{\color{accent}github.com/tuantimol/drl-task-scheduler} (nhánh develop, thư mục hybrid\_optimization)\par}
+\vspace{10pt}
+
+{\bfseries
+Lập lịch tác vụ trong hệ thống edge–cloud phải đồng thời đáp ứng deadline, giới hạn năng lượng và cam kết mức dịch vụ (SLA). Yamsani và Chenna Reddy (\textit{Scientific Reports}, 2026) đề xuất SLA-DRL, một bộ lập lịch học tăng cường sâu đưa SLA vào trạng thái, phần thưởng và không gian hành động, và công bố tỉ lệ vi phạm SLA 6,3\,\%. Báo cáo này trình bày hai phần việc. Thứ nhất, nhóm tái lập SLA-DRL trên notebook tái lập công khai: chạy lại 10 seed huấn luyện cho trung bình $6{,}69 \pm 1{,}87$\,\% vi phạm, sát con số công bố, nhưng kết quả từng seed dao động từ 4,65\,\% đến 10,36\,\% và các baseline không khớp Bảng 6 của bài báo. Thứ hai, phân tích nguyên nhân cho thấy 4,34\,\% tác vụ không thể phục vụ bởi bất kỳ nút nào, và với heuristic SLA mạnh nhất, 98,8\,\% phần vi phạm có thể tránh là tác vụ chỉ một nút khan hiếm (Edge 3) phục vụ được nhưng nút này đang bận. Dựa trên phát hiện này, nhóm đề xuất V5 – Reserved Afterstate DRL, kết hợp (i) giữ chỗ mềm cho nút khan hiếm bằng một mức giá cơ hội, (ii) hàm giá trị trên trạng thái sau quyết định (afterstate) và (iii) huấn luyện TD với target kỳ vọng. Trên đúng giao thức đánh giá của notebook, mở rộng thành 4 khối test $\times$ 30 episode $\times$ 4.080 tác vụ với 10 seed huấn luyện, V5 đạt $4{,}358 \pm 0{,}001$\,\% vi phạm, giảm 2,33\pp{} so với SLA-DRL tái lập (CI95 $[-3{,}66;\,-0{,}99]$, Holm $p = 0{,}013$), giảm 35,6\,\% độ trễ, đổi lại năng lượng tăng 4,3\,\%. Độ trễ P95 và P99 giảm lần lượt 29,6\,\% và 28,9\,\%. V5 chỉ cách sàn vi phạm không thể tránh 0,02\pp{} và giữ ưu thế lớn nhất khi tải nặng (4,80\,\% so với 12,09\,\%) và khi có burst (5,45\,\% so với 12,83\,\%).
+\par}
+
+\textbf{Từ khoá}\quad Edge–cloud computing, Lập lịch tác vụ, Service Level Agreement, Học tăng cường sâu, Afterstate, Giữ chỗ tài nguyên, Tái lập nghiên cứu
+
+\vspace{6pt}
+
+% =====================================================================
+% Introduction (không tiêu đề, như Scientific Reports)
+% =====================================================================
+Sự phát triển nhanh của Internet vạn vật (IoT) đẩy một lượng lớn tác vụ ra biên mạng. Kiến trúc edge–cloud cho phép xử lý gần nguồn dữ liệu với độ trễ thấp, trong khi cloud cung cấp năng lực tính toán lớn hơn nhưng xa và tốn năng lượng hơn. Mỗi tác vụ thường đi kèm một cam kết mức dịch vụ (SLA) gồm deadline và ngân sách năng lượng; các bộ lập lịch tĩnh như FIFO hay Round Robin không thích nghi được khi tải biến động, dẫn tới trễ hạn và lãng phí năng lượng.
+
+Yamsani và Chenna Reddy\cite{yamsani2026} đề xuất SLA-DRL, đưa SLA thành mục tiêu hạng nhất của một tác tử học tăng cường sâu (DRL): mỗi tác vụ được phân tầng Gold/Silver/Bronze, được gán điểm rủi ro vi phạm SVRS, các hành động rủi ro bị cắt tỉa trước khi tác tử DQN với bộ mã hoá Conv1D–GRU chọn nút, và trọng số phạt được điều chỉnh trực tuyến theo tỉ lệ vi phạm. Bài báo công bố tỉ lệ vi phạm SLA 6,3\,\%, độ trễ 63,9\,ms và năng lượng 0,27\,J mỗi tác vụ, tốt hơn các baseline FIFO, Round Robin, EAG và DRL không dùng SLA.
+
+Hai câu hỏi thực tế đặt ra khi muốn xây dựng tiếp trên kết quả này. (i) Kết quả có tái lập được không, và ổn định đến đâu giữa các lần huấn luyện? DRL nổi tiếng nhạy với seed và chi tiết cài đặt\cite{henderson2018,agarwal2021}. (ii) Phần vi phạm còn lại đến từ đâu, và có cần mô hình phức tạp hơn để giảm nó? Báo cáo này trả lời hai câu hỏi trên một benchmark chung là notebook tái lập SLA-DRL, với thiết kế thực nghiệm và tiêu chí thống kê được khai báo trước khi xem kết quả test.
+
+Các đóng góp chính của báo cáo:
+\begin{enumerate}[label=(\arabic*),leftmargin=2.2em,itemsep=2pt,topsep=2pt]
+  \item \textbf{Tái lập có kiểm soát.} Chạy lại SLA-DRL 10 seed trên 4 khối test; xác nhận trung bình 6,69\,\% sát con số công bố, đồng thời chỉ ra độ dao động lớn giữa các seed (4,65–10,36\,\%) và sự không khớp của các baseline so với Bảng 6.
+  \item \textbf{Phân tích nguyên nhân.} Định nghĩa sàn vi phạm không thể tránh của môi trường (4,34\,\%) và phân loại nguyên nhân của từng vi phạm: với SLA Heuristic và V4, hơn 98\,\% phần có thể tránh là do nút khan hiếm Edge 3 đang bận.
+  \item \textbf{Phương pháp V5 – Reserved Afterstate DRL.} Kết hợp giữ chỗ mềm cho tài nguyên khan hiếm, hàm giá trị trên trạng thái sau quyết định và target TD kỳ vọng; mạng chỉ có 5 đầu vào và các seed hội tụ gần như trùng nhau (SD 0,001\pp).
+  \item \textbf{Đánh giá thống kê nhiều lần chạy.} 13 phương pháp, 43 cấu hình phương pháp $\times$ seed, 4 khối test, 4 mức tải và kịch bản burst; kiểm định Welch với hiệu chỉnh Holm; kèm notebook Kaggle/Colab tái lập đúng các con số trong báo cáo.
+\end{enumerate}
+
+Phần còn lại được tổ chức như sau. Mục “Nghiên cứu liên quan” tóm tắt các hướng tiếp cận và vị trí của SLA-DRL. Mục “Hệ thống đề xuất” mô tả mô hình bài toán, phân tích tài nguyên khan hiếm và phương pháp V5. Mục “Thuật toán đề xuất” trình bày giả mã. Mục “Kết quả thực nghiệm” trình bày thiết lập, kiểm tra tái lập, so sánh, độ bền vững và ablation. Mục “Thảo luận” phân tích ý nghĩa và các giới hạn; mục cuối kết luận và nêu hướng phát triển.
+
+% =====================================================================
+\section{Nghiên cứu liên quan}
+% =====================================================================
+\subsection{Học tăng cường sâu cho lập lịch và offloading}
+Nhóm nghiên cứu này dùng DQN, DDPG hoặc actor–critic để học chính sách gán tác vụ trong môi trường edge–cloud. Tổng quan trong bài báo gốc\cite{yamsani2026} cho thấy phần lớn các công trình coi SLA là ngưỡng tĩnh hoặc mục tiêu phụ trong hàm thưởng, và không dự báo vi phạm trước khi nó xảy ra. Về mặt kỹ thuật, các phương pháp này kế thừa DQN\cite{mnih2015}: mạng Q học trên trạng thái nhiều chiều, cập nhật bằng replay buffer và mạng mục tiêu.
+
+\subsection{Lập lịch nhận biết SLA và tối ưu đa mục tiêu}
+Các phương pháp metaheuristic (GA, PSO, flower pollination) và mô hình lý thuyết trò chơi tối ưu đồng thời độ trễ, năng lượng và tuân thủ SLA, nhưng thường chạy offline hoặc bán động và không học từ phản hồi SLA\cite{yamsani2026}. Ở mức tác vụ, một heuristic đơn giản chọn nút khả thi có tổng độ trễ chuẩn hoá và năng lượng chuẩn hoá nhỏ nhất đã là một baseline rất mạnh trên benchmark này (mục “Kết quả thực nghiệm”).
+
+\subsection{Giá trị afterstate và giữ chỗ tài nguyên}
+Hai nhánh lý thuyết ngoài lĩnh vực lập lịch edge là nền tảng của V5. Thứ nhất, khi hệ quả của một quyết định được xác định hoàn toàn trước khi thông tin ngẫu nhiên tiếp theo xuất hiện, có thể học hàm giá trị trên trạng thái \textit{sau} quyết định (afterstate\cite{sutton2018}, post-decision state\cite{powell2011}), như trong TD-Gammon\cite{tesauro1995}. Thứ hai, lý thuyết mạng tổn thất (loss networks) chỉ ra lợi ích của việc giữ lại một phần dung lượng cho các lớp yêu cầu chỉ phục vụ được ở đó (trunk reservation\cite{key1990,kelly1991}); quản trị doanh thu (revenue management) diễn đạt ý tưởng này qua giá cơ hội của tài nguyên khan hiếm\cite{talluri2004}.
+
+\subsection{Tóm tắt và khoảng trống nghiên cứu}
+Table~\ref{tab:qual} so sánh định tính các phương pháp trên benchmark. SLA-DRL là phương pháp đầu tiên đưa rủi ro SLA vào cả trạng thái, hành động và phần thưởng, nhưng không mô hình hoá giá trị tương lai của trạng thái hàng đợi một cách tường minh và không xét tính khan hiếm của từng nút. Các lần cải tiến trước của nhóm (V1–V4) giải quyết lỗi target Bellman và ràng buộc khả thi, nhưng chưa vượt được heuristic SLA. V5 nhắm đúng hai điểm còn thiếu: giá trị tương lai của hàng đợi và tài nguyên khan hiếm.
+
+\begin{table}[htbp]
+\centering\footnotesize
+\begin{tabularx}{\textwidth}{@{}p{2.3cm}LLLLp{2.0cm}@{}}
+\toprule
+\rowcolor{headgray}\textbf{Phương pháp} & \textbf{Xử lý SLA} & \textbf{Trạng thái} & \textbf{Giá trị tương lai} & \textbf{Tài nguyên khan hiếm} & \textbf{Ổn định giữa seed}\\
+\midrule
+FIFO / RR / EAG & Không & – & Không & Không & Tất định\\
+SLA Heuristic & Mặt nạ khả thi + điểm một bước & Hàng đợi, tác vụ & Không & Không & Tất định\\
+SLA-DRL\cite{yamsani2026} & SVRS, pruning, reward phân tầng, $\lambda_2$ thích nghi & 24 chiều + Conv1D–GRU & Ngầm định qua $Q(s,a)$ & Không & Thấp (SD 1,87\pp)\\
+V1 Corrected DQN & Target chỉ trên hành động hợp lệ & 24 chiều & Ngầm định & Không & Trung bình\\
+V3 / V4 (nhóm) & Mặt nạ khả thi, trộn chi phí năng lượng & 24 chiều + thời gian & Ngầm định & Không & Trung bình (SD 0,09–0,81)\\
+\textbf{V5 (đề xuất)} & \textbf{Mặt nạ khả thi, chỉ phạt vi phạm tránh được} & \textbf{5 chiều (afterstate)} & \textbf{Tường minh $V(q+e_a)$} & \textbf{Giữ chỗ mềm, giá $\rho$} & \textbf{Cao (SD 0,001)}\\
+\bottomrule
+\end{tabularx}
+\caption{So sánh định tính các phương pháp lập lịch trên benchmark notebook.}
+\label{tab:qual}
+\end{table}
+
+% =====================================================================
+\section{Hệ thống đề xuất}
+% =====================================================================
+\subsection{Tổng quan hệ thống}
+Fig.~\ref{fig:arch} trình bày kiến trúc V5. Khi một tác vụ đến, bộ lập lịch tính độ trễ và năng lượng dự kiến trên từng nút từ hàng đợi quan sát được, xác định tập nút khả thi, cộng giá giữ chỗ cho nút khan hiếm khi còn lựa chọn khác, rồi đánh giá trạng thái hàng đợi ngay sau khi gán tác vụ cho từng nút ứng viên bằng mạng giá trị $V_\theta$. Nút được chọn là nút có tổng chi phí tức thời và giá trị tương lai chiết khấu nhỏ nhất. Mạng $V_\theta$ được huấn luyện ngoại tuyến trên các môi trường mô phỏng song song. Table~\ref{tab:notation} liệt kê các ký hiệu.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{V5_00_Architecture.png}
+\caption{Kiến trúc V5 – Reserved Afterstate DRL: (a) luồng ra quyết định trực tuyến cho mỗi tác vụ; (b) vòng huấn luyện ngoại tuyến của mạng giá trị afterstate.}
+\label{fig:arch}
+\end{figure}
+
+\begin{table}[htbp]
+\centering\footnotesize
+\begin{tabularx}{\textwidth}{@{}p{3.6cm}L@{}}
+\toprule
+\rowcolor{headgray}\textbf{Ký hiệu} & \textbf{Mô tả}\\
+\midrule
+$K = 5$ & Số nút: Edge 0–3 và Cloud 4\\
+$s_k,\ \eta_k,\ \delta_k$ & Tốc độ xử lý, hệ số năng lượng, tốc độ giải phóng hàng đợi của nút $k$\\
+$q = (q_1,\dots,q_K)$ & Vector độ dài hàng đợi quan sát được\\
+$e,\ D$ & Thời gian thực thi và deadline của tác vụ\\
+$L_k,\ E_k$ & Độ trễ và năng lượng dự kiến khi gán tác vụ cho nút $k$\\
+$E_{\max} = 0{,}35$\,J & Giới hạn năng lượng mỗi tác vụ\\
+$F_k$ & Chỉ báo khả thi: $L_k \le D$ và $E_k \le E_{\max}$\\
+$\mathcal{R} \subseteq \{1,\dots,K\}$ & Tập nút giữ chỗ (V5: \{Edge 3\})\\
+$\rho$ & Giá giữ chỗ mềm (0,1)\\
+$e_a$ & Vector đơn vị: thêm một tác vụ vào hàng đợi nút $a$\\
+$\varphi(\cdot)$ & Đặc trưng $\log(1+x)$ của hàng đợi\\
+$V_\theta,\ V_{\mathrm{tgt}}$ & Mạng giá trị afterstate và mạng mục tiêu\\
+$\gamma,\ M$ & Hệ số chiết khấu (0,95), số tác vụ mẫu cho target kỳ vọng (16)\\
+$\kappa$ & Hệ số ngẫu nhiên hoá tải khi huấn luyện, $\kappa \sim \mathcal{U}(0{,}65;\,1{,}3)$\\
+\bottomrule
+\end{tabularx}
+\caption{Danh sách ký hiệu.}
+\label{tab:notation}
+\end{table}
+
+\subsection{Mô hình bài toán và SLA}
+Benchmark là môi trường \texttt{CloudEnvironment} trong notebook tái lập SLA-DRL: 4 nút edge và 1 nút cloud, tốc độ $s = (0{,}7;\,0{,}8;\,0{,}9;\,1{,}0;\,1{,}6)$, hệ số năng lượng $\eta = (0{,}8;\,0{,}9;\,1{,}0;\,1{,}1;\,1{,}5)$, tốc độ giải phóng hàng đợi $\delta = (0{,}20;\,0{,}22;\,0{,}25;\,0{,}28;\,0{,}45)$ tác vụ mỗi bước. Mỗi tác vụ thuộc một trong ba tầng với deadline Gold $\mathcal{U}(30, 80)$\,ms, Silver $\mathcal{U}(60, 100)$\,ms, Bronze $\mathcal{U}(100, 150)$\,ms và thời gian thực thi $e \sim \mathcal{U}(10, 60)$\,ms. Khi tác vụ được gán cho nút $k$:
+\begin{align}
+L_k &= e / s_k + 3{,}25\, q_k, \label{eq:lat}\\
+E_k &= (0{,}004\, e + 0{,}05)\, \eta_k. \label{eq:energy}
+\end{align}
+Tác vụ thành công khi đáp ứng đồng thời deadline và giới hạn năng lượng:
+\begin{equation}
+R = \ind\!\left[\, L_a \le D \;\wedge\; E_a \le E_{\max} \,\right]. \label{eq:success}
+\end{equation}
+Sau mỗi quyết định, hàng đợi được cập nhật $q \leftarrow \max(0,\, q + e_a - \delta)$. Đây là bài toán quyết định tuần tự: gán tác vụ hiện tại làm thay đổi hàng đợi mà các tác vụ đến sau phải chịu.
+
+\subsection{Sàn vi phạm không thể tránh và phân tích tài nguyên khan hiếm}
+Một tác vụ là \textbf{không thể phục vụ} nếu không có nút nào khả thi ngay cả khi mọi hàng đợi trống:
+\begin{equation}
+I(e, D) = \ind\!\left[\, \forall k:\ \neg F_k(q = 0) \,\right]. \label{eq:floor}
+\end{equation}
+Tỉ lệ tác vụ có $I = 1$ là sàn vi phạm mà không bộ lập lịch nào vượt qua được; trên 4 khối test, sàn này là 4,23–4,41\,\% (trung bình 4,34\,\%). Ví dụ điển hình là tác vụ Gold nặng: $e > 45{,}8$\,ms khiến cloud vượt 0,35\,J, trong khi deadline nhỏ hơn thời gian xử lý trên các edge chậm. Để định lượng tính khan hiếm, nhóm ước lượng bằng Monte Carlo (200.000 tác vụ mẫu, hàng đợi trống) xác suất mỗi nút là nút khả thi \textbf{duy nhất}:
+\begin{equation}
+p_k^{\mathrm{uniq}} = \Pr\!\left( F_k = 1 \;\wedge\; \textstyle\sum_j F_j = 1 \right). \label{eq:uniq}
+\end{equation}
+
+\begin{table}[htbp]
+\centering\footnotesize
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+\rowcolor{headgray}\textbf{Nút} & \textbf{Edge 0} & \textbf{Edge 1} & \textbf{Edge 2} & \textbf{Edge 3} & \textbf{Cloud 4}\\
+\midrule
+$\Pr(\text{nút khả thi})$ & 81,8\,\% & 87,7\,\% & 91,6\,\% & 94,0\,\% & 71,7\,\%\\
+$p_k^{\mathrm{uniq}}$ (nút khả thi duy nhất) & 0 & 0 & 0 & \textbf{1,44\,\%} & 1,70\,\%\\
+\bottomrule
+\end{tabular}
+\caption{Hồ sơ khan hiếm của các nút (ước lượng Monte Carlo, hàng đợi trống). Không thể phục vụ: 4,34\,\% tác vụ.}
+\label{tab:scarcity}
+\end{table}
+
+\subsection{Ý tưởng xây dựng V5}
+V5 được xây dựng theo trình tự chẩn đoán trước, thiết kế sau. Các lần cải tiến V1–V4 đều tìm cách học tốt hơn trên cùng một cách đặt bài toán và đều dừng phía trên SLA Heuristic. Vì vậy nhóm không thêm mô hình mà đặt câu hỏi khác: mỗi vi phạm còn lại xảy ra vì lý do gì?
+
+Mỗi vi phạm được xếp vào đúng một trong ba loại: \textit{không thể tránh} (không nút nào phục vụ được kể cả khi mọi hàng đợi trống), \textit{chọn sai nút} (còn nút khả thi nhưng không được chọn) và \textit{bị chặn} (phục vụ được khi hàng đợi trống, nhưng lúc tác vụ đến thì không còn nút nào khả thi). Table~\ref{tab:cause} cho thấy với SLA Heuristic, không có lỗi chọn sai nút; phần có thể tránh đều là bị chặn, và 98,8\,\% trong số đó là tác vụ chỉ Edge 3 phục vụ được. Đồng thời, 87,2\,\% tác vụ mà SLA Heuristic đưa vào Edge 3 lúc đó vẫn còn nút khác khả thi. Như vậy phần lớn chỗ trên nút khan hiếm đang được dùng cho tác vụ không cần đến nó. SLA-DRL có thêm hai vấn đề: 0,744\,\% tác vụ bị gán sai dù còn nút khả thi, và hàng đợi dài khiến nhiều tác vụ khác cũng bị chặn.
+
+\begin{table}[htbp]
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{@{}lCCCCC@{}}
+\toprule
+\rowcolor{headgray}\textbf{Phương pháp} & \textbf{Không thể tránh (\%)} & \textbf{Chọn sai nút (\%)} & \textbf{Bị chặn (\%)} & \textbf{Bị chặn: chỉ Edge 3 phục vụ được} & \textbf{Tác vụ vào Edge 3 dù còn nút khác}\\
+\midrule
+SLA-DRL tái lập & 4,406 & 0,744 & 1,571 & 67,4\,\% & 73,8\,\%\\
+V3 Hybrid + Heuristic & 4,406 & 0 & 0,961 & 74,6\,\% & 68,3\,\%\\
+V4 Balanced & 4,406 & 0 & 0,425 & 98,2\,\% & 82,2\,\%\\
+SLA Heuristic & 4,406 & 0 & 0,272 & 98,8\,\% & 87,2\,\%\\
+V5 bỏ giữ chỗ & 4,406 & 0 & 0,260 & 99,7\,\% & 89,0\,\%\\
+Chỉ giữ chỗ & 4,406 & 0 & 0,039 & 62,5\,\% & 0\,\%\\
+\textbf{V5} & \textbf{4,406} & \textbf{0} & \textbf{0,020} & \textbf{85,1\,\%} & \textbf{6,9\,\%}\\
+\bottomrule
+\end{tabularx}
+\caption{Phân loại nguyên nhân vi phạm trên khối 1000 (trung bình theo seed, \% tổng số tác vụ; hai cột cuối là tỉ lệ trong nhóm bị chặn và trong nhóm tác vụ được gán vào Edge 3).}
+\label{tab:cause}
+\end{table}
+
+\textbf{Ví dụ minh hoạ.} Xét tác vụ Gold có e = 50 ms, D = 52 ms. Khi hàng đợi trống, Edge 2 cần 55,6 ms (trễ hạn), cloud tốn 0,375 J (vượt 0,35 J), còn Edge 3 cần 50 ms và 0,275 J, nên chỉ Edge 3 phục vụ được, với dư địa 2 ms. Nếu bước trước đó một tác vụ Bronze vừa được đưa vào Edge 3, hàng đợi còn 1 $-$ 0,28 = 0,72 tác vụ, tức chờ thêm 2,34 ms: tác vụ Gold trễ hạn. Tác vụ Bronze đó có deadline ít nhất 100 ms và có thể chạy ở Edge 0–2 khi các hàng đợi này ngắn. Bộ lập lịch chấm điểm một bước không thấy được chi phí này vì nó chỉ xuất hiện ở tác vụ sau.
+
+Từ chẩn đoán này, mỗi thành phần của V5 trả lời một quan sát cụ thể (Table~\ref{tab:idea}). Hai thành phần chính bổ sung cho nhau: giữ chỗ đưa vào hiểu biết về cấu trúc bài toán và đem lại phần lớn lợi ích ở tải thường, còn hàm giá trị học được quyết định khi nào nên nhả nút giữ chỗ. Hành vi đo được khớp với ý đồ này: tỉ lệ tác vụ V5 đưa vào Edge 3 tăng từ 2,2\,\% ở tải chuẩn lên 7,2\,\% khi có burst và 15,2\,\% ở tải Severe (Fig.~\ref{fig:tail}b).
+
+\begin{table}[htbp]
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{@{}LLLL@{}}
+\toprule
+\rowcolor{headgray}\textbf{Quan sát} & \textbf{Suy luận} & \textbf{Lựa chọn thiết kế} & \textbf{Bằng chứng}\\
+\midrule
+Sửa target Bellman (V1) giúp nhiều; thêm Conv1D–GRU (V2) làm kết quả kém đi & Mô hình lớn hơn không phải hướng đi & Mạng nhỏ, đầu vào 5 chiều & V2 11,03\,\% so với V1 4,60\,\%\\
+SLA Heuristic chỉ cách sàn 0,28 điểm\,\% & Phải tách phần không thể tránh rồi mới tối ưu phần còn lại & Chỉ phạt vi phạm có thể tránh (Eq.~(\ref{eq:cost})) & Sàn 4,34\,\%\\
+98,8\,\% phần bị chặn là tác vụ chỉ Edge 3 phục vụ được; 87,2\,\% tác vụ vào Edge 3 vẫn còn nút khác & Lỗi nằm ở việc dùng phí nút khan hiếm & Giữ chỗ Edge 3 (Eq.~(\ref{eq:reserve}), Algorithm~\ref{alg:select}) & Bỏ giữ chỗ: +0,24 điểm\,\%\\
+Giữ chỗ cứng kém đi khi quá tải & Cần nhả nút giữ chỗ khi đáng & Giá mềm $\rho$ thay cho lệnh cấm, kết hợp giá trị tương lai & Severe: 4,80\,\% so với 6,75\,\%\\
+Điểm một bước (heuristic, V4) không thấy hàng đợi sắp đầy & Quyết định chỉ tác động tương lai qua hàng đợi sau khi gán & Học $V(q + e_a)$ thay cho $Q(s, a)$ (Eq.~(\ref{eq:policy})) & Burst: 5,45\,\% so với 7,25\,\% của SLA Heuristic\\
+SLA-DRL dao động 4,65–10,36\,\% giữa các seed & Nhiễu đến từ tác vụ kế tiếp ngẫu nhiên & Target trung bình trên 16 tác vụ mẫu (Eq.~(\ref{eq:target})) & SD giữa seed 0,001 so với 1,87\\
+\bottomrule
+\end{tabularx}
+\caption{Từ quan sát đến lựa chọn thiết kế của V5.}
+\label{tab:idea}
+\end{table}
+
+\subsection{Chi phí tức thời và giữ chỗ mềm}
+V5 tối thiểu hoá chi phí thay vì tối đa hoá phần thưởng. Chi phí tức thời khi chọn nút $a$ chỉ phạt những vi phạm \textbf{có thể tránh}, tức vi phạm xảy ra trong khi vẫn còn nút khả thi:
+\begin{equation}
+c(a) = 0{,}35\,\frac{L_a}{100} + E_a + 3\cdot \ind\!\left[\, \neg F_a \;\wedge\; \exists j: F_j \,\right]. \label{eq:cost}
+\end{equation}
+Vì $I(e, D)$ chỉ phụ thuộc tác vụ (ngoại sinh) mà không phụ thuộc hành động, việc loại vi phạm không thể tránh khỏi chi phí không làm thay đổi chính sách tối ưu, trong khi giảm nhiễu cho tín hiệu học\cite{ng1999}. Giữ chỗ mềm cộng một mức giá cơ hội $\rho$ khi gán vào nút giữ chỗ trong lúc vẫn còn nút ngoài $\mathcal{R}$ khả thi:
+\begin{equation}
+\rho_a = \rho \cdot \ind\!\left[\, a \in \mathcal{R} \;\wedge\; \exists j \notin \mathcal{R}: F_j \,\right]. \label{eq:reserve}
+\end{equation}
+Khác với cấm cứng, giá mềm cho phép dùng Edge 3 khi hệ thống quá tải nếu giá trị tương lai bù được chi phí; ablation cho thấy giữ chỗ cứng sụp ở tải nặng (mục “Ablation”).
+
+\subsection{Hàm giá trị afterstate}
+Vì tác vụ kế tiếp được sinh độc lập với quyết định hiện tại, toàn bộ ảnh hưởng dài hạn của việc gán tác vụ cho nút $a$ được tóm gọn trong vector hàng đợi ngay sau khi gán, $q + e_a$. V5 học hàm giá trị $V_\theta$ trên trạng thái này (afterstate\cite{sutton2018,powell2011}) bằng một mạng nhỏ $5 \to 64 \to 64 \to 1$ với đặc trưng $\varphi(x) = \log(1 + x)$. Hành động được chọn trong tập ứng viên $\mathcal{C}$ (các nút khả thi, hoặc mọi nút nếu không có nút khả thi):
+\begin{equation}
+a^\ast = \arg\min_{a \in \mathcal{C}} \Big[\, c(a) + \rho_a + \gamma\, V_\theta\big(\varphi(q + e_a)\big) \Big]. \label{eq:policy}
+\end{equation}
+So với Q-learning trên trạng thái 24 chiều của SLA-DRL, cách phân rã này tính chính xác phần chi phí hiện tại, để mạng chỉ học phần tương lai trên không gian 5 chiều. Chính sách chỉ đọc hàng đợi quan sát được và tác vụ hiện tại, không cần SVRS hay lịch sử vi phạm.
+
+\subsection{Huấn luyện TD với target kỳ vọng}
+Gọi $x$ là afterstate hiện tại. Bước giải phóng hàng đợi được mô phỏng với hệ số tải ngẫu nhiên $\kappa$, cho $q' = \max(0,\, x - \kappa\delta)$. Thay vì dùng một tác vụ kế tiếp duy nhất, target lấy trung bình trên $M = 16$ tác vụ mẫu, cùng tinh thần với Expected Sarsa\cite{vanseijen2009} và với phép kỳ vọng trên thông tin ngoại sinh trong lập trình động xấp xỉ\cite{powell2011}:
+\begin{align}
+y(x) &= \frac{1}{M}\sum_{m=1}^{M} \min_{a \in \mathcal{C}_m} \Big[\, c_m(a) + \rho_{m,a} + \gamma\, V_{\mathrm{tgt}}\big(\varphi(q' + e_a)\big) \Big], \label{eq:target}\\
+\mathcal{L}(\theta) &= \mathrm{Huber}\big(V_\theta(\varphi(x)) - y(x)\big). \label{eq:loss}
+\end{align}
+Mạng mục tiêu $V_{\mathrm{tgt}}$ được đồng bộ mỗi 100 bước\cite{mnih2015}. Các môi trường song song được ngẫu nhiên hoá tốc độ giải phóng hàng đợi $\kappa \sim \mathcal{U}(0{,}65;\,1{,}3)$ để chính sách bền vững theo tải\cite{tobin2017}. Tối ưu bằng Adam\cite{kingma2015} với learning rate $10^{-3}$ giảm dạng cosine\cite{loshchilov2017} xuống 5\,\%, $\gamma = 0{,}95$, khám phá $\varepsilon$-greedy trong tập ứng viên giảm tuyến tính từ 0,3 về 0 trong 30\,\% đầu quá trình. Mỗi seed huấn luyện 500 episode $\times$ 500 tác vụ trên 25 môi trường song song (250.000 quyết định, khoảng 30 giây CPU).
+
+% =====================================================================
+\section{Thuật toán đề xuất}
+% =====================================================================
+Mục này trình bày ba thuật toán của V5. Algorithm~\ref{alg:decide} là quy trình ra quyết định trực tuyến cho mỗi tác vụ. Algorithm~\ref{alg:train} huấn luyện mạng giá trị afterstate bằng target TD kỳ vọng. Algorithm~\ref{alg:select} chọn tập nút giữ chỗ từ hồ sơ khan hiếm và dữ liệu kiểm định, tách biệt hoàn toàn với dữ liệu test.
+
+\begin{algorithm}[htbp]
+\caption{Ra quyết định V5 cho một tác vụ}\label{alg:decide}
+\small
+\begin{algorithmic}[1]
+\Require tác vụ $(e, D)$, hàng đợi quan sát $q$, mạng $V_\theta$, tập giữ chỗ $\mathcal{R}$, giá $\rho$
+\Ensure nút được chọn $a^\ast$
+\For{mỗi nút $k$}
+  \State $L_k \gets e/s_k + 3{,}25\,q_k$;\ \ $E_k \gets (0{,}004e + 0{,}05)\,\eta_k$;\ \ $F_k \gets (L_k \le D) \wedge (E_k \le E_{\max})$
+\EndFor
+\State $\mathcal{C} \gets \{k : F_k\}$ nếu tồn tại nút khả thi, ngược lại $\mathcal{C} \gets \{1,\dots,K\}$
+\For{mỗi $a \in \mathcal{C}$}
+  \State tính $c(a)$ theo Eq.~(\ref{eq:cost}) và $\rho_a$ theo Eq.~(\ref{eq:reserve})
+  \State $J(a) \gets c(a) + \rho_a + \gamma\,V_\theta(\varphi(q + e_a))$
+\EndFor
+\State \Return $a^\ast = \arg\min_{a \in \mathcal{C}} J(a)$
+\end{algorithmic}
+\end{algorithm}
+
+\begin{algorithm}[htbp]
+\caption{Huấn luyện mạng giá trị afterstate với target kỳ vọng}\label{alg:train}
+\small
+\begin{algorithmic}[1]
+\Require số môi trường $N = 25$, 500 episode, 500 bước/episode, $M = 16$, $\gamma$, $\rho$, $\mathcal{R}$
+\Ensure tham số $\theta$
+\State khởi tạo $V_\theta$ ngẫu nhiên; $V_{\mathrm{tgt}} \gets V_\theta$; $x_i \gets 0$, $\kappa_i \sim \mathcal{U}(0{,}65;\,1{,}3)$ với $i = 1..N$
+\For{$t = 1, \dots, T$}
+  \State $q'_i \gets \max(0,\, x_i - \kappa_i\delta)$
+  \State lấy $M$ tác vụ mẫu cho mỗi môi trường; tính target $y_i$ theo Eq.~(\ref{eq:target}) với $V_{\mathrm{tgt}}$
+  \State cập nhật $\theta$ bằng Adam trên $\mathrm{Huber}(V_\theta(\varphi(x_i)) - y_i)$; bước learning rate cosine
+  \State chọn hành động cho tác vụ mẫu đầu tiên: $\varepsilon$-greedy trong $\mathcal{C}$, còn lại $\arg\min$
+  \State $x_i \gets q'_i + e_{a_i}$
+  \If{hết episode} đặt lại $x_i \gets 0$ và lấy $\kappa_i$ mới \EndIf
+  \If{$t \bmod 100 = 0$} $V_{\mathrm{tgt}} \gets V_\theta$ \EndIf
+\EndFor
+\end{algorithmic}
+\end{algorithm}
+
+\begin{algorithm}[htbp]
+\caption{Chọn tập nút giữ chỗ trên dữ liệu kiểm định}\label{alg:select}
+\small
+\begin{algorithmic}[1]
+\Require ngưỡng 0,5\,\%, workload kiểm định seed 9000–9005 ($6 \times 2.000$ tác vụ)
+\Ensure tập giữ chỗ $\mathcal{R}$
+\State ước lượng $p_k^{\mathrm{uniq}}$ theo Eq.~(\ref{eq:uniq}) bằng 200.000 tác vụ mẫu
+\State ứng viên $\mathcal{U} \gets \{k : p_k^{\mathrm{uniq}} > 0{,}5\,\%\}$ \Comment{kết quả: \{Edge 3, Cloud 4\}}
+\For{mỗi tập con $S \subseteq \mathcal{U}$}
+  \State đánh giá heuristic giữ chỗ (không học) với $\mathcal{R} = S$ trên workload kiểm định
+\EndFor
+\State \Return $S$ có SLA kiểm định nhỏ nhất (hoà thì độ trễ nhỏ nhất) \Comment{kết quả: \{Edge 3\}}
+\end{algorithmic}
+\end{algorithm}
+
+Kết quả của Algorithm~\ref{alg:select}: $\mathcal{R} = \emptyset$ cho 4,742\,\%, $\mathcal{R} = \{\text{Edge 3}\}$ cho 4,525\,\%, $\mathcal{R} = \{\text{Cloud 4}\}$ cho 7,458\,\%, $\mathcal{R} = \{\text{Edge 3, Cloud 4}\}$ cho 4,825\,\% vi phạm trên dữ liệu kiểm định; do đó $\mathcal{R} = \{\text{Edge 3}\}$. Các trọng số chi phí $(0{,}35;\,1;\,3)$, $\gamma$ và $\rho$ cũng được chọn trên cùng dữ liệu kiểm định.
+
+\subsection{Tóm tắt đóng góp và nguồn gốc các thành phần}
+Table~\ref{tab:origin} phân biệt rõ thành phần nào kế thừa từ bài báo gốc, từ các lần cải tiến trước của nhóm (V1–V4) hoặc từ tài liệu kinh điển, và thành phần nào là thiết kế mới. V5 không kế thừa trọng số hay model của V0–V4: mạng được khởi tạo và huấn luyện từ đầu; V3/V4 chỉ đóng vai trò đối chứng.
+
+\begin{table}[htbp]
+\centering\footnotesize
+\begin{tabularx}{\textwidth}{@{}p{5.6cm}Lp{2.3cm}@{}}
+\toprule
+\rowcolor{headgray}\textbf{Thành phần} & \textbf{Nguồn gốc} & \textbf{Loại}\\
+\midrule
+Môi trường, SLA ba tầng, giao thức đánh giá & Bài báo gốc\cite{yamsani2026} và notebook tái lập & Kế thừa\\
+Mặt nạ hành động khả thi (deadline + năng lượng) & Ý tưởng pruning (Eq.~3 của bài báo gốc); cài đặt V1-H/V3/V4; action masking\cite{huang2022} & Kế thừa, viết lại\\
+Target chỉ trên tập hành động hợp lệ & Bản sửa V1; phương trình Bellman\cite{sutton2018} & Kế thừa\\
+Mạng mục tiêu, Huber loss & DQN\cite{mnih2015} & Kế thừa\\
+Sàn vi phạm không thể tránh, chẩn đoán nút khan hiếm & Phân tích của nhóm trên V1-H/V3/V4 & \textbf{Mới}\\
+Giữ chỗ mềm với giá cơ hội $\rho$ & Trunk reservation\cite{key1990,kelly1991}, bid-price\cite{talluri2004} & \textbf{Mới} (áp dụng)\\
+Tiêu chí chọn nút giữ chỗ $p_k^{\mathrm{uniq}}$ + chọn trên kiểm định & Algorithm~\ref{alg:select} & \textbf{Mới}\\
+Hàm giá trị afterstate 5 chiều & Afterstate\cite{sutton2018,tesauro1995}, post-decision state\cite{powell2011} & \textbf{Mới} (áp dụng)\\
+Target kỳ vọng trên 16 tác vụ mẫu & Expected Sarsa\cite{vanseijen2009}, ADP\cite{powell2011} & \textbf{Mới} (áp dụng)\\
+Chỉ phạt vi phạm có thể tránh & Lập luận bất biến chính sách\cite{ng1999} & \textbf{Mới}\\
+Ngẫu nhiên hoá tải khi huấn luyện & Domain randomization\cite{tobin2017} & Kế thừa\\
+Thành phần của SLA-DRL không dùng & SVRS, $\lambda_2$ thích nghi, Conv1D–GRU & Loại bỏ\\
+\bottomrule
+\end{tabularx}
+\caption{Nguồn gốc các thành phần của V5.}
+\label{tab:origin}
+\end{table}
+
+% =====================================================================
+\section{Kết quả thực nghiệm}
+% =====================================================================
+\subsection{Thiết lập thực nghiệm}
+Toàn bộ thực nghiệm chạy trên CPU với Python và PyTorch. Table~\ref{tab:setup} tóm tắt cấu hình môi trường và các phương pháp so sánh; Table~\ref{tab:scen} mô tả các kịch bản đánh giá. Thiết kế thực nghiệm, tiêu chí thắng và các khối test được khoá trước khi chạy đánh giá; V5 chỉ được chỉnh trên seed kiểm định 9000–9005.
+
+\begin{table}[htbp]
+\centering\footnotesize
+\begin{tabularx}{\textwidth}{@{}p{3.2cm}L@{}}
+\toprule
+\rowcolor{headgray}\textbf{Thành phần} & \textbf{Mô tả}\\
+\midrule
+Môi trường & \texttt{CloudEnvironment} của notebook tái lập; 4 edge + 1 cloud; $E_{\max} = 0{,}35$\,J; 3,25\,ms chờ mỗi tác vụ trong hàng\\
+Baseline tất định & FIFO, Round Robin, EAG, Least Queue (notebook); SLA Heuristic, Best Cost-only\\
+SLA-DRL tái lập & DQN của notebook, pruning SVRS 0,7; 200 episode $\times$ 200 tác vụ; 10 seed\\
+DRL-NSLA & DQN không pruning, không đặc trưng SLA, reward $\pm 1$; $200 \times 200$; 5 seed\\
+V3, V4 Balanced & Các lần cải tiến trước của nhóm; checkpoint đã công bố; 3 seed\\
+V5 & 500 episode $\times$ 500 tác vụ (tổng 250.000 quyết định, chia trên 25 môi trường song song); 10 seed\\
+Ablation & V5 bỏ giữ chỗ (5 seed); chỉ giữ chỗ không học (tất định)\\
+Phần cứng & CPU, 6 tiến trình song song; toàn bộ benchmark $\approx$ 35 phút\\
+\bottomrule
+\end{tabularx}
+\caption{Cấu hình thực nghiệm.}
+\label{tab:setup}
+\end{table}
+
+\begin{table}[htbp]
+\centering\footnotesize
+\begin{tabularx}{\textwidth}{@{}p{1.6cm}Lp{2.2cm}@{}}
+\toprule
+\rowcolor{headgray}\textbf{Kịch bản} & \textbf{Cấu hình} & \textbf{Episode mỗi seed}\\
+\midrule
+Main & 4 khối seed 1000 (đúng notebook), 1100, 1200, 1300; 30 episode $\times$ 4.080 tác vụ mỗi khối & 120\\
+Load & Tốc độ giải phóng hàng đợi $\times$1,25 / 1,0 / 0,85 / 0,75 (Light / Normal / Heavy / Severe); $10 \times 1.000$ tác vụ & 40\\
+Burst & $\times$0,55 ở bước 201–400, so với Steady; $10 \times 1.000$ tác vụ & 20\\
+\bottomrule
+\end{tabularx}
+\caption{Các kịch bản đánh giá. Mọi phương pháp gặp cùng một chuỗi tác vụ (seed = khối + episode, như hàm \texttt{evaluate()} của notebook).}
+\label{tab:scen}
+\end{table}
+
+\subsection{Chỉ số đánh giá}
+Nhóm dùng các chỉ số như bài báo gốc\cite{yamsani2026}, bổ sung chỉ số vi phạm có thể tránh để đo khoảng cách tới sàn. Với $N$ tác vụ, $R_i$ theo Eq.~(\ref{eq:success}), $L_i$ và $E_i$ là độ trễ và năng lượng của tác vụ $i$:
+\begin{align}
+\text{SLA Violation Rate} &= \Big(1 - \tfrac{1}{N}\textstyle\sum_i R_i\Big) \times 100, \label{eq:m1}\\
+\text{Average Latency} &= \tfrac{1}{N}\textstyle\sum_i L_i, \qquad \text{Average Energy} = \tfrac{1}{N}\textstyle\sum_i E_i, \label{eq:m2}\\
+\text{Task Completion Rate} &= \Big(\tfrac{1}{N}\textstyle\sum_i R_i\Big) \times 100, \label{eq:m3}\\
+\text{Avoidable Violation} &= \text{SLA Violation Rate} - \Big(\tfrac{1}{N}\textstyle\sum_i I(e_i, D_i)\Big) \times 100. \label{eq:m4}
+\end{align}
+Độ trễ đuôi được đo bằng phân vị $P_p$, là giá trị mà $p$\,\% số tác vụ có độ trễ không vượt quá; báo cáo dùng P50, P90, P95, P99 và giá trị lớn nhất:
+\begin{equation}
+P_p = \min\Big\{ x : \tfrac{1}{N}\textstyle\sum_i \ind[L_i \le x] \ge p/100 \Big\}. \label{eq:pct}
+\end{equation}
+Phần thưởng tích luỹ mỗi episode được tính bằng hàm thưởng của notebook để so sánh được với Bảng 6 của bài báo. Thống kê: đơn vị lặp là seed huấn luyện; so với đối chứng học được dùng Welch t-test\cite{welch1947} trên trung bình theo seed, so với đối chứng tất định dùng one-sample t-test; hiệu chỉnh Holm\cite{holm1979} trên 12 đối chứng. \textbf{Tiêu chí outperform} (khai báo trước): SLA vi phạm thấp hơn với Holm $p < 0{,}05$; độ trễ và năng lượng báo cáo kèm biên non-inferiority +5\,\%.
+
+\subsection{Kiểm tra tái lập}
+Table~\ref{tab:repro} so sánh con số của bài báo, con số notebook in ra và kết quả nhóm chạy lại trên khối 1000. Các baseline tất định khớp notebook tới làm tròn. SLA-DRL không thể khớp từng bit vì phép toán dấu phẩy động của PyTorch không tất định: huấn luyện lại seed 0 trùng notebook tới episode 10 rồi lệch dần (4,81\,\% thay vì 6,65\,\%). Vì vậy SLA-DRL được coi là một phân phối: 10 seed cho trung bình $6{,}72 \pm 1{,}85$\,\% trên khối 1000 (từng seed 4,72–10,38\,\%); tính trên cả 4 khối là $6{,}69 \pm 1{,}87$\,\% (4,65–10,36\,\%). Ngược lại, các baseline của notebook khác hẳn Bảng 6 (FIFO 99,61\,\% so với 31,5\,\%; Round Robin 14,59\,\% so với 27,8\,\%), cho thấy môi trường notebook có thang khác môi trường của bài báo. Vì vậy mọi kết luận chính đều dựa trên so sánh trong cùng benchmark notebook; Bảng 6 chỉ dùng để tham khảo.
+
+\begin{table}[htbp]
+\centering\footnotesize
+\begin{tabular}{@{}lccc@{}}
+\toprule
+\rowcolor{headgray}\textbf{Phương pháp} & \textbf{Bảng 6 (bài báo)} & \textbf{Notebook in ra} & \textbf{Nhóm chạy lại (khối 1000)}\\
+\midrule
+FIFO & 31,5\,\% & 99,61\,\% & 99,605\,\%\\
+Round Robin & 27,8\,\% & 14,59\,\% & 14,595\,\%\\
+EAG & 22,4\,\% & 55,23\,\% & 55,225\,\%\\
+Least Queue & – & 14,59\,\% & 14,595\,\%\\
+SLA-DRL & 6,3\,\% & 6,65\,\% (1 lần chạy) & $6{,}72 \pm 1{,}85$\,\% (10 seed; 4,72–10,38\,\%)\\
+\bottomrule
+\end{tabular}
+\caption{Kiểm tra tái lập SLA-DRL và các baseline.}
+\label{tab:repro}
+\end{table}
+
+\subsection{So sánh hiệu năng với các baseline}
+Table~\ref{tab:main} và Fig.~\ref{fig:main} trình bày kết quả trên 4 khối test (120 episode mỗi seed). V5 đạt tỉ lệ vi phạm thấp nhất trong 13 phương pháp, $4{,}358 \pm 0{,}001$\,\%, đồng thời có độ trễ trung bình thấp nhất (37,81\,ms) và tỉ lệ hoàn thành cao nhất (95,64\,\%). So với SLA-DRL tái lập, V5 giảm 2,33\pp{} vi phạm và 35,6\,\% độ trễ, đổi lại năng lượng tăng 4,3\,\%, vẫn trong biên non-inferiority. Phần thưởng của V5 (5224) cao hơn mọi phương pháp trừ bản ablation không giữ chỗ (5243). Độ lệch chuẩn giữa 10 seed của V5 chỉ 0,001\pp, so với 1,87 của SLA-DRL (Fig.~\ref{fig:seeds}).
+
+\begin{table}[htbp]
+\centering\footnotesize
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+\rowcolor{headgray}\textbf{Phương pháp} & \textbf{Seed} & \textbf{SLA vi phạm (\%)} & \textbf{Độ trễ (ms)} & \textbf{Năng lượng (J)} & \textbf{Hoàn thành (\%)} & \textbf{Reward/ep.}\\
+\midrule
+\textit{SLA-DRL – Bảng 6 bài báo (tham khảo)} & – & 6,30 & 63,9 & 0,270 & 94,1 & 4780\\
+FIFO & – & 99,61 & 5352,7 & 0,152 & 0,39 & $-31193$\\
+Round Robin / Least Queue & – & 14,66 & 37,94 & 0,202 & 85,34 & 3328\\
+EAG & – & 55,20 & 87,93 & 0,188 & 44,80 & $-4935$\\
+DRL-NSLA & 5 & $33{,}18 \pm 13{,}90$ & 77,31 & 0,187 & 66,83 & $-651$\\
+SLA-DRL tái lập (notebook) & 10 & $6{,}69 \pm 1{,}87$ & 58,67 & 0,198 & 93,31 & 4673\\
+SLA Heuristic & – & 4,62 & 38,42 & 0,201 & 95,38 & 5132\\
+Best Cost-only & – & 4,64 & 40,48 & 0,195 & 95,36 & 5182\\
+V3 Hybrid + Heuristic & 3 & $5{,}33 \pm 0{,}81$ & 54,10 & 0,202 & 94,67 & 4976\\
+V4 Balanced & 3 & $4{,}77 \pm 0{,}09$ & 42,48 & 0,195 & 95,23 & 5166\\
+Chỉ giữ chỗ (ablation) & – & 4,38 & 39,72 & 0,207 & 95,62 & 5114\\
+V5 bỏ giữ chỗ (ablation) & 5 & $4{,}60 \pm 0{,}03$ & 38,54 & 0,198 & 95,40 & 5243\\
+\textbf{V5 Reserved Afterstate DRL} & \textbf{10} & $\mathbf{4{,}358 \pm 0{,}001}$ & \textbf{37,81} & \textbf{0,207} & \textbf{95,64} & \textbf{5224}\\
+\bottomrule
+\end{tabular}
+\caption{So sánh hiệu năng trên 4 khối test (trung bình theo seed; $\pm$ là độ lệch chuẩn giữa các seed huấn luyện).}
+\label{tab:main}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{PB_01_Main_5_Metrics.png}
+\caption{Năm chỉ số chính theo cách trình bày của bài báo gốc: vi phạm SLA, độ trễ, năng lượng, tỉ lệ hoàn thành và phần thưởng tích luỹ. Cột xám nhạt là số Bảng 6 (chỉ tham khảo); error bar là độ lệch chuẩn giữa các seed.}
+\label{fig:main}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{PB_02_Seed_Distribution.png}
+\caption{Phân bố tỉ lệ vi phạm theo seed huấn luyện. Các seed V5 gần như trùng nhau, trong khi SLA-DRL tái lập dao động từ 4,65\,\% đến 10,36\,\%.}
+\label{fig:seeds}
+\end{figure}
+
+\subsection{Độ trễ đuôi, vi phạm theo tầng và phân bổ nút}
+Giá trị trung bình che khuất những tác vụ chậm nhất, nên nhóm đo thêm các phân vị độ trễ trên đúng các checkpoint và workload đã dùng ở trên (Table~\ref{tab:tail}, Fig.~\ref{fig:tail}a). Phân vị được tính trong từng episode 4.080 tác vụ rồi lấy trung bình. Tỉ lệ vi phạm và P95 của lần đo này trùng khớp với dữ liệu gốc trên cả 5.160 episode.
+
+So với SLA-DRL tái lập, V5 giảm P50 từ 59,6 xuống 33,0 ms ($-$44,6\,\%), P95 từ 102,1 xuống 71,9 ms ($-$29,6\,\%) và P99 từ 114,8 xuống 81,7 ms ($-$28,9\,\%); Welch p $<$ $10^{-6}$ cho cả ba. Đây là phân tích bổ sung sau khi đã có kết quả chính, p chưa hiệu chỉnh đa so sánh. Tuy nhiên V5 \textbf{không} có độ trễ đuôi thấp nhất: ở tải chuẩn, SLA Heuristic (P95 69,3 ms; P99 80,8 ms) và bản V5 bỏ giữ chỗ (69,2; 79,4 ms) thấp hơn một chút, và ở tải Severe P95 của V5 là 82,7 ms so với 73,0 ms của SLA Heuristic. Điều này nhất quán với mục tiêu của V5: hàm chi phí phạt vi phạm deadline nặng hơn nhiều so với độ trễ, nên V5 chấp nhận để một số tác vụ có deadline rộng chạy lâu hơn nhằm giữ chỗ cho tác vụ gấp.
+
+\begin{table}[htbp]
+\centering\scriptsize\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{@{}lCCp{1.45cm}p{1.5cm}CCCCC@{}}
+\toprule
+\rowcolor{headgray}\textbf{Phương pháp} & \textbf{P50} & \textbf{P90} & \textbf{P95} & \textbf{P99} & \textbf{Max} & \textbf{P95 Severe} & \textbf{P99 Severe} & \textbf{P95 Burst} & \textbf{P99 Burst}\\
+\midrule
+FIFO & 5352,8 & 9594,9 & 10125,6 & 10548,2 & 10676,0 & 2670,0 & 2782,9 & 2574,4 & 2680,7\\
+Round Robin & 35,1 & 64,6 & 71,7 & 82,0 & 85,6 & 175,5 & 212,6 & 117,8 & 137,3\\
+Least Queue & 35,1 & 64,6 & 71,7 & 82,0 & 85,6 & 70,2 & 81,2 & 77,8 & 89,9\\
+EAG & 89,1 & 116,2 & 123,2 & 133,4 & 137,0 & 121,0 & 132,4 & 123,8 & 134,8\\
+DRL-NSLA & 65,4 & 152,0 & 177,8 & 201,3 & 213,6 & 229,9 & 252,0 & 177,6 & 202,2\\
+SLA-DRL tái lập & 59,6 & 92,8 & 102,1 $\pm$ 5,8 & 114,8 $\pm$ 7,0 & 126,3 & 103,7 & 115,3 & 102,5 & 115,5\\
+SLA Heuristic & 35,7 & 62,8 & 69,3 & 80,8 & 88,5 & 73,0 & 85,1 & 78,2 & 92,9\\
+Best Cost-only & 38,0 & 66,1 & 73,7 & 85,0 & 91,2 & 79,5 & 90,9 & 81,6 & 96,2\\
+V3 Hybrid + Heur. & 54,8 & 85,7 & 95,6 $\pm$ 6,9 & 113,7 $\pm$ 1,8 & 134,4 & 102,1 & 119,4 & 99,1 & 117,0\\
+V4 Balanced & 40,7 & 67,6 & 73,9 $\pm$ 2,3 & 84,2 $\pm$ 1,9 & 93,9 & 80,1 & 91,0 & 81,9 & 96,0\\
+Chỉ giữ chỗ & 35,8 & 67,7 & 73,4 & 84,0 & 92,5 & 94,1 & 106,6 & 84,8 & 103,6\\
+V5 bỏ giữ chỗ & 37,1 & 63,5 & 69,2 $\pm$ 0,8 & 79,4 $\pm$ 0,9 & 85,7 & 71,4 & 81,2 & 79,6 & 94,9\\
+\textbf{V5} & \textbf{33,0} & \textbf{66,6} & \textbf{71,9 $\pm$ 0,4} & \textbf{81,7 $\pm$ 0,7} & \textbf{87,2} & \textbf{82,7} & \textbf{91,2} & \textbf{82,6} & \textbf{100,1}\\
+\bottomrule
+\end{tabularx}
+\caption{Phân vị độ trễ (ms). Năm cột đầu: tải chuẩn, 4 khối test; $\pm$ là độ lệch chuẩn giữa các seed. Severe và Burst: 10 episode $\times$ 1.000 tác vụ. DRL-NSLA có phương sai giữa seed rất lớn (SD của P95 là 194 ms).}
+\label{tab:tail}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{PB_05_Tail_Latency_Node_Share.png}
+\caption{(a) Phân vị độ trễ P50, P95, P99 ở tải chuẩn. (b) Tỉ lệ tác vụ theo nút: V5 giữ Edge 3 gần như trống ở tải chuẩn và nhả dần khi tải tăng.}
+\label{fig:tail}
+\end{figure}
+
+Table~\ref{tab:tier} tách vi phạm theo tầng và theo nguyên nhân. Vi phạm của V5 gần như chỉ còn ở tầng Gold (13,06\,\%, so với 17,76\,\% của SLA-DRL); Silver còn 0,01\,\% và Bronze bằng 0. Thời gian chờ trung bình giảm từ 20,32 xuống 0,57 ms. Cái giá là tỉ lệ dùng cloud tăng lên 32,9\,\%, giải thích mức năng lượng cao hơn. Thời gian ra quyết định của V5 khoảng 147 \textmu{}s trên một luồng CPU, tương đương SLA-DRL (139 \textmu{}s) và chậm hơn heuristic thuần (35 \textmu{}s), nhưng nhỏ so với thời gian thực thi 10–60 ms của tác vụ.
+
+\begin{table}[htbp]
+\centering\scriptsize\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{@{}lCCCCCCCCC@{}}
+\toprule
+\rowcolor{headgray}\textbf{Phương pháp} & \textbf{Gold (\%)} & \textbf{Silver (\%)} & \textbf{Bronze (\%)} & \textbf{Trễ hạn (\%)} & \textbf{Quá năng lượng (\%)} & \textbf{Chờ TB (ms)} & \textbf{Edge 3 (\% tác vụ)} & \textbf{Cloud (\% tác vụ)} & \textbf{Quyết định (\textmu{}s)}\\
+\midrule
+Round Robin / LQ & 29,18 & 9,15 & 5,63 & 9,12 & 5,66 & 0,00 & 20,0 & 20,0 & 0,3 / 2,1\\
+DRL-NSLA & 63,51 & 29,60 & 6,39 & 32,17 & 1,04 & 36,80 & 28,2 & 3,7 & 132\\
+SLA-DRL tái lập & 17,76 & 2,27 & 0,02 & 6,39 & 0,32 & 20,32 & 22,7 & 15,8 & 139\\
+SLA Heuristic & 13,76 & 0,08 & 0 & 1,88 & 3,43 & 0,71 & 21,7 & 17,3 & 35\\
+Best Cost-only & 13,80 & 0,10 & 0 & 1,85 & 3,45 & 1,43 & 22,3 & 11,9 & 90\\
+V3 Hybrid + Heur. & 15,16 & 0,83 & 0 & 2,17 & 3,88 & 16,60 & 20,4 & 16,7 & 660\\
+V4 Balanced & 14,11 & 0,18 & 0 & 1,89 & 3,54 & 3,47 & 22,3 & 11,3 & 790\\
+Chỉ giữ chỗ & 13,11 & 0,01 & 0 & 0,84 & 4,36 & 2,82 & 3,0 & 30,1 & 41\\
+V5 bỏ giữ chỗ & 13,71 & 0,08 & 0 & 4,12 & 0,55 & 0,14 & 24,2 & 16,1 & 148\\
+\textbf{V5} & \textbf{13,06} & \textbf{0,01} & \textbf{0} & \textbf{3,08} & \textbf{1,50} & \textbf{0,57} & \textbf{2,2} & \textbf{32,9} & \textbf{147}\\
+\bottomrule
+\end{tabularx}
+\caption{Vi phạm theo tầng SLA, nguyên nhân vi phạm (một tác vụ có thể vi phạm cả hai), thời gian chờ trung bình, tỉ lệ dùng Edge 3 và cloud, và thời gian ra quyết định (trung vị, một luồng CPU). Tải chuẩn, 4 khối test.}
+\label{tab:tier}
+\end{table}
+
+\subsection{Kiểm định thống kê}
+Table~\ref{tab:stats} và Fig.~\ref{fig:forest} trình bày hiệu của V5 so với từng đối chứng. V5 thoả tiêu chí outperform trước 11/12 đối chứng; ngoại lệ là V3 (chỉ 3 seed, phương sai lớn, Holm $p = 0{,}17$). So với SLA-DRL tái lập, hiệu $-2{,}33$\pp{} có CI95 $[-3{,}66;\,-0{,}99]$, Holm $p = 0{,}013$, Cohen's $d = -1{,}77$. Với đối chứng tất định, CI rất hẹp và $p$ rất nhỏ vì 10 seed V5 gần như trùng nhau; độ lớn hiệu mới là con số cần đọc – ví dụ so với “chỉ giữ chỗ”, hiệu chỉ $-0{,}018$\pp.
+
+\begin{table}[htbp]
+\centering\footnotesize
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+\rowcolor{headgray}\textbf{Đối chứng} & \textbf{Hiệu SLA (\pp)} & \textbf{CI95} & \textbf{Holm $p$} & \textbf{Outperform} & \textbf{$\Delta$ Độ trễ} & \textbf{$\Delta$ Năng lượng}\\
+\midrule
+SLA-DRL tái lập & $-2{,}33$ & $[-3{,}66;\,-0{,}99]$ & 0,013 & Có & $-35{,}6$\,\% & $+4{,}3$\,\% (NI)\\
+DRL-NSLA & $-28{,}82$ & $[-46{,}08;\,-11{,}55]$ & 0,029 & Có & $-51{,}1$\,\% & $+10{,}6$\,\%\\
+Round Robin / Least Queue & $-10{,}30$ & $[-10{,}30;\,-10{,}30]$ & $<10^{-30}$ & Có & $-0{,}4$\,\% & $+2{,}7$\,\% (NI)\\
+EAG & $-50{,}84$ & – & $<10^{-30}$ & Có & $-57{,}0$\,\% & $+10{,}3$\,\%\\
+FIFO & $-95{,}26$ & – & $<10^{-30}$ & Có & $-99{,}3$\,\% & $+36{,}1$\,\%\\
+V4 Balanced & $-0{,}41$ & $[-0{,}63;\,-0{,}19]$ & 0,031 & Có & $-11{,}0$\,\% & $+6{,}3$\,\%\\
+SLA Heuristic & $-0{,}26$ & $[-0{,}26;\,-0{,}26]$ & $<10^{-20}$ & Có & $-1{,}6$\,\% & $+2{,}9$\,\% (NI)\\
+Best Cost-only & $-0{,}28$ & $[-0{,}28;\,-0{,}28]$ & $<10^{-20}$ & Có & $-6{,}6$\,\% & $+6{,}2$\,\%\\
+V5 bỏ giữ chỗ & $-0{,}24$ & $[-0{,}29;\,-0{,}20]$ & 0,0004 & Có & $-1{,}9$\,\% & $+4{,}4$\,\% (NI)\\
+Chỉ giữ chỗ & $-0{,}018$ & $[-0{,}019;\,-0{,}018]$ & $<10^{-10}$ & Có (nhỏ) & $-4{,}8$\,\% & $-0{,}2$\,\% (NI)\\
+V3 Hybrid + Heuristic & $-0{,}98$ & $[-2{,}98;\,+1{,}02]$ & 0,17 & Chưa kết luận & $-30{,}1$\,\% & $+2{,}7$\,\% (NI)\\
+\bottomrule
+\end{tabular}
+\caption{Kiểm định V5 so với từng đối chứng (Welch hoặc one-sample t-test, hiệu chỉnh Holm). NI: đạt biên non-inferiority +5\,\%.}
+\label{tab:stats}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.8\textwidth]{PB_04_Forest_SLA.png}
+\caption{Forest plot hiệu tỉ lệ vi phạm của V5 so với từng đối chứng, kèm khoảng tin cậy 95\,\% (trục symlog).}
+\label{fig:forest}
+\end{figure}
+
+\subsection{Ổn định theo khối test và khoảng cách tới sàn}
+Table~\ref{tab:blocks} cho thấy V5 thấp nhất ở cả 4 khối test, và phần vi phạm còn lại của V5 gần như toàn bộ là phần không bộ lập lịch nào tránh được: trung bình chỉ 0,022\pp{} vượt sàn, so với 0,281 của SLA Heuristic và 2,35 của SLA-DRL tái lập.
+
+\begin{table}[htbp]
+\centering\footnotesize
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+\rowcolor{headgray}\textbf{Khối test} & \textbf{Sàn không thể tránh} & \textbf{V5} & \textbf{Chỉ giữ chỗ} & \textbf{SLA Heuristic} & \textbf{SLA-DRL tái lập}\\
+\midrule
+1000 & 4,406 & 4,426 & 4,445 & 4,678 & 6,722\\
+1100 & 4,386 & 4,415 & 4,431 & 4,691 & 6,734\\
+1200 & 4,320 & 4,337 & 4,356 & 4,593 & 6,685\\
+1300 & 4,230 & 4,254 & 4,275 & 4,506 & 6,607\\
+\midrule
+\textbf{Vi phạm có thể tránh (TB)} & 0 & \textbf{0,022} & 0,041 & 0,281 & 2,35\\
+\bottomrule
+\end{tabular}
+\caption{Tỉ lệ vi phạm (\%) theo khối test và khoảng cách tới sàn vi phạm không thể tránh.}
+\label{tab:blocks}
+\end{table}
+
+\subsection{Độ bền vững theo tải và burst}
+Table~\ref{tab:load} và Fig.~\ref{fig:load} cho thấy khi tải tăng, khoảng cách giữa V5 và các phương pháp khác nới rộng. Ở mức Severe, SLA-DRL tái lập tăng lên 12,09\,\%, SLA Heuristic 5,54\,\%, còn V5 chỉ 4,80\,\%. Khi có burst, SLA-DRL lên 12,83\,\%, SLA Heuristic 7,25\,\%, V5 5,45\,\%. Đây là nơi hàm giá trị afterstate phát huy: nó dự báo được hàng đợi sắp đầy và điều chỉnh trước khi vi phạm xảy ra.
+
+\begin{table}[htbp]
+\centering\footnotesize
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+\rowcolor{headgray}\textbf{Phương pháp} & \textbf{Light} & \textbf{Normal} & \textbf{Heavy} & \textbf{Severe} & \textbf{Steady} & \textbf{Burst}\\
+\midrule
+SLA-DRL tái lập & 5,46 & 6,56 & 8,56 & 12,09 & 6,56 & 12,83\\
+SLA Heuristic & 4,44 & 4,58 & 4,88 & 5,54 & 4,58 & 7,25\\
+V4 Balanced & 4,48 & 4,73 & 5,33 & 6,36 & 4,73 & 7,69\\
+Chỉ giữ chỗ & 4,37 & 4,41 & 4,71 & 6,75 & 4,41 & 5,91\\
+V5 bỏ giữ chỗ & 4,51 & 4,56 & 4,64 & 5,23 & 4,56 & 6,43\\
+\textbf{V5} & \textbf{4,37} & \textbf{4,38} & \textbf{4,48} & \textbf{4,80} & \textbf{4,38} & \textbf{5,45}\\
+\bottomrule
+\end{tabular}
+\caption{Tỉ lệ vi phạm (\%) theo mức tải và kịch bản burst (10 episode $\times$ 1.000 tác vụ mỗi kịch bản).}
+\label{tab:load}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{PB_03_Load_Burst.png}
+\caption{Tỉ lệ vi phạm theo mức tải (trái) và khi có burst (phải).}
+\label{fig:load}
+\end{figure}
+
+\subsection{Ablation}
+Hai bản ablation tách đóng góp của từng thành phần (Table~\ref{tab:main}, \ref{tab:stats}, \ref{tab:load}). \textbf{Bỏ giữ chỗ} làm vi phạm tăng 0,24\pp{} ở tải chuẩn (Holm $p = 0{,}0004$): giữ chỗ là nguồn lợi ích chính ở tải thường. \textbf{Chỉ giữ chỗ mà không học} đạt 4,41\,\% ở tải chuẩn nhưng tăng lên 6,75\,\% ở tải Severe, so với 4,80\,\% của V5: hàm giá trị afterstate là thứ cho phép V5 “nhả” Edge 3 khi hệ thống quá tải. Cần lưu ý rằng ở tải chuẩn, V5 chỉ hơn bản chỉ giữ chỗ 0,018\pp{} – có ý nghĩa thống kê nhưng nhỏ về thực tế; giá trị thực của phần học nằm ở kịch bản tải nặng và burst.
+
+\subsection{Phân tích kết quả và nhận định}
+Đặt cạnh Bảng 6 của bài báo (Table~\ref{tab:paper}), V5 tốt hơn con số công bố ở cả năm chỉ số, nhưng đây không phải so sánh cùng benchmark vì thang năng lượng và các baseline của notebook khác bài báo. Kết luận chính thức của báo cáo dựa trên so sánh trong cùng benchmark (Table~\ref{tab:main}–\ref{tab:load}).
+
+\begin{table}[htbp]
+\centering\footnotesize
+\begin{tabular}{@{}lccc@{}}
+\toprule
+\rowcolor{headgray}\textbf{Chỉ số} & \textbf{SLA-DRL (Bảng 6)} & \textbf{SLA-DRL tái lập (10 seed)} & \textbf{V5 (10 seed)}\\
+\midrule
+SLA vi phạm (\%) & 6,3 & 6,69 & 4,36\\
+Độ trễ (ms) & 63,9 & 58,67 & 37,81\\
+Năng lượng (J) & 0,27 & 0,198 & 0,207\\
+Hoàn thành (\%) & 94,1 & 93,31 & 95,64\\
+Reward & 4780 & 4673 & 5224\\
+\bottomrule
+\end{tabular}
+\caption{Đặt cạnh số liệu công bố (chỉ tham khảo, khác môi trường).}
+\label{tab:paper}
+\end{table}
+
+Hành trình tối ưu của nhóm cũng cho một nhận định về phương pháp luận. Trên tập test riêng của nhánh hybrid, sửa lỗi target Bellman (V1) giảm vi phạm từ 9,99\,\% xuống 4,60\,\%, trong khi thêm Conv1D–GRU theo bài báo (V2) làm vi phạm tăng lên 11,03\,\%; các bản ghép heuristic (V3, V4) vẫn không vượt được SLA Heuristic. Chỉ khi phân tích cấu trúc bài toán và tìm ra nút khan hiếm, cải tiến mới vượt được heuristic mạnh và tiến sát sàn lý thuyết.
+
+% =====================================================================
+\section{Thảo luận}
+% =====================================================================
+Kết quả cho thấy trên benchmark này, phần lớn khoảng cách giữa SLA-DRL và lời giải gần tối ưu không đến từ thiếu năng lực biểu diễn của mạng, mà từ hai yếu tố cấu trúc: (i) chính sách tham lam tiêu tốn tài nguyên khan hiếm cho các tác vụ có lựa chọn khác, và (ii) tín hiệu học bị nhiễu bởi các vi phạm không thể tránh và bởi phương sai của Q-learning trên trạng thái nhiều chiều. V5 xử lý (i) bằng giữ chỗ mềm và (ii) bằng hàm giá trị afterstate 5 chiều, target kỳ vọng và chỉ phạt vi phạm có thể tránh. Hệ quả là một chính sách vừa tốt hơn vừa ổn định hơn nhiều giữa các lần huấn luyện.
+
+Về phía tái lập, kết quả nhấn mạnh tầm quan trọng của việc báo cáo nhiều seed: một lần chạy SLA-DRL có thể cho bất kỳ giá trị nào từ 4,65\,\% đến 10,36\,\%, nên so sánh dựa trên một lần chạy có thể dẫn tới kết luận ngược nhau\cite{henderson2018,agarwal2021}.
+
+\subsection{Giới hạn của nghiên cứu}
+\begin{enumerate}[leftmargin=1.6em,itemsep=2pt,topsep=2pt]
+  \item \textbf{Benchmark.} Kết quả đo trên notebook tái lập, không phải môi trường gốc của tác giả; notebook tái lập đúng SLA-DRL (6,69\,\% so với 6,3\,\%) nhưng không tái lập các baseline của Bảng 6, nên so sánh với Bảng 6 chỉ mang tính tham khảo.
+  \item \textbf{Ngân sách huấn luyện.} SLA-DRL tái lập học 200 episode $\times$ 200 tác vụ theo notebook, nhỏ hơn nhiều so với 5.000 $\times$ 500 của bài báo; V5 học 500 $\times$ 500 tác vụ, khoảng một phần mười ngân sách bài báo nhưng gấp 6,25 lần số quyết định của SLA-DRL tái lập (250.000 so với 40.000), nên một phần chênh lệch có thể đến từ ngân sách. Bản SLA-DRL đúng ngân sách bài báo đã được chuẩn bị trên Kaggle; kết luận hiện tại chỉ áp dụng cho ngân sách của notebook.
+  \item \textbf{Năng lượng.} V5 tiêu thụ nhiều năng lượng hơn Round Robin, EAG và DRL-NSLA 2,7–10,6\,\% (hơn FIFO 36,1\,\%), do chuyển tác vụ khỏi Edge 3 sang cloud (32,9\,\% tác vụ, so với 17,3\,\% của SLA Heuristic), và không đạt biên +5\,\% so với FIFO, EAG, DRL-NSLA, Best Cost-only và V4.
+  \item \textbf{Độ trễ đuôi.} V5 không có P95/P99 thấp nhất: ở tải chuẩn SLA Heuristic thấp hơn 2,7\,ms ở P95 và 0,8\,ms ở P99, và ở tải Severe khoảng cách P95 là 9,7\,ms.
+  \item \textbf{Tri thức mô hình.} V5, cũng như mọi phương pháp có mặt nạ khả thi trên benchmark này, giả định biết công thức độ trễ và năng lượng tức thời. Tập giữ chỗ được suy ra tự động từ mô hình môi trường và chọn trên dữ liệu kiểm định, không dùng thông tin test.
+  \item \textbf{Trần cải thiện và phạm vi.} V5 chỉ còn cách sàn 0,02\pp, nên SLA gần như không còn chỗ cải thiện trên môi trường này. Kết quả mới được kiểm chứng trên 5 nút cố định; V3/V4 chỉ có 3 seed.
+\end{enumerate}
+
+% =====================================================================
+\section{Kết luận và hướng phát triển}
+% =====================================================================
+Báo cáo đã tái lập SLA-DRL trên notebook công khai và đề xuất V5 – Reserved Afterstate DRL dựa trên phân tích nút cổ chai của bài toán. Trên 4 khối test với 10 seed huấn luyện, V5 giảm vi phạm SLA từ 6,69\,\% xuống 4,36\,\% so với SLA-DRL tái lập ($-2{,}33$\pp, Holm $p = 0{,}013$), giảm 35,6\,\% độ trễ với năng lượng tăng 4,3\,\%, bền vững khi tải nặng và burst, và chỉ còn cách sàn vi phạm không thể tránh 0,02\pp. Thông điệp chính: trên bài toán này, hiểu cấu trúc nút cổ chai mang lại nhiều hơn tăng độ phức tạp mô hình.
+
+Hướng phát triển tiếp theo: (i) so sánh với SLA-DRL huấn luyện đúng ngân sách 5.000 $\times$ 500 của bài báo; (ii) chuyển trọng tâm tối ưu sang năng lượng khi SLA đã chạm sàn, ví dụ giá giữ chỗ thích nghi theo tải; (iii) kiểm chứng trên trace thực và cụm có số nút thay đổi, với tập giữ chỗ được ước lượng trực tuyến.
+
+\section{Tính sẵn có của dữ liệu và mã nguồn}
+Mã nguồn, checkpoint, dữ liệu thô theo episode và các bảng kết quả có trong kho \url{https://github.com/tuantimol/drl-task-scheduler}, nhánh \texttt{develop}, thư mục \texttt{hybrid\_optimization/} (\texttt{afterstate.py}, \texttt{train\_v5.py}, \texttt{paper\_benchmark.py}, \texttt{run\_paper\_benchmark.py}, \texttt{paper\_stats.py}; kết quả trong \texttt{docs/results/paper\_benchmark/}). Notebook \texttt{notebooks/Full\_Benchmark\_V5\_vs\_Baselines.ipynb} chạy được trên Kaggle hoặc Google Colab và tái lập các chỉ số chính từ checkpoint đi kèm. Các phân vị độ trễ, chỉ số theo tầng, theo nút và phân loại nguyên nhân vi phạm được tính riêng bằng \texttt{tail\_metrics.py} và \texttt{diagnose\_violations.py}, không nằm trong notebook này.
+
+\section{Đóng góp của tác giả}
+Trương Quang Minh (trưởng nhóm): điều phối nhóm, phát triển hướng tối ưu, thuyết trình. Nguyễn Anh Tuấn: phân tích bài báo, chạy môi trường tái lập, thuyết trình. Hoàng Công Thắng: phân tích bài báo, chạy môi trường tái lập, nghiên cứu tối ưu. Hoàng Nguyên Vũ: nghiên cứu baseline của bài báo, cài đặt môi trường, làm slide. Nguyễn Đình Tú Tài: nghiên cứu tối ưu, cài đặt môi trường, làm slide. Các thành viên đóng góp như nhau (20\,\%) và đã đọc, thống nhất nội dung báo cáo.
+
+% =====================================================================
+\renewcommand{\refname}{Tài liệu tham khảo}
+\begingroup\small
+\begin{thebibliography}{99}\setlength{\itemsep}{1pt}
+\bibitem{yamsani2026} Yamsani, N. \& Chenna Reddy, P. SLA aware deep reinforcement learning for adaptive EdgeCloud task scheduling. \textit{Sci. Rep.} \textbf{16}, 10037. \url{https://doi.org/10.1038/s41598-026-40237-8} (2026).
+\bibitem{henderson2018} Henderson, P. et al. Deep reinforcement learning that matters. In \textit{Proc. AAAI} (2018).
+\bibitem{agarwal2021} Agarwal, R. et al. Deep reinforcement learning at the edge of the statistical precipice. In \textit{Proc. NeurIPS} (2021).
+\bibitem{mnih2015} Mnih, V. et al. Human-level control through deep reinforcement learning. \textit{Nature} \textbf{518}, 529–533 (2015).
+\bibitem{sutton2018} Sutton, R. S. \& Barto, A. G. \textit{Reinforcement Learning: An Introduction} 2nd edn (MIT Press, 2018).
+\bibitem{powell2011} Powell, W. B. \textit{Approximate Dynamic Programming: Solving the Curses of Dimensionality} 2nd edn (Wiley, 2011).
+\bibitem{tesauro1995} Tesauro, G. Temporal difference learning and TD-Gammon. \textit{Commun. ACM} \textbf{38}(3), 58–68 (1995).
+\bibitem{key1990} Key, P. B. Optimal control and trunk reservation in loss networks. \textit{Probab. Eng. Inf. Sci.} \textbf{4}(2), 203–242 (1990).
+\bibitem{kelly1991} Kelly, F. P. Loss networks. \textit{Ann. Appl. Probab.} \textbf{1}(3), 319–378 (1991).
+\bibitem{talluri2004} Talluri, K. T. \& van Ryzin, G. J. \textit{The Theory and Practice of Revenue Management} (Springer, 2004).
+\bibitem{ng1999} Ng, A. Y., Harada, D. \& Russell, S. Policy invariance under reward transformations: theory and application to reward shaping. In \textit{Proc. ICML} (1999).
+\bibitem{vanseijen2009} van Seijen, H., van Hasselt, H., Whiteson, S. \& Wiering, M. A theoretical and empirical analysis of Expected Sarsa. In \textit{Proc. IEEE Symp. Adaptive Dynamic Programming and Reinforcement Learning (ADPRL)} (2009).
+\bibitem{tobin2017} Tobin, J. et al. Domain randomization for transferring deep neural networks from simulation to the real world. In \textit{Proc. IEEE/RSJ IROS} (2017).
+\bibitem{kingma2015} Kingma, D. P. \& Ba, J. Adam: a method for stochastic optimization. In \textit{Proc. ICLR} (2015).
+\bibitem{loshchilov2017} Loshchilov, I. \& Hutter, F. SGDR: stochastic gradient descent with warm restarts. In \textit{Proc. ICLR} (2017).
+\bibitem{huang2022} Huang, S. \& Onta\~{n}\'{o}n, S. A closer look at invalid action masking in policy gradient algorithms. In \textit{Proc. FLAIRS} (2022).
+\bibitem{welch1947} Welch, B. L. The generalization of ‘Student's’ problem when several different population variances are involved. \textit{Biometrika} \textbf{34}(1–2), 28–35 (1947).
+\bibitem{holm1979} Holm, S. A simple sequentially rejective multiple test procedure. \textit{Scand. J. Stat.} \textbf{6}(2), 65–70 (1979).
+\end{thebibliography}
+\endgroup
+
+\end{document}

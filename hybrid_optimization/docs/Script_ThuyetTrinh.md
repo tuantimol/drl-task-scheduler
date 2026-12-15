@@ -155,7 +155,7 @@ Cảm ơn Tuấn. Trước khi đến V5, nhóm đã thử nhiều lần tối �
 
 *(Edge 3)* Thứ hai: với tác vụ Gold nặng, **Edge 3 là nút duy nhất phục vụ kịp**. Các edge khác quá chậm; cloud thì nhanh nhưng vượt 0,35 J.
 
-*(100 %)* Thứ ba: **toàn bộ** phần vi phạm vượt sàn xảy ra khi Edge 3 đang bận — thường vì bị lấp bởi tác vụ mà nút khác vẫn làm được. Bộ lập lịch tham lam thấy Edge 3 nhanh nên đổ tác vụ nhẹ vào; đến khi tác vụ Gold nặng đến thì hết chỗ.
+*(100 %)* Thứ ba: với SLA Heuristic, **98,8 %** phần vi phạm vượt sàn là tác vụ chỉ Edge 3 phục vụ được nhưng Edge 3 đang bận — thường vì bị lấp bởi tác vụ mà nút khác vẫn làm được. Bộ lập lịch tham lam thấy Edge 3 nhanh nên đổ tác vụ nhẹ vào; đến khi tác vụ Gold nặng đến thì hết chỗ.
 
 **Hệ quả**: không cần mô hình lớn hơn, mà cần hai thứ — **giữ chỗ cho nút khan hiếm**, và **nhìn trước hàng đợi** sau mỗi quyết định.
 

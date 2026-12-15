@@ -164,3 +164,25 @@ python -m hybrid_optimization.plot_paper_benchmark
 ```
 
 Ngân sách bài báo (GPU): chạy `notebooks/Kaggle_PaperBudget_Proposed.ipynb` (QUICK rồi FULL), giải nén vào `hybrid_optimization/checkpoints/paper_benchmark/`, sau đó chạy `--stage evaluate` và `--stage analyze`.
+
+## Phụ lục: độ trễ đuôi, vi phạm theo tầng và phân bổ nút
+
+Tải chuẩn, 4 khối test, cùng checkpoint (`tail_metrics.py`). Phân vị tính theo từng episode rồi lấy trung bình.
+
+| Phương pháp | P50 | P90 | P95 | P99 | Max (ms) | Gold % | Silver % | Edge 3 % | Cloud % |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Best Cost-only | 38,04 | 66,15 | 73,66 | 85,01 | 91,18 | 13,80 | 0,10 | 22,33 | 11,92 |
+| DRL-NSLA | 65,42 | 151,96 | 177,78 | 201,29 | 213,62 | 63,51 | 29,59 | 28,21 | 3,68 |
+| EAG | 89,13 | 116,18 | 123,21 | 133,41 | 136,98 | 90,19 | 65,89 | 27,72 | 4,51 |
+| FIFO | 5352,80 | 9594,92 | 10125,64 | 10548,23 | 10675,95 | 99,85 | 99,70 | 0,00 | 0,00 |
+| Least Queue | 35,06 | 64,65 | 71,68 | 82,04 | 85,64 | 29,18 | 9,15 | 20,00 | 20,00 |
+| Proposed SLA-DRL (notebook) | 59,58 | 92,80 | 102,13 | 114,85 | 126,34 | 17,76 | 2,27 | 22,72 | 15,82 |
+| Reservation only (ablation) | 35,75 | 67,67 | 73,38 | 83,99 | 92,55 | 13,11 | 0,01 | 2,99 | 30,11 |
+| Round Robin | 35,06 | 64,65 | 71,68 | 82,04 | 85,64 | 29,18 | 9,15 | 20,00 | 20,00 |
+| SLA Heuristic | 35,75 | 62,82 | 69,26 | 80,84 | 88,53 | 13,76 | 0,08 | 21,66 | 17,29 |
+| V3 Hybrid + Heuristic | 54,75 | 85,69 | 95,56 | 113,65 | 134,37 | 15,16 | 0,83 | 20,37 | 16,68 |
+| V4 Balanced | 40,74 | 67,62 | 73,88 | 84,17 | 93,89 | 14,11 | 0,18 | 22,28 | 11,31 |
+| V5 Reserved Afterstate DRL | 32,99 | 66,59 | 71,95 | 81,67 | 87,23 | 13,05 | 0,01 | 2,24 | 32,90 |
+| V5 w/o Reservation (ablation) | 37,06 | 63,50 | 69,23 | 79,39 | 85,71 | 13,71 | 0,08 | 24,21 | 16,10 |
+
+V5 giảm P95 29,6 % và P99 28,9 % so với SLA-DRL tái lập, nhưng không có độ trễ đuôi thấp nhất: SLA Heuristic và V5 bỏ giữ chỗ thấp hơn một chút. Nguyên nhân vi phạm: `results/paper_benchmark/violation_causes.csv`.
